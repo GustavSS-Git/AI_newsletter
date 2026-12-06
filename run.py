@@ -18,7 +18,6 @@ from newsletter import filter as flt
 from newsletter.config import ROOT, api_key_problem, load_config, load_env
 from newsletter.ingest import fetch_all
 from newsletter.llm import Usage
-from newsletter.select import has_open_source, select
 
 log = logging.getLogger("run")
 
@@ -38,6 +37,8 @@ def print_clusters(clusters, selection=None, limit: int = 40) -> None:
     for n, c in enumerate(sorted(clusters, key=lambda c: (-c.importance, -len(c.publishers)))[:limit], 1):
         sec = selection.section_of(c.id) if selection else None
         flag = f"[{sec}]" if sec else ("[covered]" if c.covered_before else "")
+        if c.novelty and c.novelty["verdict"] != "new":
+            flag += f" [novelty: {c.novelty['verdict']}]"
         print(f"{n:>3} {c.importance:>5} {c.category:18} {'x' if c.european else '':2} "
               f"{'x' if c.finance_consulting else '':2} {len(c.publishers):>4}  {c.label} {flag}")
         print(f"{'':39}  ↳ {c.reason}")
@@ -139,8 +140,13 @@ def main(argv: list[str] | None = None) -> int:
         brief_min_publishers=p.get("brief_headline_only_min_publishers", 1),
     )
 
+    # Repeat check: a stricter, focused second opinion on the stories selection wants to show.
+    from newsletter.novelty import NoveltyScreen
+    screen = NoveltyScreen(flt.load_recent_editions(editions_dir, today, p.get("novelty_lookback_editions", 7)),
+                           cfg=cfg, client=client, usage=usage)
+
     if args.dry_run:
-        selection = select(clusters, **sel_kwargs)
+        selection = screen.select(clusters, exclude=set(), sel_kwargs=sel_kwargs)
         print_clusters(clusters, selection)
         print("Items in window per source:")
         for r in results:
@@ -153,7 +159,7 @@ def main(argv: list[str] | None = None) -> int:
     exclude: set[str] = set()
     enrich_cache: dict = {}
     for _ in range(5):
-        selection = select(clusters, exclude=exclude, **sel_kwargs)
+        selection = screen.select(clusters, exclude=exclude, sel_kwargs=sel_kwargs)
         contexts, unusable = enrich_selection(selection, cfg, enrich_cache)
         if not unusable:
             break
@@ -161,7 +167,7 @@ def main(argv: list[str] | None = None) -> int:
         exclude |= unusable
     else:
         log.warning("enrich: still unusable stories after retries; dropping them")
-        selection = select(clusters, exclude=exclude, **sel_kwargs)
+        selection = screen.select(clusters, exclude=exclude, sel_kwargs=sel_kwargs)
         contexts, _ = enrich_selection(selection, cfg, enrich_cache)
     if selection.lead is None:
         log.error("no eligible stories today")
@@ -194,6 +200,7 @@ def main(argv: list[str] | None = None) -> int:
             "clusters": len(clusters), "per_source": dict(per_source),
             "failed_sources": {r.name: r.error for r in failures}, "llm_calls": usage.calls,
             "cost_usd": round(usage.total_cost, 4),
+            "novelty_rejected": sorted(screen.rejected),
         },
     )
     yesterday = flt.load_recent_editions(editions_dir, today, 1)

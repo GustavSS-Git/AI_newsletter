@@ -44,7 +44,7 @@ def build_user_message(selection: Selection, contexts: dict[str, StoryContext], 
         sources = [{"publisher": t["publisher"], "text": t["text"]} for t in ctx.texts]
         if ctx.text_source != "fulltext":
             sources += [{"publisher": s["publisher"], "snippet": s["snippet"]} for s in ctx.snippets]
-        stories.append({
+        story = {
             "story_id": c.id,
             "section": selection.section_of(c.id),
             "category": c.category,
@@ -52,7 +52,10 @@ def build_user_message(selection: Selection, contexts: dict[str, StoryContext], 
             "material": ctx.text_source,
             "sources": sources,
             "headlines": ctx.headlines[:12],
-        })
+        }
+        if c.novelty and c.novelty.get("verdict") == "development" and c.novelty.get("matches"):
+            story["previously_reported"] = c.novelty["matches"]
+        stories.append(story)
     return json.dumps({"today": today.isoformat(), "stories": stories}, ensure_ascii=False, indent=1)
 
 

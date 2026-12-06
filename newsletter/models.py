@@ -40,6 +40,7 @@ class Cluster:
     items: list[Item] = field(default_factory=list)
     covered_before: bool = False  # triage: same event as a recent edition's story
     new_development: bool = False # triage: …but with a substantial new development
+    novelty: dict | None = None   # novelty check: {verdict: new|development|repeat, matches, reason}
 
     @property
     def publishers(self) -> set[str]:
@@ -62,6 +63,7 @@ class Cluster:
             "category": self.category, "european": self.european,
             "finance_consulting": self.finance_consulting, "reason": self.reason,
             "covered_before": self.covered_before, "new_development": self.new_development,
+            "novelty": self.novelty,
             "n_items": len(self.items), "n_publishers": len(self.publishers),
             "items": [{"title": i.title, "url": i.url, "source": i.source, "publisher": i.publisher}
                       for i in self.items],

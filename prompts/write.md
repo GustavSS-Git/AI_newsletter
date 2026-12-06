@@ -12,6 +12,9 @@ A JSON object with `today` and `stories`. Each story has:
 - `material`: `fulltext` (article text), `snippet` (short feed excerpts) or `headline_only` (only headlines from outlets).
 - `sources`: article texts and/or snippets, each with its publisher.
 - `headlines`: every headline the editor grouped into this story, with publisher.
+- `previously_reported` (only on some stories): the headline of an earlier story our digest already published about the same storyline. Readers have seen it.
+
+For a story with `previously_reported`, lead the headline and summary with what is new today. Do not repeat the earlier facts beyond the few words a reader needs for context.
 
 ## Output
 

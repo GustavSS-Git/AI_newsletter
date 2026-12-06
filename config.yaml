@@ -18,6 +18,8 @@ models:
   triage_effort: "medium"
   write: "claude-sonnet-5-5"
   write_effort: "medium"
+  novelty: "claude-haiku-5-5"   # repeat check against recent editions (small call, ~10K tokens)
+  novelty_effort: "medium"
   # USD per million tokens (input, output) — used for the cost estimate only.
   pricing:
     claude-haiku-5-5: [0.10, 0.50]
@@ -30,6 +32,11 @@ pipeline:
   brief_threshold: 4            # min importance for Europe / Business & Finance briefs (5 → 4 after first review)
   brief_max: 2
   followup_min_score: 7         # covered-before stories may return only as flagged follow-ups at >= this
+  # Novelty check: after selection, one small LLM call compares the picked stories (+ reserves) with
+  # the stories shown in recent editions; rephrased repeats are dropped and the next-best story moves up.
+  novelty_check: true
+  novelty_lookback_editions: 7  # repeats were seen 4 days apart, beyond the triage lookback of 3
+  novelty_reserve: 6            # extra ranked clusters checked in the same call, so replacements are pre-checked
   # Headline-only gate: clusters with no open article text or snippets (paywalled or Google-News-only).
   headline_only_min_score: 6            # main/lead: need score >= this …
   headline_only_min_publishers: 3       # … and at least this many distinct outlets

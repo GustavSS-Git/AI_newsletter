@@ -9,8 +9,8 @@
 ## How it works
 
 ```
- 54 sources ──► Ingest ──► Filter ──► Triage (LLM) ──► Select (code) ──► Enrich ──► Write (LLM) ──► Validate ──► Publish
- RSS, APIs      ~700 items  30-h window   cluster + score    rank + quotas     article text  summaries      quality gate   site + email
+ 54 sources ──► Ingest ──► Filter ──► Triage (LLM) ──► Select (code) ──► Repeat check (LLM) ──► Enrich ──► Write (LLM) ──► Validate ──► Publish
+ RSS, APIs      ~700 items  30-h window   cluster + score    rank + quotas     vs. last 7 editions      article text  summaries      quality gate   site + email
 ```
 
 ### 1. Collecting the news
@@ -26,19 +26,20 @@ The pipeline reads RSS feeds and public APIs. It doesn't crawl websites. Full ar
 ### 2. Filtering
 
 - Only items from the last 30 hours are kept.
-- Stories already covered in the last three editions are dropped, unless there is a real new development.
+- Articles already shown in the last three editions are dropped. Triage also sees those editions' headlines and flags stories it has seen before; they return only as a real new development.
 - Duplicates are merged by normalized URL and fuzzy title matching.
 - What remains is capped at about 750 items, and the token count is checked so the next step stays within the model's cheaper price tier.
 
 ### 3. Ranking: the model judges, the code decides
 
-The pipeline makes two LLM calls: a cheap, fast model for triage and a stronger model for writing. Both use structured JSON output, and all model names live in the config.
+The pipeline makes three LLM calls: a cheap, fast model for triage and the repeat check, and a stronger model for writing. All use structured JSON output, and all model names live in the config.
 
 - **Triage** ([prompts/triage.md](prompts/triage.md)). Claude Haiku groups the items into stories ("clusters") and scores each one from 1 to 10. It also labels the category and flags whether the story is European or about AI in finance or consulting. The prompt has explicit scoring rules. For example, a story reported by a single outlet, or a company's own claims, can score at most 5. Broad coverage across many outlets raises the minimum score.
 - **Selection** ([newsletter/select.py](newsletter/select.py)) is plain Python, not a prompt, so the rules are predictable and unit-tested:
   - The top 6 stories become the lead and the main section.
   - A Europe brief and a Business & Finance brief take the best remaining stories in those areas.
   - A story with no open article text needs a high score and several independent publishers to qualify.
+- **Repeat check** ([newsletter/novelty.py](newsletter/novelty.py), [prompts/novelty.md](prompts/novelty.md)). Claude Haiku compares the selected stories, plus the next few in the ranking as reserves, with the headlines and summaries of the last 7 editions. A story that retells something already published (a new angle, reaction or rewrite of the same event) is dropped and the next-best story moves up. A real development of an earlier story stays only if it scores at least 7, and the writer is told to lead with what is new. Because the reserves are checked in the same call, this is usually one call of about 15K tokens (≈ $0.003). If the call fails, the run continues without it.
 
 Every cluster's score is saved with the edition, whether or not it was selected.
 
@@ -62,14 +63,15 @@ The repo itself is the database. Each edition is stored as a JSON file in `editi
 ```
 ├── run.py                  # entry point: runs the whole pipeline
 ├── config.yaml             # sources, thresholds, model names, paywall list
-├── prompts/                # LLM instructions (triage.md, write.md)
+├── prompts/                # LLM instructions (triage.md, novelty.md, write.md)
 ├── newsletter/             # the pipeline, one module per step
 │   ├── ingest.py           #   fetch RSS / APIs
 │   ├── filter.py           #   time window, dedupe, already-covered check
 │   ├── triage.py           #   LLM call 1: cluster + score
 │   ├── select.py           #   ranking and section rules
+│   ├── novelty.py          #   LLM call 2: drop repeats of recent editions
 │   ├── enrich.py           #   fetch open article text
-│   ├── write.py            #   LLM call 2: headlines + summaries
+│   ├── write.py            #   LLM call 3: headlines + summaries
 │   ├── validate.py         #   quality gate
 │   ├── render.py           #   HTML site + archive (Jinja2)
 │   ├── email.py, send.py   #   email body + Buttondown API

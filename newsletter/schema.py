@@ -52,6 +52,7 @@ class ClusterRecord(Strict):
     reason: str
     covered_before: bool
     new_development: bool
+    novelty: dict | None = None   # novelty check verdict, when the cluster was checked (added 2026-12-03)
     n_items: int
     n_publishers: int
     section: Literal["lead", "main", "europe", "finance"] | None
