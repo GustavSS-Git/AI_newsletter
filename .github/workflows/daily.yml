@@ -47,6 +47,14 @@ jobs:
           if [ "$SCHEDULE" != "$want" ]; then
             echo "schedule='$SCHEDULE' want='$want': not today's slot"; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0
           fi
+          # GitHub starts scheduled runs late, never early. A run before today's slot time is
+          # yesterday's run delayed past midnight UTC: it would build today's edition in the night
+          # (and email it) before the on-time run rebuilds it. Skip it.
+          slot="$(echo "$want" | awk '{printf "%02d%02d", $2, $1}')"
+          if [ "$(date -u +%H%M)" -lt "$slot" ]; then
+            echo "started $(date -u +%H:%M) UTC, before today's $slot slot: yesterday's delayed run; skipping"
+            echo "run=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           today="$(date -u +%F)"
           if gh api "repos/$REPO/contents/editions/$today.json?ref=main" --silent 2>/dev/null; then
             echo "edition $today already exists (on-time run did it); fallback not needed"; run=false
