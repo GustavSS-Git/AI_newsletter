@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 
 import anthropic
-import httpx
+import httpx2  # the HTTP client anthropic>=2 depends on (plain httpx is not installed in CI)
 import pytest
 
 from newsletter import novelty
@@ -105,7 +105,7 @@ def test_briefs_are_checked_too(fake):
 
 def test_api_failure_falls_back_to_plain_selection(monkeypatch):
     def boom(**_):
-        raise anthropic.APIConnectionError(request=httpx.Request("POST", "https://api.anthropic.com"))
+        raise anthropic.APIConnectionError(request=httpx2.Request("POST", "https://api.anthropic.com"))
     monkeypatch.setattr(novelty, "parse_call", boom)
     s = screen()
     sel = s.select(ranked(), exclude=set(), sel_kwargs=SEL)
