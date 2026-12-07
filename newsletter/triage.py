@@ -108,11 +108,26 @@ def fit_token_budget(items: list[Item], today: date, recent_headlines: list[str]
 
 def triage(items: list[Item], today: date, recent_headlines: list[str], *, cfg: dict,
            client: anthropic.Anthropic, usage: Usage) -> list[Cluster]:
-    m = cfg["models"]
-    out = parse_call(
-        client=client, model=m["triage"], system=load_prompt("triage.md"),
-        user=build_user_message(items, today, recent_headlines),
-        schema=TriageOutput, effort=m.get("triage_effort", "medium"), max_tokens=64000,
-        step="triage", usage=usage, pricing=m.get("pricing", {}),
-    )
-    return to_clusters(out, items)
+    """Cluster and score `items`. If the model returns implausibly few clusters (on 2026-12-01 it
+    returned 1 cluster for 677 items, so validation failed and no edition went out), the call is
+    retried up to `triage_retries` times and the attempt with the most clusters is used."""
+    m, p = cfg["models"], cfg["pipeline"]
+    min_clusters = int(p.get("triage_min_clusters", 0))
+    retries = int(p.get("triage_retries", 0))
+    system, user = load_prompt("triage.md"), build_user_message(items, today, recent_headlines)
+    best: list[Cluster] = []
+    for attempt in range(1 + retries):
+        out = parse_call(
+            client=client, model=m["triage"], system=system, user=user,
+            schema=TriageOutput, effort=m.get("triage_effort", "medium"), max_tokens=64000,
+            step="triage", usage=usage, pricing=m.get("pricing", {}),
+        )
+        clusters = to_clusters(out, items)
+        if len(clusters) > len(best):
+            best = clusters
+        if len(best) >= min_clusters:
+            break
+        log.warning("triage attempt %d/%d returned %d clusters for %d items (minimum %d)%s",
+                    attempt + 1, 1 + retries, len(clusters), len(items), min_clusters,
+                    "; retrying" if attempt < retries else "; giving up, using the best attempt")
+    return best
