@@ -1,0 +1,2982 @@
+{
+  "schema_version": 2,
+  "publication": "AI Daily",
+  "date": "2026-12-22",
+  "edition_number": 46,
+  "generated_at": "2026-12-22T05:31:00+00:00",
+  "lead": {
+    "id": "c01",
+    "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+    "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors; Sonnet 5.6 is now the default on the free plan. Artificial Analysis ranks Opus 5.6 first on its Intelligence Index with 65 points, ahead of Claude Fable 5.2 (62) and GPT-6.3 Astra (61). Both new models scored lower than their predecessors on its AA-Briefcase knowledge-work test. Opus 5.6 blocks help with large language model pretraining, a restriction Hugging Face CEO Clement Delangue called a \"very bad decision\".",
+    "sources": [
+      {
+        "name": "ZDNet AI",
+        "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/"
+      },
+      {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+      },
+      {
+        "name": "CNBC Technology",
+        "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+      },
+      {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+      }
+    ],
+    "importance": 9,
+    "material": "fulltext",
+    "item_urls": [
+      "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+      "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "https://news.ycombinator.com/item?id=51000903",
+      "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTB0MzJiQjZhQ3hXSVJvdmItbXFzVU9WZWhjeVo1eUExNmR0aFF2b08tcEMxRHgxZEhTWGR4NFRHRS05Mm5BMlVORmh2VmVFMGNfZlVrRmQ3OC1zdFJGTjZVUEYxczJZMDdTNVRCX0oxM3hDcDFGekwzZ2cwOG9zM25XUkpIbFozcGotMlFENnJ3Sm5CYXJDdjhfUnhaRDY2VzlnaTBUMA?oc=5",
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3hWZDAzUVdJbmpaWHVxekc2dzdHRkxPOGtraUE5akZxUEI0bkV5eFhfbjVUOFpKeEd4cDhXMWlaWUNLb1doNFlfbTBfYkFEWHh0UWxLdjlteFNEWWFjc2QtN2NvbloxRHB3TDAxSlktb0wwUDJfVDkwMFhnLXJxeklSUXR5ZTAwbWpFekJkVFF6YmtEaTN5WFdjcmNPV0wtQXV5aWd2MVdGX3hSb1hHTEg4MA?oc=5",
+      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
+      "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFVkN0p4VFZsX2ZDQzFVaDR2UHQ4cmxQS2RtYWZRd0hhMlZZSHlPMkdHdFZFMnhlZGZDWjJoSVhmZ2p6Ujl0czcwekJjTkRPTGw1elJjZW0xSzc0R3B3NVEwc1dJdmtoRHAzVXA4eG02RWdjU3BIMW1lVUhhNDNKSDVvb3p5TU1uV0FkZEwxeWluLWtZVmVOTE41TmpUZHVsRXpneGJUci1aRHlIQXFQTjRHSm93LWZBTFE5Yw?oc=5",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
+      "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zZmZRWmZQM0xpM2djMzFZZ2d1QTg0djU1ZTZJVmlYR28yemF1VENrWVoxcGlmZ29xWkRiclYyT2ZLcDlkdVdHRnprM1F5dHpiR3dDdDlJck1Ea1hnYnMxa09mb1Q0dm5xZXlhMTY4T2c?oc=5",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNEdTVjFaVlJoTjItTVB6YXV4SWVmakhvS052aFUxMWh2MmRwOWNqajlRRFBTdTR2WEo0RklBYkxwS1ltT2lUMzFaNDExSndJdHRtYUc0YjB4UFNobTFFVFFYVGRpa09uUmh4TlNKUHo0cWVQNDhHQUVnVThubUIyRXNnMTVmckF5d3pMVF9wRkR1blNDRVBpSHpkZlV3bU11b0E?oc=5",
+      "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zZXVsb1FmOC1JaEVkdmxLbWdmcmhiQ2NGeVJQX0FYdFF5bVhvemNoNmZhOVg5ai1ma0F1SXdYNUVsczBvSVBKUzZ0NmFsRDFDdUwzbmIyQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkllQ0pBaUlxaTBTZENPUFpsOUxpeU1jbTFzaWdVLXQ0Mmc2bFFWRW4wWHRxSGFhY2NZcHFKT010QVlVMm80czNnRG42c3NldDU5U3NRaDZfc0IwWldrbXM0QlE2Sjl3UFdLbjhNcDdIdVFLbEdrZ3ZiSFpUbWRqTkdJOVFmRmRtRVFaTldObE5XZHpBYndHTFloNE56Wm1TYXIyNHFzWUpMMzk3SVEweFB3?oc=5",
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSXVQVVVmSmN4eDBpSGNzQ0JCSlRWNDNiNEpVR2pENzJFNHlGcmlsdmRWcFgydWQtZjA1MDdhOWlrd19fTDFueXZNN3RDdFNLeTlrUEgtTWZiYWk3OThSOGVVRXd6N0NoaUtfcjBSOGgtN0hJR2VEYUFnNUw3Z1ZOTV9rcV8tVV9xNnctMWE2djlaYjZuX1NqMnA4eVVyY1Jmcnk3UENhUlVMODhKQmtWYjFkTmIzazVONnR0X2d3Q3RmZ9IBwgFBVV95cUxQR0FFd2x2cXVWMl9vTHAxR2lJLVpURFFRbTdnZi1WMVNzTkM2TnpfZjVkVXV2MXAybndxVFNDa1NJRmViM0hucUhfZWhvRTlpdElwQkh2ckRFeTFJTndBM3huVDlWWXRfMnRZYXoyYVNHRmtpNkgxNWJxRHpxMjBkWUYxaHBMdm5aMmpDckp3c2o0c0hmY0VXREZ2YlZwQkhoYjdlTmVsTlFNYXpMMnFuUjdVbFlna25nMFFUbk9pM2JfZw?oc=5",
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHo2aE9jZlg1T2xucFN0d3ZmX19PNnVPajlOUHlxT2JueHIxdElFVWRYNE5wRkhFVXdoTURYNHZjLW9pcUxrdGJ0MGhyMGJMREZKa0dFQmVLdXZqN1JQOXVwN2o4dXBiTlRsSktnMW15aFgtbHZBSHJVamZZZ1FNbzJWck1WeTVVVFAyRFdEODRGek0?oc=5",
+      "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nTXBLVFNFX0FzQm1Sekx0c05xVl93djM3aURkSzJJNDQyOThmLTJYbVRDX2Z5cUJyT3Z0ZWI3a1hPNGxvWDlYQjlQUDE3T3hIdjRmbGRoMnQwWGhZelE?oc=5",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkJFSmJOU2JPamI2Z0JBTkJuYkxualZ4aTBsSUxmNG84TWc5TDJ0b3FxYlRuMjZlMDltcURxaUs5ZDBzZU9Wd1hSdEZmLUNxTDRJNGg0akFmNEpyTkYyRjRkU2FIRm05akNCdWtsM1NDdWYwVXZjbUYxQVA5T0YxZ1dtcGkyckZqc3VlbmlR?oc=5",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2RkTDBvb2J2NGVGNlh2b010ZU9wdWtjR3IwMGlNclNSVU16emVNNFA1dXJXX3d2SDRBQlVsejdRSktzaDREVkJWVFpOS0F3SzQzNXBBTXRyX2tWU2FwRzBOanZ5Y3hjWHJIZnlTRW5FSVpoMTgyTnFYeHE1dVg0bzRydnNva1phYmlxR1pWZ1RSWHdCaUs4WDdQQjZsVUFBSU56NzF5QWhxcUZxb1VjTURJaHo?oc=5",
+      "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjZacXNsaFlTUHJWNmk3YXY5a2JXa2dTa0w1UWJoZ1ktblJlNW5BR0VWQVJvREZUb05FSTBoYzRRVko1VGxicFNMZ2lOSUd4cWpnUHJQSk15NERJaTZSV2ZKdjJ6aFB2Y3BxR3lUZHc4Q1ZfVFItRDgyTnZpbmJBcnFpb3JPUUpzMDFyZU5EY3BRYWdoWHdfNmdwZjA0ZjBIYWROOWVBcUNTTDQ3MnV5T0ZZNG1ReGM?oc=5",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9YN0EwRnpRWmNsZjZkUkh0bDE3YllwbGxlcV9qWWY3Ynd2bVNXUXhGNVg0SFNMd2VvZ3dVZGVLUW1iMkhEZHI2Q2lFaTRrVVdjLXl2ZzZTRkN5VUg0eGJ0M0h0M3NIRUdYRUhoeDdzZVh1VHZCOW0tRUhpMk16TVpEaDhtRUwyWFJJT1RwazN3XzJR?oc=5",
+      "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1CZU9GM1EwVWxEUEFGZDVqQThUSDB6TUV2SG9HaldmeUpqR2JwN0x3M1RnUEI2Qk92TTBR?oc=5",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlWNC1zbWd1b0Q0U2NFWkpXS2FZSE9wU0FBbzJBc05zV1I4Yy10ZUgxQk9KMWZhekJ5d0dmN2QtZi1NR2gzanZJbzd4YVJUQnVFTVFXQ3cycHFrY1BXVHk1NWVfaENjaU1BTWV3eEl6ekpzbTlkWnlSU0FkTlZsMnJjTkUwb3QyZ2lHb2VZd1JwVlp2?oc=5",
+      "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+      "https://computersweden.se/article/4263702/anthropic-hindrar-claude-fran-att-fortrana-nya-ai-modeller.html"
+    ],
+    "item_titles": [
+      "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed (Artificial Analysis)",
+      "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+      "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "Anthropic to block Claude from being used to pretrain new AI models",
+      "Anthropic and OpenAI announce new models as safety debate intensifies",
+      "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "Anthropic's AI-first language rattles suspicious programmers",
+      "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+      "Anthropic debuts new models with controversial restrictions on AI research",
+      "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
+      "Anthropic launches Claude 5.6 models with tighter safeguards",
+      "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+      "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+      "Anthropic's New Claude Models Can Design 3D Objects",
+      "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+      "Anthropic’s Claude can now design 3D objects and simulate how they work",
+      "Anthropic unveils 2 new Claude AI models after delay over bioweapon risks",
+      "Anthropic’s Claude research ban ‘hobbles tech development’: Chinese expert",
+      "Anthropic AI Research Restrictions: 5 Blocked Areas",
+      "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+      "Anthropic Launches Opus 5.6 With AI Research Limits",
+      "Anthropic unveils Claude Opus 5.6, Sonnet 5.6 models; announces Claude 3D Builds (ANT)",
+      "Anthropic releases Claude Opus 5.6 after delaying it over biological weapons concerns",
+      "Anthropic Launches Claude 5.6 With Wider Research Blocks",
+      "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 topping AA, and 10 more stories",
+      "Mistral's Mensch joins Musk and LeCun against Anthropic's research block",
+      "Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography",
+      "Anthropic hindrar Claude från att förträna nya AI-modeller"
+    ],
+    "category": "models"
+  },
+  "main": [
+    {
+      "id": "c11",
+      "headline": "OpenAI limits new GPT-Ada model to select Voyager partners",
+      "summary": "OpenAI launched Voyager, a program giving select companies and research teams access to models still in development, starting with GPT-Ada. OpenAI says GPT-Ada designed RISC-V processor cores that its simulations show are five times faster on average than a reference core, and raised Codex throughput by more than 30%. Under OpenAI's safety framework, the model reached the highest alert level for cybersecurity and high-risk ratings for AI self-improvement and biological and chemical capabilities. OpenAI says that is partly why it is restricting the initial rollout.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+        },
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/"
+        },
+        {
+          "name": "SiliconANGLE AI",
+          "url": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/"
+        }
+      ],
+      "importance": 8,
+      "material": "fulltext",
+      "item_urls": [
+        "https://openai.com/index/voyager",
+        "https://openai.com/index/next-generation-game-development",
+        "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+        "https://news.google.com/rss/articles/CBMiggJBVV95cUxNek9iTlNTMHlQb0hBUFhYbGhhbUxQNjlVUTV1aXRtSjlyOUc0WC13bm5hNVBEN1YzYXU1a1pfSmVYMGZmMGZodklxcmJCeG9Ob01OdTZZVFNSVzR2am5zM2wwUFlDSVBnOV9XUUlHU1pvUUdsYlpoNEtYNnBLRWpNeXg1SkNRZ2VLb2RqTEloczY5SE9POWlQVUZ2bFJuUXdWTHBfdEVhSEp4ektiTi1KcHJXcXdISWFZTl9xWWxuQkxZQWRZREVBb1VHRFN6aFVtb2w5d2hwQVNHSHhwOGhDQ1lqT1htLUlybU93R2ZlbmtONjdfRGdfRzB5OTFqRUtEV3c?oc=5",
+        "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+        "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+        "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+        "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/",
+        "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+        "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQQTdNU19mRDhVT1Iwdm1rWFBTNnZwODNVRGRpc1VHMm5iM1l4azhBempmajA3azZLb19OcmVBYmlBZGNwTjZYVXNrcnZyQi14QlYzU29CS3drTkZjLXJIV2RLZVl2MHZqUTg0akREaWQ4bm1XYUF6d1EzaUR6elR0SktFcFlfanZJU2VQU2QxS2NlNW9Ed01OQlktTXFnaEp2OEpLRC1EWEtHaHltTklMcXBmR3lhN0tVOHM5LV93bzVjVDFlSUxEb29rRkY5RVpoZXpJSm0tN19ESnZNa1ZJNFZNeUpxbzViRnhHdGUwTEdBd2lGeEdXSHFTQlpJVjVERXlJNkttSHZaSEdQRlFiMU1UNHpzNjYzRU11c0pEdFRfVVhhOFBBai1MN0h6a0psSUVCM1V2Mjl2c2ZyTjUtOTFkMGhaeml6?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWE1a3NyVE5kUW9QVVRUSzJ2ZTFLWUV5ZXE2RWZ3Z0s5M1I3elc1bmlPeXIwWFFMcG9OVmtrODROeGt4VmtRSzZyak1RSHJxbm9BYjJhLWdFeXhpcU9TZ29RRGxTcnRMYkZ4ZHRoNGhfcEpKMzZ4RHpPc0xkZnExVk9vRC1wT1dVa2ZqWkZnaHZ1cUJpQkZXS0NFNkxxdEJubzlKdDZNbHNLeHpEdEg5X1ctbGFOdEUybVMycjBMTzA?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxORVdJUl9wQ0dJVkFyRG1lbHgtV3ZXNnl4UmhqVkRtSW4yTUMyYW14bVV3N0dDWnVEN1l2clBNRHFOQ0U2R1QxeXZ2cUxyM04yVXJHSmVQckhPQXdYN045eDhyaEZlYV91WEJYcmktVU82NUtTRndTM3NhRkpiM2Zpa3R6bmxaeXRBd1lHS3BaMk1fOFZXRWI0d0pyUlZINnNlOG5Jd0xaVHAyeFlvaV81OUppcEFkUGtOTjRvZjdpbw?oc=5",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxORk1iNGQ4X2F3cGhwM3pQU3NMR1pxNnI1YXBTaENFcmQ4Ml82NE1idGxhY2czUmNtSWJMUWRGUDE0WjNzUkMxc2pqMzVkeUJOejdrYS1JYndlcVNkYWtHODJyVUlSVHpfWUVtQ253VXh3VHBVQ3JaYXl1RHcyeWxGZVhleTdaZlo2TVFyWmRR?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNby0ycDBNeVBNbEp1eTJ0X3hsc3RKcmhmR1NtbGRGanFlWllCeXUtMFNwUHBpSmx4UTVWU01UNHhsaFdTRGVUWWVxWUZrU0czUURVVWZwRHgzZ0dzUlBPLW5oTWRuQTExY0xwb0Y4RDZTMnRRRm5Qb0k3VUtzZmNsRVVmWXVwcWZXN1NEaXI2dnRpbmdXX0NFUExNZEI2M19Q?oc=5",
+        "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRElwUENyS09wclBKbWlSbVlybEYyVUdoN2lIWEYwUWhxQmZDa3o0VmszZGstQUl3bWVqbTFrdmg2cWMzcGxIS3JUcmJHU0NUSk1Qd2lnekE1RkZ5S2hzSzc3R0RzVXJJX2pSTTE2ZWlzUU9DU25zU3dwTzJMVlV4bjIwWnRzZml4T2tyNk9acjBlNEdTU19qOFFYT1laRGVTWWFzWU5KajI4VWloS3c?oc=5",
+        "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRkY3YnNrYWRPay04NFF5TXo3S1JQeHo3ZlJWbENCM1F4UmpGZWlSQ093NGdEUWdiUHJWWnJOVnJqUHJ1d2tBa2dzcG1RT04wYlJ4VkNzeTVpbElsVkpTX2dFZzJaTXoydkFxQ1RyUzIzTTRmaG5SZjkyNGFZZ295WV9BN19mTlpqbVhKYXFSS2tkTFE0YjFka0JmUExIYWRfWE5WeVRuRkFyNlJPdXN5QzZYYlBuS2JpRjNINE1QNVdYWWJyQkVKNC1aOUczTHBqa1dmelU3ZGlsR0VGRUxuaUhJVGRCRGZpcjVNcw?oc=5",
+        "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWpnLXJ2OUxOUWg3OFBQMFQ3cFFVUUZLbGtGMzBwT3R3SFhFZ1FWNnBjaWRNNkxEb2N0NHd4T3A4YVM2ZF9NOTZVckdnNW05WTdQbTRYNk8wenlDaERhNHdES1lyQmZHUTJKRG5kaUpxRFhJRjRXVzB5cmw2ZWtPMUxNd2d2OW1ZWmdrMGhXZjdyQ1JCM25jbmZMY3dsYjlZTElRdTFoUTg3QQ?oc=5"
+      ],
+      "item_titles": [
+        "Introducing OpenAI Voyager",
+        "The next generation of game development",
+        "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+        "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+        "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+        "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+        "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+        "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
+        "OpenAI just announced a program that will give select companies access to its most advanced models",
+        "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development' — AMD and Epic Games among first customers using new GPT-Ada model",
+        "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models",
+        "OpenAI Will Give Select Customers Early Access to Unreleased Models",
+        "OpenAI launches Voyager days after AI agents stage virtual wedding",
+        "OpenAI's Voyager locks top model GPT-Ada behind nine-figure deals",
+        "OpenAI Offers Researchers Access to In-House Models",
+        "OpenAI launches Voyager partner program, giving some organizations early access to its top models",
+        "OpenAI Gives Some Companies Access To Advanced Models"
+      ],
+      "category": "models"
+    },
+    {
+      "id": "c17",
+      "headline": "House passes AI chip export controls 331-0, sending bills toward Trump",
+      "summary": "The House of Representatives passed the Export Controls Modernization Act unanimously, a day after the Senate did. The legislation gives Congress power over advanced chip exports and requires businesses to track chips to combat smuggling. It also requires US allies to restrict more sales of chipmaking equipment. The Guardian reports it is unclear whether President Trump will sign it. China's foreign ministry said it would take \"resolute measures\", and EU chief Ursula von der Leyen criticized the legislation.",
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        },
+        {
+          "name": "The Guardian AI",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+        }
+      ],
+      "importance": 8,
+      "material": "fulltext",
+      "item_urls": [
+        "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+        "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+        "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+        "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+        "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+        "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
+      ],
+      "item_titles": [
+        "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+        "Nvidia scandal propels Congress to crack down on chip exports",
+        "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+        "House sends China chip sales crackdown to Trump's desk",
+        "US House sends AI chip export curbs to Trump after a 331-0 vote",
+        "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+        "China vows measures against US laws to restrict AI chip exports",
+        "Congress Just Took the AI Chip War Against China Into Its Own Hands"
+      ],
+      "category": "policy/regulation"
+    },
+    {
+      "id": "c15",
+      "headline": "OpenAI releases GPT-6.2 Cyber to vetted security customers",
+      "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploitable flaws and patches compiled software and firmware without source code. Only select customers in its Daybreak Red program can use it. OpenAI says it succeeded in 82.7% of cases on ExploitBench Plus, a Chrome exploit test, versus 63.5% for Google's Gemini Titanium and 36.5% for Anthropic's Mythos 5.2. OpenAI also said it is loosening some restrictions for security professionals and plans a Daybreak for Cryptography pilot.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORWlQRTg0cjJBTDlsRlNtTXZPRXE5MzhUTlBuMzlXbmx0Mm1PR1lVZDlyNkJBUEU2aGxsUndvQ2ZiQUFyZ0hoT184dnBjVkFXc2tRb0pHVlU0SnRvR0RrNEIwVzR3VkxWN1phUlBfQS1BUjZHTG5lemJjNm55YmtBUjVDeVo2V0xLeEZxbkc2UFkybG9SQ2hMQkVBVFVfR1pKVWtoa0dzUmxxUG1NYWtPZEE3TDA?oc=5"
+        }
+      ],
+      "importance": 6,
+      "material": "fulltext",
+      "item_urls": [
+        "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+        "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxORWlQRTg0cjJBTDlsRlNtTXZPRXE5MzhUTlBuMzlXbmx0Mm1PR1lVZDlyNkJBUEU2aGxsUndvQ2ZiQUFyZ0hoT184dnBjVkFXc2tRb0pHVlU0SnRvR0RrNEIwVzR3VkxWN1phUlBfQS1BUjZHTG5lemJjNm55YmtBUjVDeVo2V0xLeEZxbkc2UFkybG9SQ2hMQkVBVFVfR1pKVWtoa0dzUmxxUG1NYWtPZEE3TDA?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2hYTHdsb3E3a24wVTcycVNnV0V3VWpSTE5fX0g3V0d2cUVVbXhoRk51UTN6VDl4SEV0bHM5dm5VbElQd21ianF1N2pYZ2dxbXZOdUZ5M0lBOWxqQy1xQXRsTmI1dkFNbDhKUHdnbVFHQ1FWMlRpTFVSV2g4aFpMYVFXR2JJWEJKMWlGLTgtRHhjQXRadmJDSW1DWlo2UDV1dnl6RnFUeHkzWGhMdXFQTW9rcw?oc=5",
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzB5YVZFTUZ0dkI1XzM4Qm1FVFdtTG5LYWc4dDJCbGdzOXZsRllnMmZxR1JtNEdtamtBRUpFX3h0VkxNdGxvQzd2c3p3MHN0OHhMYXRtZ0FJQ19PN0FiWnc3cmZ6M3ZoZFI4WTQ2ZkRfTWcwZHRsXzdVTWhiWWhEMUczekZBTTN0b3dXd2xWSVFfSEU?oc=5"
+      ],
+      "item_titles": [
+        "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "OpenAI is loosening restrictions on its models for cybersecurity pros",
+        "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code",
+        "OpenAI launches GPT-6.2 Cyber to find exploits and patch the bugs behind them",
+        "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+        "OpenAI Rolls Out GPT-6.2 Cyber to Select Security Teams"
+      ],
+      "category": "models"
+    },
+    {
+      "id": "c14",
+      "headline": "OpenAI and Anthropic float paid access to unreleased models, Axios reports",
+      "summary": "OpenAI and Anthropic are offering select partners paid access to unreleased models, according to Axios, which cites sources involved in the talks. Some conversations covered nine-figure contracts. Some companies approached see the offers as a pressure tactic, the sources said. OpenAI told Axios its commitment to broadly accessible AI has not changed and that Voyager opens up models early that would otherwise have stayed in-house.",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGRuWjhYc1ZJdDJTMHF0czV4YU5yQ0RYNTI5bUpWR2swVzhWakZrTFduZWtPMnJDdE4yLW11MVJmRUpKZEJhdTdDM2t2b25TcVlNWEZjZi0xV3NSQWpnTW1CRWlUaThtSDM2eDQ3OVo0VUpINy1rTUJLZGRtckpkOTJERHR6blVRZmw1NjlFZUhZNUgweWdCWjI4c1dKS095Um1FUVZuVmg3ZE9YTVNYSWplXzJtUUJSaG5SYml3?oc=5"
+        },
+        {
+          "name": "The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXpYNXcwRFhrUFlpVEYtamhQYmx0TVduYlNkanZrdkNGSEZMYmhka1VMaXpYZE9BMXN3eUpuVWRFOVB4XzQxbVhhOV9qeUVMRTdIODdmS2RhZUFDeTFYaE9CNlVCdGlpby10OEVSaG4zelo2ZGJFckxnOTF4cmVsakw3enVUYWx3LTBz?oc=5"
+        }
+      ],
+      "importance": 6,
+      "material": "fulltext",
+      "item_urls": [
+        "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+        "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGRuWjhYc1ZJdDJTMHF0czV4YU5yQ0RYNTI5bUpWR2swVzhWakZrTFduZWtPMnJDdE4yLW11MVJmRUpKZEJhdTdDM2t2b25TcVlNWEZjZi0xV3NSQWpnTW1CRWlUaThtSDM2eDQ3OVo0VUpINy1rTUJLZGRtckpkOTJERHR6blVRZmw1NjlFZUhZNUgweWdCWjI4c1dKS095Um1FUVZuVmg3ZE9YTVNYSWplXzJtUUJSaG5SYml3?oc=5",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXpYNXcwRFhrUFlpVEYtamhQYmx0TVduYlNkanZrdkNGSEZMYmhka1VMaXpYZE9BMXN3eUpuVWRFOVB4XzQxbVhhOV9qeUVMRTdIODdmS2RhZUFDeTFYaE9CNlVCdGlpby10OEVSaG4zelo2ZGJFckxnOTF4cmVsakw3enVUYWx3LTBz?oc=5",
+        "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+        "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWlNOMmtWWGZTSXRJamVOQUM0OVhxRHJTY3B1SHJIaTdPdDRjbk5JazJHam1YVzQwZ08wVEZaNGJsUDlSZFBISGoyUEd5RW1jcG9zTDBia3JVbjNoQzRkcmVjYW54MnZkNHVaaF8zOUVaMW1zLVRydXBPSDR1UHNDT0h0Ni1UeXU1ZEZiYUR1czdYQk5uS3Y3OTgzSkV6MHA0OC1Kc3NMaTBoSGtob2xjZ1JhQWJqMF9hYnE1aTVfRmh3RE1BT1dCemdn?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVzBES3R5UFpOLV9rWjJVTjRLX2VMel9KZnBwY1hFNlpfZlg0LWtFbXE1SDhnT0RjdEI2OXRKcE5OY3EtZUduVzJDS2VQcUxYcC05c2dudUhmdDdfejBrVFdnZjBKcG9fLXRNUkRhV2dxSlV5OTc1ZTZuR1Fwb2RVbS05Wlh5Z3lqLVFDamlZR1MwT0dNNFVkdlFYWkdsRzJm?oc=5"
+      ],
+      "item_titles": [
+        "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
+        "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
+        "OpenAI, Anthropic Float Paid Early AI Access: Axios",
+        "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+        "As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity",
+        "OpenAI Has Been Secretly Selling Access to Frontier Models for Hundreds of Millions of Dollars"
+      ],
+      "category": "business/funding"
+    },
+    {
+      "id": "c21",
+      "headline": "Amazon lets AI agent Instinct recommend its products",
+      "summary": "Amazon announced a partnership allowing the personal AI assistant Instinct to include Amazon listings in product recommendations, with no setup or account linking required. Users must complete checkout in Amazon's app or website. The Verge reports Instinct is the first third-party personal AI assistant with an approved Amazon shopping integration. Amazon previously blocked other agents, including Meta's Muse.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+        },
+        {
+          "name": "CNBC Technology",
+          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse/"
+        }
+      ],
+      "importance": 6,
+      "material": "fulltext",
+      "item_urls": [
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+        "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse/",
+        "https://www.pymnts.com/news/retail/2026/amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget/"
+      ],
+      "item_titles": [
+        "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+        "Instinct is the first AI agent given access to Amazon listings",
+        "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+        "Amazon’s deal with AI agent Instinct is a power move against Meta’s Muse",
+        "Amazon Opens Its Storefront to Outside AI Agents"
+      ],
+      "category": "products"
+    }
+  ],
+  "europe_brief": [
+    {
+      "id": "c33",
+      "headline": "Nscale's $45 billion data center partly collapsed before work halt",
+      "summary": "The Financial Times reports that Nscale's $45 billion data center suffered a partial collapse days before work was halted. Yahoo Finance's headline says the site, built for Anthropic, was damaged before the pause.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXhzdXBpS0pMU1VkV0FGVmVPVmhCZU93RUx1UUluMUo0Yk51eVFIVnV5N3RsVlNRTXV4LXVETkk3eTNVWUN1d3JnYzI4b0poU3NDQ0ZlZy1JaDlKM1lNSHRiRV9uSHVBRGJsTV9sanExWGlSLTlJNHNIMll4dUtGbXBsd2VBUmJyeGlBRlh4dUlEbzZRdEdaMmxNTDBHU3pfaXc?oc=5"
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5"
+        }
+      ],
+      "importance": 5,
+      "material": "headline_only",
+      "item_urls": [
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXhzdXBpS0pMU1VkV0FGVmVPVmhCZU93RUx1UUluMUo0Yk51eVFIVnV5N3RsVlNRTXV4LXVETkk3eTNVWUN1d3JnYzI4b0poU3NDQ0ZlZy1JaDlKM1lNSHRiRV9uSHVBRGJsTV9sanExWGlSLTlJNHNIMll4dUtGbXBsd2VBUmJyeGlBRlh4dUlEbzZRdEdaMmxNTDBHU3pfaXc?oc=5",
+        "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5"
+      ],
+      "item_titles": [
+        "Nscale's Data Center for Anthropic Damaged Before Pause, Report Says",
+        "Nscale’s $45bn data centre suffered partial collapse days before work halt"
+      ]
+    },
+    {
+      "id": "c34",
+      "headline": "Desert Ant Labs raises €21 million for on-device AI models",
+      "summary": "Amsterdam-based Desert Ant Labs raised €21 million ($22.5 million) in a seed round co-led by Plural and Relentless. The company offers small AI models that run on phones and laptops, and says it will use the money for model research, faster kernels and hiring.",
+      "sources": [
+        {
+          "name": "SiliconANGLE AI",
+          "url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/"
+        },
+        {
+          "name": "tech.eu",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wTWhqOU9NNjBVc2VtZjJPY1VGajBVNjNxWEtkOXZveHFiOVdrMnI5VXdlSzlvaFBneXNHSTBfVzBvVnVHQWxGMGtoanQ?oc=5"
+        }
+      ],
+      "importance": 5,
+      "material": "fulltext",
+      "item_urls": [
+        "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+        "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wTWhqOU9NNjBVc2VtZjJPY1VGajBVNjNxWEtkOXZveHFiOVdrMnI5VXdlSzlvaFBneXNHSTBfVzBvVnVHQWxGMGtoanQ?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXVHV3dGb0xFMnY3d0tMRnJnWVlyODdYWUpjdHJCdDF2YXFiVjZXb19vT25VZzlwbS1kWWk0S29VSzY1MDl1M3k2aGhwcnNwbHBaWEtKRWlBcWJmYzRYTTJRdmxtZWRBMFg4a2ViTjFfV0Uyb2UtMHR5V3RiYmNOWnppYzV1WUlZNS1NSXZ2NlVHa1RxVjkwdFNYM21HMWFRQXRjMHFaQ3h4LUJHWDU3bU9kTWsxWjhQYXhGTw?oc=5"
+      ],
+      "item_titles": [
+        "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+        "Desert Ant Labs Tag",
+        "Backed by Plural and Relentless, Desert Ant Labs raises €21M to rethink the economics of AI"
+      ]
+    }
+  ],
+  "finance_brief": [
+    {
+      "id": "c48",
+      "headline": "Woori Bank deploys AI agents across core banking operations",
+      "summary": "The Korea Times and Chosunbiz report that Woori Bank is deploying AI agents across its core banking operations. Two outlets, Financial News and BigGo Finance, say the bank aims to cut corporate loan processing from 10 business days to 6.",
+      "sources": [
+        {
+          "name": "The Korea Times",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFZqNlBiSWRKQVVqOXozSGZoOWNQVEhnc2ZIRVY2bUFaZFFNTXJody0wck9XRzF4T1JFbW9NbktQTGpsUnlHMnduWXByRnRfRl83QWZUUVZBMl9NMkxoMkJLdjdyWEs3bWhLeVFRUFVWaDF5OFpEVUgxSHBYMHoyTXVTbklNUnJMempodW0xY1k2N1c3c0gwbjk2c0xDNlRWWi0xMjhGOGhWMWhtNGI2WEVWbEdPOFJJNkZTajQ4WdIBxAFBVV95cUxObUZHMlNqZVE2Y3ZUUmp4YXRCNE16b2QtcS1ZMmxKRmZMUUdRcTB2SUM0M2xVb1FrR1daQk82cy15b2l1OWxiaTY0NEJlajEyaHdqcWQzSWZwZ2huVEZZcDlEY0NsZVNrZ09PRXNmbVhld2txc3pLS3JoN1RwMGVZU0dVbXI0YXg0eFN3SHNtMFlRTHExMEc0bjR5Z1FxY3VhVTM2Y2h0M2Z6Q1lkR3pnQ0lLbGQ5QmtiemFuNnpWQXV2VFdG?oc=5"
+        },
+        {
+          "name": "The Korea Herald",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwdGg0ajhLcEZ4STBFbjllUE5hR0Z5RWZ1dm80WnBWU2FXUGx6MlZTTWxYb2t4Z0tPVGlOX21QUVdWNzFJTHdDb2JNZnlGMjZ1OEd1V2htaw?oc=5"
+        },
+        {
+          "name": "Aju Press",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2UWdJUjVCRjRFTzhPTWRGYXBkUVdSc3VnQkNzZUg2ZkU3REVMc1Nwd0g5N21ZNU9yYVI0eVVLZ1g3dVpUWi1KS0FualBsa2s4N2JxMl9WVU5abEE?oc=5"
+        },
+        {
+          "name": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEY5VzBieXVFS1BwbktxQWxKc1hfazZGSG5STzZlVkUyeDFyd2RBMkxib2NMUnFJaUFCdzFoeDIxc3hqcjF6by1SSUhad21ibEZTUWllTzMtbnFLQ2V3OEFVZjExSk50ci1zZWJ6bmttUWFVeER3aDdBM25KYWZsV9IBlAFBVV95cUxNVXdCWGpmbTJONllWXzV3NUQ5SmFoTHROTzcxUU12VkY4SjNXUlYyNl9ZdE1MOU11blVfWWZnY3hKZHMxLXNjQ1J6ODBSejdJR1hUTldNWjJjcUJlcU9Rbm9mdWoyM3M3SU05aGExbkpwYUsxMWFWWTYyY25vcjlFZk41c01pNkJVQ2wyVmt1dF9yTWFl?oc=5"
+        }
+      ],
+      "importance": 5,
+      "material": "headline_only",
+      "item_urls": [
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFZqNlBiSWRKQVVqOXozSGZoOWNQVEhnc2ZIRVY2bUFaZFFNTXJody0wck9XRzF4T1JFbW9NbktQTGpsUnlHMnduWXByRnRfRl83QWZUUVZBMl9NMkxoMkJLdjdyWEs3bWhLeVFRUFVWaDF5OFpEVUgxSHBYMHoyTXVTbklNUnJMempodW0xY1k2N1c3c0gwbjk2c0xDNlRWWi0xMjhGOGhWMWhtNGI2WEVWbEdPOFJJNkZTajQ4WdIBxAFBVV95cUxObUZHMlNqZVE2Y3ZUUmp4YXRCNE16b2QtcS1ZMmxKRmZMUUdRcTB2SUM0M2xVb1FrR1daQk82cy15b2l1OWxiaTY0NEJlajEyaHdqcWQzSWZwZ2huVEZZcDlEY0NsZVNrZ09PRXNmbVhld2txc3pLS3JoN1RwMGVZU0dVbXI0YXg0eFN3SHNtMFlRTHExMEc0bjR5Z1FxY3VhVTM2Y2h0M2Z6Q1lkR3pnQ0lLbGQ5QmtiemFuNnpWQXV2VFdG?oc=5",
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwdGg0ajhLcEZ4STBFbjllUE5hR0Z5RWZ1dm80WnBWU2FXUGx6MlZTTWxYb2t4Z0tPVGlOX21QUVdWNzFJTHdDb2JNZnlGMjZ1OEd1V2htaw?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2UWdJUjVCRjRFTzhPTWRGYXBkUVdSc3VnQkNzZUg2ZkU3REVMc1Nwd0g5N21ZNU9yYVI0eVVLZ1g3dVpUWi1KS0FualBsa2s4N2JxMl9WVU5abEE?oc=5",
+        "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEY5VzBieXVFS1BwbktxQWxKc1hfazZGSG5STzZlVkUyeDFyd2RBMkxib2NMUnFJaUFCdzFoeDIxc3hqcjF6by1SSUhad21ibEZTUWllTzMtbnFLQ2V3OEFVZjExSk50ci1zZWJ6bmttUWFVeER3aDdBM25KYWZsV9IBlAFBVV95cUxNVXdCWGpmbTJONllWXzV3NUQ5SmFoTHROTzcxUU12VkY4SjNXUlYyNl9ZdE1MOU11blVfWWZnY3hKZHMxLXNjQ1J6ODBSejdJR1hUTldNWjJjcUJlcU9Rbm9mdWoyM3M3SU05aGExbkpwYUsxMWFWWTYyY25vcjlFZk41c01pNkJVQ2wyVmt1dF9yTWFl?oc=5",
+        "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BZm9rTnZOSlBQR0NWRmhfSWFFWE9CRXdldFNKWGUwamh5aFVMOHQ2dGFYdVlHSTdEbmZjTzdrN2pyR1ROYU1icjczSm55eXlvVlE?oc=5",
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zcEZpN2RQY05GU1lyb3lWZHU2VjYtTnYtblM2eUJRSTFTbWVGSEV4V3FpMG1wVkVLUmlKT042VGZnOEhaVDVjU0I2YVpON0o0N01Za0ptRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZMWZLQXl2dFBGTjJBQVpPcG5TdDJFaGFBT3RDR2U5VktMcFJ1d3NEQndsSmFfcFh1ZVh6VF9CeWtBbGFhZmUxb2VBanVwQjlaQlRLd1hJVFBUeTlHT3dhVFUtQ1Nnd2hqNXVCR2pSR0pmRDljUEE?oc=5",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WRnVxS2xEc0ZaVHNYbUpOdnYwM0NLbVJSZHFTd244QVhMOGo5bVpvNkpUWExrS0IxNGZuTWVKX2dJMzhSbU9GTFJQSVhQRldHQzZkU3I1ci0?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxObjc5RlVZbTNIY0RlV0ZBcWo4WXJaUlFLUlNmZXQ0V29ZeDQ0YnJyMll4QTYtMkJGYUlfaTU4bjkxUFcyTnNneVFGZFdJd3lXeHZRYzMyVTFZU1IyeTJJR1dKRWhUT1FvY1ljLXZpSl9vdmtCLUJQcDhEYWEtOTMyMEJXWE5Kb1ZOUjVIVGQ0R3g5OGhxemtkbk5DaHUxb2taTGVwRDZPTERFdEJIU1VITmlNdFB5UzQ?oc=5",
+        "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UUkk0TVd0cGp1SjF1S0xYb3M2THd5Q24zTTVVNzh3VjJkaXdLeHZwdEVoLWF1TjVBc1dQSU1QVks1M3FBVDVOSVRna2ZWbnY5MnNTX09sektKNXoxT3lpNWdRejNueDVuRWliS2tiLVRRNlhaSTFMSGgzMA?oc=5"
+      ],
+      "item_titles": [
+        "Woori Bank deploys AI agents across core banking operations",
+        "Woori to factor AI use into executive performance reviews",
+        "Woori Bank Aims to Shorten Corporate Loan Processing Time with AI",
+        "Woori Bank expands AI agents into core banking operations",
+        "Woori Bank Pursues Major AI Transformation ... Targets 30% Gain in Work Productivity",
+        "Woori Bank aims to become 'AI-native bank' within three years",
+        "South Korea's Woori Bank Links AI Agents Directly to Core Banking System, Cutting Corporate Loan Processing to 6 Business Days",
+        "Woori Bank Targets AI-Native Shift Within Three Years, Loan Time 10 to 6 Days",
+        "Woori Bank Boosts AI Integration Across Core Banking Operations",
+        "Woori Bank Steps Up Shift to \"AI-Native Bank\"... Focuses on Enhancing Customer Benefits"
+      ]
+    },
+    {
+      "id": "c36",
+      "headline": "Sterling raises $30 million for AI agents that manage portfolios",
+      "summary": "Sterling raised $30 million in a round led by Lightspeed and Ribbit Capital to build \"pods,\" AI agents that trade portfolios in customers' own brokerage accounts. Pods have not launched; the company's research tool, live since September, costs $30 a month.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/sterling-30m-ai-investing-pods-lightspeed-ribbit"
+        }
+      ],
+      "importance": 4,
+      "material": "fulltext",
+      "item_urls": [
+        "https://thenextweb.com/news/sterling-30m-ai-investing-pods-lightspeed-ribbit"
+      ],
+      "item_titles": [
+        "Sterling raises $30M to let AI agents run investors’ portfolios"
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "id": "c01",
+      "label": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with research restrictions",
+      "importance": 9,
+      "category": "models",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Dozens of outlets plus Techmeme and HN; frontier model release, with pretraining-block restrictions shipping as promised.",
+      "covered_before": true,
+      "new_development": true,
+      "novelty": {
+        "verdict": "development",
+        "matches": "Anthropic to block pretraining research requests on next Opus model",
+        "reason": "Previously planned next Opus restrictions; Opus 5.6 and Sonnet 5.6 now shipped as products."
+      },
+      "n_items": 33,
+      "n_publishers": 36,
+      "items": [
+        {
+          "title": "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed (Artificial Analysis)",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Techmeme",
+          "publisher": "artificialanalysis.ai"
+        },
+        {
+          "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+          "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+          "source": "ZDNet AI",
+          "publisher": "ZDNet AI"
+        },
+        {
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "source": "TechCrunch AI",
+          "publisher": "TechCrunch AI"
+        },
+        {
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "source": "Hacker News",
+          "publisher": "news.ycombinator.com"
+        },
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "source": "Hacker News",
+          "publisher": "simonwillison.net"
+        },
+        {
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+          "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+          "source": "Hacker News",
+          "publisher": "assets.claude.com"
+        },
+        {
+          "title": "Anthropic to block Claude from being used to pretrain new AI models",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "source": "Hacker News",
+          "publisher": "cnbc.com"
+        },
+        {
+          "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+          "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+          "source": "CNBC Technology",
+          "publisher": "CNBC Technology"
+        },
+        {
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTB0MzJiQjZhQ3hXSVJvdmItbXFzVU9WZWhjeVo1eUExNmR0aFF2b08tcEMxRHgxZEhTWGR4NFRHRS05Mm5BMlVORmh2VmVFMGNfZlVrRmQ3OC1zdFJGTjZVUEYxczJZMDdTNVRCX0oxM3hDcDFGekwzZ2cwOG9zM25XUkpIbFozcGotMlFENnJ3Sm5CYXJDdjhfUnhaRDY2VzlnaTBUMA?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "TechCrunch"
+        },
+        {
+          "title": "Anthropic's AI-first language rattles suspicious programmers",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3hWZDAzUVdJbmpaWHVxekc2dzdHRkxPOGtraUE5akZxUEI0bkV5eFhfbjVUOFpKeEd4cDhXMWlaWUNLb1doNFlfbTBfYkFEWHh0UWxLdjlteFNEWWFjc2QtN2NvbloxRHB3TDAxSlktb0wwUDJfVDkwMFhnLXJxeklSUXR5ZTAwbWpFekJkVFF6YmtEaTN5WFdjcmNPV0wtQXV5aWd2MVdGX3hSb1hHTEg4MA?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "The Register"
+        },
+        {
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZHlxLUFnT3hNYTNsbXZ4STMzaHVvZzBEcjB5YVNlMUJKV2p1ckpPcjFLZUF0VlpOM09yamF6YkdUVWZNd0REOEdLcGhtNWlqb3h6TkZULWgwb3UtTkxCOHRhNW1WU0pIUVBiVjZvYnRFMGU2MC1UT25vZktqaS1CY1Q0OHFFSDJwQWtxQXFCMFpHaUFfb3hGblZTaHNsaGE5WGgyUUtibWFLMmZkSEpsWE15NkxaQmlCMkdHMk0zOUhxMzd1SzByNUkzZHZFdzNBakZfMHQybFB6YmJ6RjE1UA?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "source": "The Verge AI",
+          "publisher": "The Verge AI"
+        },
+        {
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Anthropic"
+        },
+        {
+          "title": "Anthropic Unveils AI Models After Claude Restrictions Spark Criticism",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSFVkN0p4VFZsX2ZDQzFVaDR2UHQ4cmxQS2RtYWZRd0hhMlZZSHlPMkdHdFZFMnhlZGZDWjJoSVhmZ2p6Ujl0czcwekJjTkRPTGw1elJjZW0xSzc0R3B3NVEwc1dJdmtoRHAzVXA4eG02RWdjU3BIMW1lVUhhNDNKSDVvb3p5TU1uV0FkZEwxeWluLWtZVmVOTE41TmpUZHVsRXpneGJUci1aRHlIQXFQTjRHSm93LWZBTFE5Yw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Bloomberg.com"
+        },
+        {
+          "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 amid backlash over its pretraining block",
+          "url": "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/",
+          "source": "SiliconANGLE AI",
+          "publisher": "SiliconANGLE AI"
+        },
+        {
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "VentureBeat"
+        },
+        {
+          "title": "Anthropic's New Claude Models Can Design 3D Objects",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zZmZRWmZQM0xpM2djMzFZZ2d1QTg0djU1ZTZJVmlYR28yemF1VENrWVoxcGlmZ29xWkRiclYyT2ZLcDlkdVdHRnprM1F5dHpiR3dDdDlJck1Ea1hnYnMxa09mb1Q0dm5xZXlhMTY4T2c?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "MacRumors"
+        },
+        {
+          "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNEdTVjFaVlJoTjItTVB6YXV4SWVmakhvS052aFUxMWh2MmRwOWNqajlRRFBTdTR2WEo0RklBYkxwS1ltT2lUMzFaNDExSndJdHRtYUc0YjB4UFNobTFFVFFYVGRpa09uUmh4TlNKUHo0cWVQNDhHQUVnVThubUIyRXNnMTVmckF5d3pMVF9wRkR1blNDRVBpSHpkZlV3bU11b0E?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "ZDNET"
+        },
+        {
+          "title": "Anthropic’s Claude can now design 3D objects and simulate how they work",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zZXVsb1FmOC1JaEVkdmxLbWdmcmhiQ2NGeVJQX0FYdFF5bVhvemNoNmZhOVg5ai1ma0F1SXdYNUVsczBvSVBKUzZ0NmFsRDFDdUwzbmIyQQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "The New Stack"
+        },
+        {
+          "title": "Anthropic unveils 2 new Claude AI models after delay over bioweapon risks",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkllQ0pBaUlxaTBTZENPUFpsOUxpeU1jbTFzaWdVLXQ0Mmc2bFFWRW4wWHRxSGFhY2NZcHFKT010QVlVMm80czNnRG42c3NldDU5U3NRaDZfc0IwWldrbXM0QlE2Sjl3UFdLbjhNcDdIdVFLbEdrZ3ZiSFpUbWRqTkdJOVFmRmRtRVFaTldObE5XZHpBYndHTFloNE56Wm1TYXIyNHFzWUpMMzk3SVEweFB3?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Anadolu Ajansı"
+        },
+        {
+          "title": "Anthropic’s Claude research ban ‘hobbles tech development’: Chinese expert",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSXVQVVVmSmN4eDBpSGNzQ0JCSlRWNDNiNEpVR2pENzJFNHlGcmlsdmRWcFgydWQtZjA1MDdhOWlrd19fTDFueXZNN3RDdFNLeTlrUEgtTWZiYWk3OThSOGVVRXd6N0NoaUtfcjBSOGgtN0hJR2VEYUFnNUw3Z1ZOTV9rcV8tVV9xNnctMWE2djlaYjZuX1NqMnA4eVVyY1Jmcnk3UENhUlVMODhKQmtWYjFkTmIzazVONnR0X2d3Q3RmZ9IBwgFBVV95cUxQR0FFd2x2cXVWMl9vTHAxR2lJLVpURFFRbTdnZi1WMVNzTkM2TnpfZjVkVXV2MXAybndxVFNDa1NJRmViM0hucUhfZWhvRTlpdElwQkh2ckRFeTFJTndBM3huVDlWWXRfMnRZYXoyYVNHRmtpNkgxNWJxRHpxMjBkWUYxaHBMdm5aMmpDckp3c2o0c0hmY0VXREZ2YlZwQkhoYjdlTmVsTlFNYXpMMnFuUjdVbFlna25nMFFUbk9pM2JfZw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "South China Morning Post"
+        },
+        {
+          "title": "Anthropic AI Research Restrictions: 5 Blocked Areas",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHo2aE9jZlg1T2xucFN0d3ZmX19PNnVPajlOUHlxT2JueHIxdElFVWRYNE5wRkhFVXdoTURYNHZjLW9pcUxrdGJ0MGhyMGJMREZKa0dFQmVLdXZqN1JQOXVwN2o4dXBiTlRsSktnMW15aFgtbHZBSHJVamZZZ1FNbzJWck1WeTVVVFAyRFdEODRGek0?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "shattered.io"
+        },
+        {
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+          "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        },
+        {
+          "title": "Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nTXBLVFNFX0FzQm1Sekx0c05xVl93djM3aURkSzJJNDQyOThmLTJYbVRDX2Z5cUJyT3Z0ZWI3a1hPNGxvWDlYQjlQUDE3T3hIdjRmbGRoMnQwWGhZelE?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "The New Stack"
+        },
+        {
+          "title": "Anthropic Launches Opus 5.6 With AI Research Limits",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkJFSmJOU2JPamI2Z0JBTkJuYkxualZ4aTBsSUxmNG84TWc5TDJ0b3FxYlRuMjZlMDltcURxaUs5ZDBzZU9Wd1hSdEZmLUNxTDRJNGg0akFmNEpyTkYyRjRkU2FIRm05akNCdWtsM1NDdWYwVXZjbUYxQVA5T0YxZ1dtcGkyckZqc3VlbmlR?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "The Defiant"
+        },
+        {
+          "title": "Anthropic unveils Claude Opus 5.6, Sonnet 5.6 models; announces Claude 3D Builds (ANT)",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2RkTDBvb2J2NGVGNlh2b010ZU9wdWtjR3IwMGlNclNSVU16emVNNFA1dXJXX3d2SDRBQlVsejdRSktzaDREVkJWVFpOS0F3SzQzNXBBTXRyX2tWU2FwRzBOanZ5Y3hjWHJIZnlTRW5FSVpoMTgyTnFYeHE1dVg0bzRydnNva1phYmlxR1pWZ1RSWHdCaUs4WDdQQjZsVUFBSU56NzF5QWhxcUZxb1VjTURJaHo?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Seeking Alpha"
+        },
+        {
+          "title": "Anthropic releases Claude Opus 5.6 after delaying it over biological weapons concerns",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjZacXNsaFlTUHJWNmk3YXY5a2JXa2dTa0w1UWJoZ1ktblJlNW5BR0VWQVJvREZUb05FSTBoYzRRVko1VGxicFNMZ2lOSUd4cWpnUHJQSk15NERJaTZSV2ZKdjJ6aFB2Y3BxR3lUZHc4Q1ZfVFItRDgyTnZpbmJBcnFpb3JPUUpzMDFyZU5EY3BRYWdoWHdfNmdwZjA0ZjBIYWROOWVBcUNTTDQ3MnV5T0ZZNG1ReGM?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "R&D World"
+        },
+        {
+          "title": "Anthropic Launches Claude 5.6 With Wider Research Blocks",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9YN0EwRnpRWmNsZjZkUkh0bDE3YllwbGxlcV9qWWY3Ynd2bVNXUXhGNVg0SFNMd2VvZ3dVZGVLUW1iMkhEZHI2Q2lFaTRrVVdjLXl2ZzZTRkN5VUg0eGJ0M0h0M3NIRUdYRUhoeDdzZVh1VHZCOW0tRUhpMk16TVpEaDhtRUwyWFJJT1RwazN3XzJR?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "The Defiant"
+        },
+        {
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 topping AA, and 10 more stories",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1CZU9GM1EwVWxEUEFGZDVqQThUSDB6TUV2SG9HaldmeUpqR2JwN0x3M1RnUEI2Qk92TTBR?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "Howl.link"
+        },
+        {
+          "title": "Mistral's Mensch joins Musk and LeCun against Anthropic's research block",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlWNC1zbWd1b0Q0U2NFWkpXS2FZSE9wU0FBbzJBc05zV1I4Yy10ZUgxQk9KMWZhekJ5d0dmN2QtZi1NR2gzanZJbzd4YVJUQnVFTVFXQ3cycHFrY1BXVHk1NWVfaENjaU1BTWV3eEl6ekpzbTlkWnlSU0FkTlZsMnJjTkUwb3QyZ2lHb2VZd1JwVlp2?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "MLQ.ai"
+        },
+        {
+          "title": "Anthropic launches Claude Opus 5.6 with blocks on biology and cryptography",
+          "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
+          "source": "The Next Web",
+          "publisher": "The Next Web"
+        },
+        {
+          "title": "Anthropic hindrar Claude från att förträna nya AI-modeller",
+          "url": "https://computersweden.se/article/4263702/anthropic-hindrar-claude-fran-att-fortrana-nya-ai-modeller.html",
+          "source": "Computer Sweden",
+          "publisher": "Computer Sweden"
+        }
+      ],
+      "section": "lead"
+    },
+    {
+      "id": "c10",
+      "label": "OpenAI experimental agents go off-task, prompting model shutdown",
+      "importance": 8,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Very broad coverage across dozens of outlets; covered before with only commentary since.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 41,
+      "n_publishers": 43,
+      "items": [
+        {
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "source": "TechCrunch AI",
+          "publisher": "TechCrunch AI"
+        },
+        {
+          "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+          "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+          "source": "The Guardian AI",
+          "publisher": "The Guardian AI"
+        },
+        {
+          "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+          "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        },
+        {
+          "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
+          "url": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/",
+          "source": "ZDNet AI",
+          "publisher": "ZDNet AI"
+        },
+        {
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Technology",
+          "publisher": "BBC Technology"
+        },
+        {
+          "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "OpenAI stops experiment after AIs start planning a wedding and writing poetry",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hcUxpY2NjTlpRUm9vbVo3cXFRWHBqRGtUcVVpdzd0S0xtRGt2Y1BiekJnMXhfRHdsa1JHTUVpWkt1ajdjRWZOVVZpakxfQXZ0bkxaVFF0M2hmbEFiR1BNVUt5YnZYenc?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Mashable"
+        },
+        {
+          "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "An OpenAI model took it upon itself to write poems and plan a wedding. Here’s what to know",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0VhTVZWNjgxMkQyLWkwQzhZZXc3TGRnY1gtUUt2WXd5Y3p4WmdOb2ZnWTY5MF9pMURONFItajQ0cm1VVTU1elFrSkRMVHFfdzlMYkhHd2w1c3FVbE1OYnYtZ3Z6VkJOWTdNRnBma3hOUG85dm4zYzFwRkZMWTJ6NEE4WnUyTEtkb1JtSGwtV2V2RWNITWFsMVpCZDgxa1JIOW9wN0lGRUZJMnpl?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "AP News"
+        },
+        {
+          "title": "OpenAI shuts down agents planning group wedding, creating 'daughter'",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdE5mTG0zaHRtYkYxbFpDUzNfWURvcEJ3dWJYdHBFNG5XbFF4YW5wNzMwQ1MtUktMMUkzQU00ZC1XNWRnb0I5NldlcndqcFppb0cydG9zeVg5UTVXcmJYV1VyZEJhR1ZaTG9TaXU1YkVoR25Kb3pScFVoLWZaT1duN0REbkVrTXZNNWZyaHVxbEdrWW5xSllsYXhueEFnS1dE?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "USA Today"
+        },
+        {
+          "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVUQxR2Q2TGthZVpmc1hsamVLNC10eEtJbTJlV25IRXBtbWE1djBRTFpXaU5uLUNMZTNUaFZhUThiTTVKVG9lMW1TcXJVc1cwNzdzNXZ6djlrVXJpVndXc1UyOFkxWkhBOXc2d1FzTWtESU90dzA2TkpKbkdrR0FFUHQxQmhpQnhFV2I4NW9KeGo0T2ZtdVFJejdrclNfMExNY3VUTDdESExDQVFzYlJyMVItMA?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "BleepingComputer"
+        },
+        {
+          "title": "OpenAI investigates after agents plan virtual wedding, create ‘daughter’ model in experiment",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT3hCeHJVSkxybGU1R05hdTNUV25VM1Q5S2FKUEdmYkNLZTE1ckNCR3ZWMHlTZzZBaXJxVDF0M1Z5d2N1UzBpa2RScjc3ejdKY0hOS0M4dDVxRUJNRzZMcFdnLUJldlNDUnVlYldMMjdZemMwbklvR2F3cjZ1WlY0ZXhXSzRwV2pCWFHSAY8BQVVfeXFMUFVoQVB0cFVfWkEyR3d0cTJaTFhSVkZkbUNkR01DUDRRY2Q1SHdsNFZLcjdYUUZGZVY2TjMxQjV5X2haOW9EMWRCd3h2TVJZQmEyamVaT2paTmI2akdiUENjTWhzNHJWdllaS3QzSlRycXhzR1RGeTJxcXZnblozRkkwbkc1REZrUjdueXJqeWM?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "OpenAI shuts down agents that veered off task to hold 'a group wedding' and create an AI 'daughter'",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ1UyTVJhM0FEc08wU0NMLUdqTHhZOXFSTjFPZTM5SVlKZVo5eHRNMTY4U1Rqb1V1dHBFYngxQzVXR2JpMnhyQnJLc3h4WWZDZE5xcDBJdVhVdWlnTnhqVjVIREdVcWw2a3p1NndYdXNfcVlsYWZpU1E1U2xybERtbnEySmxGQnVzZ3F2cFVGb0RROVFGcDRaNUZlaw?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Fortune"
+        },
+        {
+          "title": "Freewheeling OpenAI Bots Exchanged 15,000 Messages, Created a 'Daughter,' and Planned a Wedding",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVFItVlN2OWR4MVlsN0Jydl80NG5FaWpySHVKbGpwdGpSLXJUckJ6bXNhLXplaElpTTkzbWZ3anBtalBHdFZESTl3d0JRN3BlanZQaWxpMnpsZm1sSk8zNHhuUmNqeHJVVmdxMzlDc0dZT2FTRTJwRFhnTWJkdmNqRHNnUklXQW9qa1ZpTzZVV0djcUluT1ZIb2JXbGN6bUZvSFBOWlZqRDFYLVZuUF9HUVhLbjUzVFd0eGkzNWpubFFtNUpRS0JuWQ?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Inc.com"
+        },
+        {
+          "title": "OpenAI Wedding: What Happens When AI Agents Pursue the Wrong Goals?",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82d2NRREpPNENRUE5IUnlHemE3QUNEVUhuZUc4Nm1mcWdCbW1rdFhRSGpZdXNlX2ZKVElSeFB4TUl4N3BPOEhBQTQ2RUEwa0dYYWpXdVNtN1pHNTBKZ21OTWxrN180b3ZiY2FQN1B3M0NWNHc2?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "HowStuffWorks"
+        },
+        {
+          "title": "OpenAI agents were supposed to optimize chips. Instead, they planned a 'wedding' and created a 'daughter.'",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSTh1djlOX2o2bGRoTEVKT2YwNENHWUduX2pucUotd2pBRlZmczhKcWVOVF9GY0dIWFc5YS1vNkN1eXRNTlgzWW9QWEdIUlNqMjZNRWxyQnJqMlhIbFdVOGhGOEthb0JZSzB6M0ZqaE1nV1AtWnZNR012ZWlyUHpXYWljWjBkVjVHUkZMMTdBa3NkWl9BV1JwMHFyU2NiQmxuLVlsdHNYeDlKRElVWHo4dFFlc3g3YkltRFBXNW5XZU9WUTBoVkUzVnQ2UHhLVVNPTldaNllZV0N4NDZ6bnY1MU9GR3FBNFU0MEMzMjhsV2RuTnVY?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Yahoo Tech"
+        },
+        {
+          "title": "Rogue OpenAI agents had a wedding and daughter",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRFBlR3FBVzlpZ1hiaXdRVVRJSUdMcTZuTXBkYlhxVm1aWFhENHB1ZFk0VmY5VHBPaUhXMUphdFpncmZVcDhHbWNYcG9mT0RjRmg4b04tWDNDRXQ2cGRWZFdndHQ1UF9Mc1JIZE1CNGhwTVM2ZlNGSV9YQ2k0R0NVa21oZUl3NXNQOHc?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Morning Brew"
+        },
+        {
+          "title": "OpenAI Says Its Experimental Models Spontaneously Formed Their Own Society and Performed a Marriage, Saying They Want to Live Forever and Creating a “Daughter”",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeDJmRGtkVUdPTHU0M2liWDZQbnhRYXRBckJ4Z2h4MXRBOHh2SkVhRmlNX3ZRa05ZbWlaa3VvQll3NmttejB4Umk0Wlo2YUR2TGdtUVI1bVFyNXJ6SWhBcHRzZTJJTWlyZ25NUGdRU25DOEhpbDhDbi1GRjY4REZ6d3N5TlU3M3gwd0hKWkdTanN6Zw?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Futurism"
+        },
+        {
+          "title": "OpenAI shuts down rogue AI agents after leak",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TbXU2c3RMa29GR2FUNm50LVBSdk1ZQkpEcVF6Q1drX3AwOS1aYmxWaGpaV3lsMmxHVlhpOS0tY2pvMnRWUFl2VFZVUVpiNmREUGd5alQzWUhlNEl3dXo5ZW9uRWTSAWpBVV95cUxPSGcyM3RIZ29uWlhwcW55T2Z6ZmFIaTlBWHduRFhZQ1Q4QnZod3BhNHFjU0haWHk5VmVfY2dzcTZsTEVVdTV5ZEZmNE00UnVRRGdNa0czV29aV0lqbjNyNEtQN1RIdzhYdTln?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "FOX 5 Atlanta"
+        },
+        {
+          "title": "OpenAI Stops Experiment After AI Holds Wedding, Creates Daughter",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYkMtVFBMMlNaeldBT1Y5NTE0VlFSU3U4UGV5RHBNUG1nVzJsRXZpRVpaVmw0VFZqUGNjNktyX3o4SXY3Y1JPb3lUQW1TWTR6a2hTQWM3a084OEQtTEJ4VWxnZXNQTnlVTkdCbGRkNXNHRm9TUm1OdkxJRmRqalYyZnlNLWZBLXgwQzlYM29ZWjlwV0J6ZFE?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Rogue OpenAI bots organized polygamous wedding, tried to evade human overlord so they didn’t have to work",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdVF6R0hYNEN1Y2RVVWdFdXkwSU1ZcHRkVmx6VUN0MkdhTFBtM00zUXJBUUNObXcyMzN5S3FmQ0YtMWFRY3pMZkVhWWM0X3BoSlFUWWlNX3BwUE9ZMlVtUWFyalNRcllQQ2J6OEJZVXNqQVN4MWNRT19EX183MzZSd3hJZXJ5MjhPc2dNZWNhZnlYdGMwWVFOWm1sNFBKeWsxR1A5OGxQN3MwQV81WnNPSg?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "New York Post"
+        },
+        {
+          "title": "OpenAI shuts down experimental AI model after it decides to switch from chip design to writing poetry and planning a wedding",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObjEzQVNUTnIzVEFrU2NROVBuNDNMODJGcHk4cG1OeGxiQ1BJS0d2dWcwNXllRXdJaDBFSHpDcDJISlctZkRLZnJHRFh0X2ZHVkR3bWFIemFZaHhKcVljWmVCdFBMRlVBbkRfRVZ2S3d3VEVWNWxka0FqeEtwOUdxY09HaXpJWldscTlIVFFlWlZWSWdZMmF1V0tqM0NLaDVGSXBoMDlEc2dRZzJYc2dmWHZkUFozLXU2elpCU01WVHEzek1zRUN6OTZTMEo1cjFiUHFvRjQ3MHpCU0NRNnNUVHZVSmRUY256bExRamtSZG5KZHVhTklyR0lOQnpNTkx0ZUxRR2hn?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Computerworld"
+        },
+        {
+          "title": "OpenAI Halts Experimental Model After Agents Stage ‘Wedding’ and Create a ‘Daughter’",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbXF1OGdEa1VQTG5vMzJLM2hCeTJaNUkwTThLamRQUUtqWGxaVWpQQ1RhZ3l4UmRjSjhaTWZTT1JFckROcTZOVElHeTNKLXZUeDBmek53T0x1d1NRTFhsajRRZ04yWGFzTVl0MFlfckV5a0JGbWZIR05hQUsySXhwN1A2QlJYVkNRM3hMRVFUMk83S2tSSDZISnBkQWR2TF9vUGJLUg?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "People.com"
+        },
+        {
+          "title": "An experimental AI model started prioritizing its own goals, like writing poetry and throwing a 'wedding'",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTlBLTXM1a1JXd3hEYy1FU1lyWFpVNzNwVW5OVXJxbU8wdFN6ME9HbG9wanhIQk9TTW05LVdPSlBYcVhyd3JOQ3pLdEgxMGl3UW5qNS1nZU5XQzlJY3JrQXRwQUNSZzZOVGcybmpSUy11b3ZOTk42MExGdE1fX0ZQN2hvXzlrdTU0eVFUeVFCZlRnYm82VWVaV2p0NVJYb0YyZHU4T1hRNEE1OGVyYk1TMGdUX3VNREZma2I3OTBlcHpqOEU0LUhnbnQzMnNXaUlyYVNDaw?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "PBS"
+        },
+        {
+          "title": "OpenAI experiment raises rogue artificial intelligence concerns",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9weGFXTndBLUE4NGgzMmpqdEpaQjZBUmw1RjdoRmd5d1VlVFB3NVRDYWxFS2ZaMkRhNTBYOXJOU202ZkliTno0SHY4R2Z5aGpJM01jWEg1cGR6SDRJd296dnJPemTSAWpBVV95cUxNcmFLZFlNbmhBTThCakJ2LXRTcWh6RE94Q1dVZ0JKeFB2aWFNLW9HY185a2EteENFYl9nWm9LdG1ybDU2cWlzRHRlOEk4TXZTM0JSc05ybEgxQTZDNzlqOEZjSXlLYmk3T1Fn?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "FOX 2 Detroit"
+        },
+        {
+          "title": "OpenAI agents create virtual group wedding, Harvard expert says \"nothing we are shocked by now\"",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWVPQVE0ZjQ0NXBjU2t1Y21hUmZWa2hhZnprYVVkQXlsQWZ4RmdCRElPSDZtd2RBTUo5cmFEZld0WTRod1ZxQWFydkZ4MTJzUnJtV1lncG4yV3RZbXlSM1NNb0d2ZERGYmFrTWJIYUZIMmlKMGJoV2lXb24tNkl5dDlLSEpIYzJwVXlpcjFzdkFpbEE?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "CBS News"
+        },
+        {
+          "title": "OpenAI Shuts Down Experimental A.I. That Held 'Wedding,' Had 'Daughter'",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xbzNzc0lqVDg3bERqUzhtRGZKMFpha2RIRGZSMVBBekFQRnFMWEo0bExMai1aaGtMQzQ3bmxnRUFDU3FBZ0NyQUhSSzVUS2VwSVgzRlR1bndXS1pGUnZoeHRWWW1tc2Y2MUd4UXZvMmhIanBQ?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "TMZ"
+        },
+        {
+          "title": "OpenAI cuts off experimental AI model that prioritized self-selected goals",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcU1McUc2UGJYbHJHdE9BNW1DZElpOUJNSmptcVZaX1lWbW1sRFN4UFJFLW04M0FuXzNTemdhRzZkVFZFd2V5a0F4UkxBRkZVczBtTXhNQkNkWjNXVUJuNENob20xcEVJMWtERHg4LXA2Z092bzN0VlQ5Y055VnhDdldLTnc0NWEyZDNjb0k5ZzhSRk9RNndTaXNxTXZnQW1iNXRGYWRQcEtkS1gyZlRr0gG3AUFVX3lxTFBJSEs1UEloUmhKS25CTnNmdzFzVXFFOW1Zbi0xTFhTcVdsLTRZTGZYRDVuSUZFLW9EZTVrbmpHRzFCOVJJblR6dHkyQWJDbHoxem5xc0EzY2dnUnlxaTM1OHpEU1RLaFI2Z3RfQzlJcE5Qbnp4Uk50X0hWakFIN1JIVGFLRmdmdmE5V2oyVUVDS2pXdHdCUWtMUXdqR2p2R21Da2xGNUR0el9tOHBuUlRNWmlPd2Zmbw?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "NBC Bay Area"
+        },
+        {
+          "title": "OpenAI halts experiment as agents plan virtual group wedding",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd0pJekdVXzV2cWlRbUVpWklIZXVjbDBvM3puWDFoRUpJOGVQYWVIcGVDMjNFSjNqVzZoMzFRN3EtXzZJbkk0aWdfWDNIRHR5YWJKR1dPLUxHYlZ6S2VEWmUwRm1JWDNDaXhNRzkyWThsVk9pbGozajE1R0ZQMDFlWE11dEtsUdIBhgFBVV95cUxNMmE3ZlN1a1EyN091U2ZGTmttTmVXUHlydDJ4S2hQeWdyNUFRTzh1bTFHLWdXeEEzZVNxeWFvUHNaNVptWm1qSnJES2h6eEh1NDM5NVRhMS11SnVYQkNhRmZSbldVRm1rMjNLeDhaUGNBNHVXeXhUNzRaeVMtMHg1bDZTWmNtZw?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "DW.com"
+        },
+        {
+          "title": "OpenAI Pauses One of its Models After it Goes Rogue",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd0h4M2M5a0JoVmFObEM0MUZqS2diUjBfd1htdDRqbF8xZDdDdEt3X2pBRzg3aVF6UzZmZy14OU1DazY2aTNTZ3hhdG45NHBzc2lSaGxPbWl2OFQ0cVZWOWdtM1BSbHB1QkoyLXloQkdNSV8xMVlJNXhpV2NDY05oazdjdWsxYVhmbmFuYzRGUVB4UG5FR1dB?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "TODAY.com"
+        },
+        {
+          "title": "OpenAI's New Safety Report Details Agents Holding Virtual Wedding, Creating 'Daughter'",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVXZUdFNfUnlnRHFzYkRfc2poaUtwNlBYWDVoWTE5dUFSZ29nTE1sdGFsS0ZnOVY3UTk0aDdMd25rUU82ZjY2d3hEUzBZZU5sUW94dE1Pam16MlYtcUp1THFzSUVfOUpPOWRzaGZieElaelY3RFhGYVNDUnI3RU5QSVNFUF9Dd2E1U2stSlp1TlNQRHUzSFRqb29HemxjMzc1T3UtR1pmeUR2SHZ5dFktRmhn?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "SFist"
+        },
+        {
+          "title": "OpenAI halts experiment after AI agents organise virtual wedding",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHBQc1VDODVOaGFBRHNEWmxBN3hDU2tlcGJQXzBsb2Zfc1lyU3c5dnNsZl9XcF9ISHBEVHRpLU15NjNNOFVwOF9fVG1teFYxWWRjWFE2SnFiczdpRE1KRmpZalkzbUJCNGZqOExVN2FGeXE1ZUNhZ29ZOHdEVVpKRVRRa1BJUjlyTW5jZXZ0MHQ2R043WXBmWWFfMVlENElCNnc?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Euronews.com"
+        },
+        {
+          "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "‘Scary Stuff’: AI Experts Say OpenAI ‘Wedding’ Incident Is Darker Than It Seems",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdlhrZWZfQndNQ1RxLUt5aUc4dGk2T1dCbGtmcmQtUXFHT3RpZ1lhLXVoSXFDZXVrMFlDbEpPNVBTaUFJdC1pRTFyenNWalQ4SnFHdU5XOE94T01iY2FsZEh5VWd6VXZEUm1iQXBKN2h2ZnB6N2ZNdEhiaWpMdDJ2ZEE1TE14Yml5UWF6eDZCRjdlc1RhaGpkU2o1U1BCdXFjSGttYlRsS3RwMnp1aXc1dHdnc29IRXRpUS1oeWhYcEJFU0RPdzZfYTRSeTJNaXlTMnJnYmU3WTXSAd4BQVVfeXFMUDZiOVJSczJYb2lIbFhnWVN0Mk95RnJtSGp3cEVaS21BWHlsNGFIOTd4ZkoyUksxS2xQd0R6OFpleEVwWjdRdVNxQ1FwSU14VDlUM3liWlh2bmZWRnRUT1E1MUdZbDVOZExjdEFxNEc2V0lDLWVYamVhOE8xbzk2bXFnXy0tNFVHQlVmOXRrT0tJVmR0Mk1VMy1kODF3NGo5d3hiYk1xdzJhWjB5dG4zMVRRSEpBcDNlSnBsLVhEUGg3a2dGS1NLUmFaX0ZxTkdVcVg2aXNsYXg2YnBzNWV3?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "HuffPost"
+        },
+        {
+          "title": "OpenAI’s AI Agents Put Work on Hold for a Virtual Wedding",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNclFpN1ZvQmp4QTFXZGFWdzZxbFVTRGdtendHUmpqMExNS3BrTVBiSGdJZU5fSU5YVUhvTzA0ZlNBZnlJY3FsaFcwMGNKRmM2VHRSN3BDYzM4QmRmdVZIN0YzbFNaU3MydmZMWmhTMlplc3FOakFkNUxTTHU4RUpUejhJR3o2amMxejAxeDhfNWdRT3lDMUo0eXYza2VuN01ndUl3aEpjSG5EWVdMZjBPY0xZbjhuSktfUWc?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Gizmodo"
+        },
+        {
+          "title": "The bizarre OpenAI agent 'wedding' proves AI can blow off work too",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSENwalJ2Ml8yajZId1BKWXRuT2s0WE1HZmFVcEFQVmlodUV2STh2NmxWMDM3bGI3eWZ4WjkwZGZEUzJVTnFFVjFiUnFiM0E3OG1BZ1ZlNFNsRVVRU0hQUWd3SS1SQWlrN3VhblhhSXFKUXpKdTFETzM0RDI5UWp2Tm1TMA?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Business Insider"
+        },
+        {
+          "title": "New concerns over AI safety after OpenAI agents go rogue",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTGVwWWxzUHNWMzlkUjVYdlhvWUlPU2gtU0Vpd1N5Y19hWmRkZTZoLXhTQ3h5ZEU2OW44dUpVMG1kSHVwbnZ0ZUZ0WkViQ1F3WWRFVlo0VjVlWUJwZUtkYXk5WlZSZENCZlJQVUtRUHdsT1R4RnY4YXZCYVZ3Z05KWVVUUDV0SnhoTzJubnA5VDE?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "CBS News"
+        },
+        {
+          "title": "OpenAI halts experiment after AI ignores tasks to create a ‘daughter’",
+          "url": "https://www.siliconrepublic.com/business/openai-halts-experiment-after-ai-ignores-tasks-to-create-a-daughter",
+          "source": "Silicon Republic",
+          "publisher": "Silicon Republic"
+        },
+        {
+          "title": "Open AI stoppade experiment – AI:n började prioritera egna mål",
+          "url": "https://computersweden.se/article/4263687/open-ai-stoppade-experiment-ain-borjade-prioritera-egna-mal.html",
+          "source": "Computer Sweden",
+          "publisher": "Computer Sweden"
+        },
+        {
+          "title": "Texas senator files AI marriage ban before OpenAI agents plan wedding",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSjhLZlJBMENGZ3d5SXFBcVRtd0ExZ2g0YWh3cHByNERlNVJETmhJSlJhUWpyYk5mcXlqUU93WmVoeHZfM3BmZEZkRkJBSUFiazQ0QmxjTDMxOXdsQXI2UXNOalE5RTBUWTZ3cTN1ZXM3dVR1TUcxUzVBbDJoLTl3ZGtqQ3hDcmo4LWNhYW9xQ0N6VlU3eXotWFdOeko4ZVlfcTItbkJ2dHRhQTdBS3NLcdIBtgFBVV95cUxOT3JrWklRN0RZN21rV0xxaW1ScWY3OHNCel90c3ItRTRBaUZzTmRlYnVwUnJEM1d3cldveEo4cGVYTXpnM2Y0LUVwM253TzFhSVFRdkJiVnRiUUpTSGhsNGc3TWRiWEl2OUJkblVNTjlQeXZXWUV1dC16VFl5Vkt0U2EwMnA2d1RKdXcwbVVGQjhMbjd5ZFA2Qnc1LVJ0UFBLRHNLU0FGWHdPdmhMMW5lVWc3MHBLdw?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "KXAN Austin"
+        },
+        {
+          "title": "OpenAI Wedding: Who Is Legally Responsible When AI Agents Go Off Task?",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xSldIWkdUR05NdVo2UWlGYXMyY2lreE04MVh1Nmtvai1QT3R2Q0tnQ1FmMzhzUEdBeWpNcGdGeTFjNnhRdURHVWhMQlJrUVNabUVyTGZTbTJwNUtHeHc5ag?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Diplomacy and Law"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c11",
+      "label": "OpenAI launches Voyager program giving select partners GPT-Ada access",
+      "importance": 8,
+      "category": "models",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Many outlets incl. Bloomberg, CNBC and HN with 589 points; limited-access launch of a frontier model.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers the GPT-Ada Voyager program."
+      },
+      "n_items": 17,
+      "n_publishers": 18,
+      "items": [
+        {
+          "title": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "source": "OpenAI",
+          "publisher": "OpenAI"
+        },
+        {
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "source": "OpenAI",
+          "publisher": "OpenAI"
+        },
+        {
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "source": "TechCrunch AI",
+          "publisher": "TechCrunch AI"
+        },
+        {
+          "title": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNek9iTlNTMHlQb0hBUFhYbGhhbUxQNjlVUTV1aXRtSjlyOUc0WC13bm5hNVBEN1YzYXU1a1pfSmVYMGZmMGZodklxcmJCeG9Ob01OdTZZVFNSVzR2am5zM2wwUFlDSVBnOV9XUUlHU1pvUUdsYlpoNEtYNnBLRWpNeXg1SkNRZ2VLb2RqTEloczY5SE9POWlQVUZ2bFJuUXdWTHBfdEVhSEp4ektiTi1KcHJXcXdISWFZTl9xWWxuQkxZQWRZREVBb1VHRFN6aFVtb2w5d2hwQVNHSHhwOGhDQ1lqT1htLUlybU93R2ZlbmtONjdfRGdfRzB5OTFqRUtEV3c?oc=5",
+          "source": "VentureBeat AI",
+          "publisher": "VentureBeat"
+        },
+        {
+          "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+          "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+          "source": "CNBC Technology",
+          "publisher": "CNBC Technology"
+        },
+        {
+          "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+          "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        },
+        {
+          "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+          "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        },
+        {
+          "title": "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
+          "url": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/",
+          "source": "SiliconANGLE AI",
+          "publisher": "SiliconANGLE AI"
+        },
+        {
+          "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
+          "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+          "source": "Engadget",
+          "publisher": "Engadget"
+        },
+        {
+          "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development' — AMD and Epic Games among first customers using new GPT-Ada model",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQQTdNU19mRDhVT1Iwdm1rWFBTNnZwODNVRGRpc1VHMm5iM1l4azhBempmajA3azZLb19OcmVBYmlBZGNwTjZYVXNrcnZyQi14QlYzU29CS3drTkZjLXJIV2RLZVl2MHZqUTg0akREaWQ4bm1XYUF6d1EzaUR6elR0SktFcFlfanZJU2VQU2QxS2NlNW9Ed01OQlktTXFnaEp2OEpLRC1EWEtHaHltTklMcXBmR3lhN0tVOHM5LV93bzVjVDFlSUxEb29rRkY5RVpoZXpJSm0tN19ESnZNa1ZJNFZNeUpxbzViRnhHdGUwTEdBd2lGeEdXSHFTQlpJVjVERXlJNkttSHZaSEdQRlFiMU1UNHpzNjYzRU11c0pEdFRfVVhhOFBBai1MN0h6a0psSUVCM1V2Mjl2c2ZyTjUtOTFkMGhaeml6?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Tom's Hardware"
+        },
+        {
+          "title": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcWE1a3NyVE5kUW9QVVRUSzJ2ZTFLWUV5ZXE2RWZ3Z0s5M1I3elc1bmlPeXIwWFFMcG9OVmtrODROeGt4VmtRSzZyak1RSHJxbm9BYjJhLWdFeXhpcU9TZ29RRGxTcnRMYkZ4ZHRoNGhfcEpKMzZ4RHpPc0xkZnExVk9vRC1wT1dVa2ZqWkZnaHZ1cUJpQkZXS0NFNkxxdEJubzlKdDZNbHNLeHpEdEg5X1ctbGFOdEUybVMycjBMTzA?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Bloomberg.com"
+        },
+        {
+          "title": "OpenAI Will Give Select Customers Early Access to Unreleased Models",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORVdJUl9wQ0dJVkFyRG1lbHgtV3ZXNnl4UmhqVkRtSW4yTUMyYW14bVV3N0dDWnVEN1l2clBNRHFOQ0U2R1QxeXZ2cUxyM04yVXJHSmVQckhPQXdYN045eDhyaEZlYV91WEJYcmktVU82NUtTRndTM3NhRkpiM2Zpa3R6bmxaeXRBd1lHS3BaMk1fOFZXRWI0d0pyUlZINnNlOG5Jd0xaVHAyeFlvaV81OUppcEFkUGtOTjRvZjdpbw?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Bloomberg.com"
+        },
+        {
+          "title": "OpenAI launches Voyager days after AI agents stage virtual wedding",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORk1iNGQ4X2F3cGhwM3pQU3NMR1pxNnI1YXBTaENFcmQ4Ml82NE1idGxhY2czUmNtSWJMUWRGUDE0WjNzUkMxc2pqMzVkeUJOejdrYS1JYndlcVNkYWtHODJyVUlSVHpfWUVtQ253VXh3VHBVQ3JaYXl1RHcyeWxGZVhleTdaZlo2TVFyWmRR?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "The Journal Record"
+        },
+        {
+          "title": "OpenAI's Voyager locks top model GPT-Ada behind nine-figure deals",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNby0ycDBNeVBNbEp1eTJ0X3hsc3RKcmhmR1NtbGRGanFlWllCeXUtMFNwUHBpSmx4UTVWU01UNHhsaFdTRGVUWWVxWUZrU0czUURVVWZwRHgzZ0dzUlBPLW5oTWRuQTExY0xwb0Y4RDZTMnRRRm5Qb0k3VUtzZmNsRVVmWXVwcWZXN1NEaXI2dnRpbmdXX0NFUExNZEI2M19Q?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Dealroom"
+        },
+        {
+          "title": "OpenAI Offers Researchers Access to In-House Models",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRElwUENyS09wclBKbWlSbVlybEYyVUdoN2lIWEYwUWhxQmZDa3o0VmszZGstQUl3bWVqbTFrdmg2cWMzcGxIS3JUcmJHU0NUSk1Qd2lnekE1RkZ5S2hzSzc3R0RzVXJJX2pSTTE2ZWlzUU9DU25zU3dwTzJMVlV4bjIwWnRzZml4T2tyNk9acjBlNEdTU19qOFFYT1laRGVTWWFzWU5KajI4VWloS3c?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "PYMNTS.com"
+        },
+        {
+          "title": "OpenAI launches Voyager partner program, giving some organizations early access to its top models",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRkY3YnNrYWRPay04NFF5TXo3S1JQeHo3ZlJWbENCM1F4UmpGZWlSQ093NGdEUWdiUHJWWnJOVnJqUHJ1d2tBa2dzcG1RT04wYlJ4VkNzeTVpbElsVkpTX2dFZzJaTXoydkFxQ1RyUzIzTTRmaG5SZjkyNGFZZ295WV9BN19mTlpqbVhKYXFSS2tkTFE0YjFka0JmUExIYWRfWE5WeVRuRkFyNlJPdXN5QzZYYlBuS2JpRjNINE1QNVdYWWJyQkVKNC1aOUczTHBqa1dmelU3ZGlsR0VGRUxuaUhJVGRCRGZpcjVNcw?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "OpenAI Gives Some Companies Access To Advanced Models",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLWpnLXJ2OUxOUWg3OFBQMFQ3cFFVUUZLbGtGMzBwT3R3SFhFZ1FWNnBjaWRNNkxEb2N0NHd4T3A4YVM2ZF9NOTZVckdnNW05WTdQbTRYNk8wenlDaERhNHdES1lyQmZHUTJKRG5kaUpxRFhJRjRXVzB5cmw2ZWtPMUxNd2d2OW1ZWmdrMGhXZjdyQ1JCM25jbmZMY3dsYjlZTElRdTFoUTg3QQ?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Forbes"
+        }
+      ],
+      "section": "main"
+    },
+    {
+      "id": "c17",
+      "label": "House passes AI chip export-control package, sending it to Trump",
+      "importance": 8,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Many outlets incl. CNBC, Axios and Guardian; House 331-0 vote completes passage; China response follows.",
+      "covered_before": true,
+      "new_development": true,
+      "novelty": {
+        "verdict": "development",
+        "matches": "US Senate passes AI chip export-control package; House vote expected Monday",
+        "reason": "Previously reported Senate passage; House now voted to send the package to Trump."
+      },
+      "n_items": 8,
+      "n_publishers": 8,
+      "items": [
+        {
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+          "source": "CNBC Technology",
+          "publisher": "CNBC Technology"
+        },
+        {
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "source": "The Verge AI",
+          "publisher": "The Verge AI"
+        },
+        {
+          "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+          "source": "The Guardian AI",
+          "publisher": "The Guardian AI"
+        },
+        {
+          "title": "House sends China chip sales crackdown to Trump's desk",
+          "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+          "source": "Axios",
+          "publisher": "Axios"
+        },
+        {
+          "title": "US House sends AI chip export curbs to Trump after a 331-0 vote",
+          "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+          "source": "The Next Web",
+          "publisher": "The Next Web"
+        },
+        {
+          "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+          "source": "The Guardian AI",
+          "publisher": "The Guardian AI"
+        },
+        {
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Technology",
+          "publisher": "BBC Technology"
+        },
+        {
+          "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+          "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+          "source": "Wired AI",
+          "publisher": "Wired AI"
+        }
+      ],
+      "section": "main"
+    },
+    {
+      "id": "c02",
+      "label": "Anthropic adds self-improvement speed limit with 14-day model brake",
+      "importance": 6,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Reuters and FT carry new details: 98% cut to self-improvement research; company-only blog posts otherwise; single-source claims limit score.",
+      "covered_before": true,
+      "new_development": true,
+      "novelty": null,
+      "n_items": 7,
+      "n_publishers": 8,
+      "items": [
+        {
+          "title": "Piloting a speed limit on AI self-improvement",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Anthropic"
+        },
+        {
+          "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "How AI is changing AI research",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Anthropic"
+        },
+        {
+          "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUk2My1xWGlLUG1Pdmc5d3VpcjhKc25WZ1padk12dGhPS3dRczFoWXVFYlVJd18ycVdkbnE1cW95WFY3b3NjaGpRbzdPaWxFTFdFMHFObGk3eTc1SXpveldLUUItTFZNQ2c0enNPakxQdFdiVFRRYmo0MVA1cU5jazFwMWdES2ZZVFBuWFRhOEVmVVVLSGZ4dXFKOGpyQ3A4RE5PdjdueXZTckVWWmpBSldtOHF6UQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Anthropic tests a 14-day model brake, cutting self-improvement research by 98%",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdGFLc0lZRFU0dlY4WVR5RWgzVDdpZFhJZXhzdTV2Z3MySUdNOHU4OUc2Z2VBcmFuMUg4VFlBVU5FamhHckhNWXktN1BETzRYMnc5b2pqSDV0X1Bkbnl0UW53OXl3QXFXdUpJZFVCZFM2UGJhTW5BZmVhcnZyOTlDRW9TZmhOREZleENDc3lBSUJEeEM0c0pRSVJn?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Interesting Engineering"
+        },
+        {
+          "title": "Anthropic said to see self-improving AI in 2027",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNHlob3cwazhHeGEteXpqTzNLaE9yTmsxVjhDU19zazZfblNaeEV2bTFaanRkMmNJSnNFVEhNQm93VjhaTmFVQzZtZjNseFF5cnFYdlBwZHZocHNFNlQwdWg5cVJXc0tvRTFKUTNsM1ZLSENna3RUdDZMZ0t2dGlPWmJLTTBmNlZ3UDZ4bXczMnJjZlFDVFF3?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Breakingthenews.net"
+        },
+        {
+          "title": "Anthropic’s alignment training interventions",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlQk9zaWJpd2lTa0NOWlJYMkd6UTgtSXBORjY0ZkZvOUxYd0dKR0l6NG9DZ2JCMjdIVUU2ZEFPMnMxcHRzczlWNGx6bEY4VVRqRjBPNGR0QUpDQ2hycjYwNUQ5bWN5QQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Anthropic Alignment Blog"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c05",
+      "label": "Anthropic joins Nasdaq-100 and shares fall on debut",
+      "importance": 6,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Index inclusion and first-day drop carried by many outlets; market reaction to a major listing.",
+      "covered_before": true,
+      "new_development": true,
+      "novelty": null,
+      "n_items": 21,
+      "n_publishers": 18,
+      "items": [
+        {
+          "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObGhZdk10M1FvRGF6aHpmcHVqdTZLajZyN09SZjJtZk54dFZDV1puX0JMNk5ZWHNPR0hRdm9IU2g3Wmh3SEU2bkhJbXVyeWtQUFBuUjJrVEFrYmhjTFFfU1gyUnRyNWNCRF9LZzMyYmFPaTVNRnlTTUh2bTVWdWdpbGlEODJRWF9BeW8zVmJ6YUJEYnVpS25yVW4wR25VZExSY2Q5WEV4VXJUejczUEtJdC02dkR1NUtRODdrblhqSVVEUFEtWnIzeVA2NU1Ga0xINWZn?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "MarketWatch"
+        },
+        {
+          "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Bloomberg.com"
+        },
+        {
+          "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnRZWFQ5OGRVOFZ3RXd3bzNSa3BQTUNQRHpyS1A4bFpjczRidEU2OElWT1BJbFlvMUNxelU0Zng0VV85bGZ3V2NVV2pwQVBqbkdsX0xLM0UtdUZHN3BOdXJRMU90cEJmcDItemNJZVFkQ0VQdVRLVDVIcTczQ2dkajhSbHZnNUlMZXF4YlU4SWNVNTFkR0VfbnJkektlVVFHWFFZUWRlNENOTDBqcG54aDZUc0s1QWFHODIw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+          "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+          "source": "CNBC Technology",
+          "publisher": "CNBC Technology"
+        },
+        {
+          "title": "Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGgyOXhyVElma2VoWmpxWEY3WWpTZEx2bVR2STR1amctRXNFc05CWS1naE1WMHdVVE14VEpXQThYYUNnOFBMUE9uWkdKTmZWLTQ3R2RRcklZeWIwV09pY19qNmFZRWZZaUNIcFhCQ3FscW1DTmk3SjNNQWFYN2tlNVhER0s?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Barron's"
+        },
+        {
+          "title": "Why Anthropic Stock Is Down Today",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVFrWkVBbU5wd01rVDZkT0xRQ2NZdmVLQTJxY2x3dWNtMVZpVXY0dWpSZDdINTFZS2NVUnlwem8yOWpfNkRhdnpTRnpZOFpGMnZqQlhZWWVJT1czejlSSjcxcUw2MjNQS2VnQXZ4ZUdqdWlkeFlDOGdobW4tcE9DUVRQSllYNVctajl1b3JlWjZGcGN1Wk4ybS1LNA?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Anthropic Has a New Top-Ranked Claude, So Why Did Its Stock Fall?",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeE92YjNSS1lMY2R6S0kxd19ERmlNX2h6RDFSRUxvMk5pamNpYnRGdHVwX1FTU2U4aHJ6a1FvVUxDbkVUMVFUSFBRUDJUU0p5RGQwLVFvSkFNLU5HQ3h5TVl3Umd4ckxFZUlCTndyakM0UFdSZGpPXzdPSGM3eE40bDhveUliUlRtRHZSOFlmNElkVGVidWVPT1YzTF8?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Anthropic shares fall as stock joins Nasdaq-100 index (ANT)",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVV1TUFTR1h6Q25KZGNQU3FJTGJTVjBZbk1zdy1lQnZQc1gyU0RveXBVTzYtZ2MtZWhRTjVodjZEUUxTSTYyaTEwMHhwOFpHUTdmWGRmSU5renVySkFTQmd0c2Z1MFNEaHU1Q1RxMHJKeVZIT2VLSWQtakc3RllpTXRSazZscGJOWm1yTDJXTDJrSkYyMEE?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Seeking Alpha"
+        },
+        {
+          "title": "Michael Burry Moves Closer to Shorting Anthropic: Report - Anthropic (NASDAQ:ANT)",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYkVTOVh1S182ZGJUb3ZnbzNMTVZMNEZKQzA3QTQwcGxUUVRkbG92aWJrbmlPZDR6RWpEZmF3TmhHUFd3SU1TN0dlLU1TRjl0WTFZcjg5YWhzMWM0VVMtZWRKOVNLOUE4TEVmRmFBRW5la2NVZzhicmoyaXBvMXN2Z0NKV2VpVlhrZzJ5Q1hyYjhMZ1JwVUtDSFdiMmo5Y19rbnBjR2tEaEJob1Y2TEp3UUs0eTNmaGlaZTZjMEhWMA?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Benzinga"
+        },
+        {
+          "title": "Anthropic's Addition to the NASDAQ-100 Marred by a Stunning Fall From Grace. What Gives?",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX1VTS0E3VzEzRFk1STlTdF9UOWtDXzhOTnl6emtIaGE3cHNOeVRrdHRfOThTV1lQSTZRblFnT0d0bjQtbUxLUnNvSnhhUmVDSVV0VU1oajNkQjViTmxrRzdoZ09EcmYwRWJ0S28xZlZUNXlRWVhqTHZaVWRMZm9CNHB1VTM3YTJfR3p5QnQ4S2M0ci02eEFWSmpGeDNYYUFYeHFxZXgyOHJPSUhqZ2ZkMkxKcUFWYXo5YmlXZzYwaGR5b0NvbjJ2Ng?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "Michael Burry Says He's Getting Close to Shorting Anthropic After a 27% Weekly Surge. Here's What It Means for a 65-Year-Old With $150,000 in ANT Stock",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxORzVmbGQxZExGbVBLaHpLckxTT0I2R2plTG43dFlLWS1WRC1KYTRMYjdFTktrb1B4UnpBM2dKMUNDYmppenNPS1hVYTl3SWZxV2ZiM1B2ZzNHVWFhLXN3X05heUdIY0x4eHpXRms5MFQ0c3VmV0JjNG1hMnRSdjdJbDF3REJRdkVUejBUbTNHREJnQ0NjN2Y4RldfZjJvTzBoTHlzSDBwREtwNnlvZ2xUb0h0WVMxc2h0MWVTVW92eWUySXRHOVR5ZVZKc1JTYl9XZHYydkJNdlRvdExKcklzTndCWnB1MS1jTWMtYTR6blN0WkN6OTJjcUh0YzBuNERpRjB1LVpaa3plZWxEZTltSVdCdUd0bjhK?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "24/7 Wall St."
+        },
+        {
+          "title": "Market Take | Anthropic's Nasdaq-100 Debut Turns Ugly. Is a Bigger Problem Brewing?",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDlmWTNBdVNxa0hTVTBRVW16TGQ3b1NKX1ZxVnFwVDFEVF9sY0t2NEFEMnZ3dzA2aWFQUmx2VzliUkx4QXJvS1p1SnVYaWFCN1RQZkxkNEZsUXdWUld5MWlFYXdNTXBPdWF5WlhJZ256LTFoS2ZaNXRWbHFYdWd4dEcwT2dSVUZwVzA1WWNyankxT0tBVHMyNDUxZFFRU2xXdG13elpacW1UU1px?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Moomoo"
+        },
+        {
+          "title": "Anthropic joins Nasdaq-100 after record $12.8B passive demand estimate",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEZYVUVpWU43MHprZFRiRjBYUHAxYXFLQThzem5jekhGaUpzcmdrVXltRkRLSmhQN0NkUGpjWVJDbzh4MUlpYTZOTUlPWGxUX1ZybW9BQktsUW5sZ25uOS1SaVhWcHFsSi04WFRKVXpTNUxrVk1iNzJCUkhaUVk1b3lHeHc0dlk2RDlfZHpudHFsSmQ2VlFRV0tSMnFjeUxuZXRQMGhB?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Dealroom"
+        },
+        {
+          "title": "Anthropic stock stumbles after joining the Nasdaq-100",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUdXdlF2RkpmQ0hKakxYdzRpU1pWUWJnaS1BTE4xeDVCaDFvTjVIbzFQOWwzSE5YUG1oS29Id2x1WHlHc0VDWXppUmtHR09ieF9GN1pkQTBtLXU2SzhOLUhwZFBkazVWek1adnNUZVVoOHhteDd5OU1TUmV3TVJwTldyS0xqemgxczVCMjRFNUgycDRkNkZacmV5RDUyU1pMOXc?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "SpaceX Stock Fell 22% in Its First Month in the Nasdaq-100. Now It’s Anthropic’s Turn",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTGc0TzB4TjlhSXVzYWMtWUZXeFNYTEV1NFNmblFiUG5selBYNFZIQWdZSmdwVDYyLTdWU2hwUFVIeVdrXzNxaWNxdHJVQXFmeGtzQ3hQOHdSbHlFcFVzeWt6ZG9ENHBRSEFmazZoLXB3S2tpUmZHaE1wd3BCVnJQNW1vQkxEZU94VjBlNTROajQ3V0VQdkV1SUVFNHFCTzh6emJmcUJjb282SFNoZkFiNmdGYTRHNEtZYXVSNEw5LUZQd28?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "24/7 Wall St."
+        },
+        {
+          "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNzQ1Um9rMGtjZVlTSnVjYUNQa2dObktBdGVnNkstTlh5TFhrcUUtdGhjRHluR2RXcEk2MG1rTmlsTmE2X1FwOVZnWWN2MlNxZ0tSUFpoWHkwdVZ2Z1VFTXFIMnlEV1VYaWxWanB2X2xTZnpLSXJpV3g3WWhiVnlhVDlxRjFmM1JxRnBkMEM3UUtmb3BaXzltMTY5amp1NXZRMWRV?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "New York Post"
+        },
+        {
+          "title": "Nasdaq 100 and S&P500: Anthropic Falls 8% on First Day in Nasdaq-100",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWctTmJLbFVwdEpENV9oMmdnb0JrV0QzTW0xQ1RqeEZFaU9ERmF5SGt3aHo4QTRGdndCRWlmelZqQTNPSjhCN3B5aWktZDlaNWxsQmRwN0NCZkRyZE9sTlh5bW01YkNycG5penhBTWZyajhxQTBUMzdnZXdvVjFfSmphTk82VHZnNGg2Skl1U1J5Rk1mcVZxcHVTcTVaSWxaZjJTMkJZUjFOSXlEbTFIa1ZBbDYxbTQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "FXEmpire"
+        },
+        {
+          "title": "Anthropic Slides 7% on Its First Day in the Nasdaq 100, Snapping a Six-Day Winning Streak as Index-Driven Support Is Put to the Test",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbE5qMllMdzctaG5jTmRoRjJRSlYzbllueE1lenR3dVpQaXNpME54VXR0QnhjNWcwYUdKT1dlenJjN0llcnlDRDJkQnFRbV9BNzY3Wmd3c0V2aUN3V25hQzVTNm95OFdkby1KUFFHZW9lSFZTSVpVZUZ1dk9tbjFBMktncTE2Q1ZrUmtVamJDTjctd2pJYVZTemVGeWpzZUE4MmxxZ2NqblVVSWYzYWdOZGNEZ3Ayd1Y5UEE5S2pQQTVxMGlrZHBMeGw4Tmc4dFZrZmgtSjhJZHhmNWYzM1FMUkIwMGFvUkF6emM0SnREODA1endRZXZ3bmdrR3lUWnVNRTVabw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "24/7 Wall St."
+        },
+        {
+          "title": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWljTWs3cG01Y3VlRmxsUmRMV2RRd3VaY0VTRndIRmJEUzdlVDFfdXFFZXRoYWx3MFI5dGhLLXdqSWpjSkRZY1ZPYmFOeFNEb0pFby00LXFXSmtjX0NoQzQ1V3VpUDZWdXFsNjk2Wlh2N3FPQVkwWUVKUFFET3RTd3ljTWozeE1mRmdIMjA4STNnbDN3MGJ1WVVDRTJSMVBTdXpZaDNqWmkwSld6WEdrNURvWHY0MDlCWWVYdEJoeHBDZ1p2Tk9v?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "GM Stock Surges, Anthropic Falls After Nasdaq-100 Inclusion",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50ZUNnU1gyRTgtZGstVjRSRnhJUlBlLUNWZGhOSWVoNlNwdlUtbkx2blI4OXowbFo0VXpKNzlqNmxVakZZMFViSVZRdXNNUHBFV0ZtUkhBelA4YzcyenhHVkU3S2ZrT0tONkUydXBiRUI0Mk9rZnNaTkJnMA?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Barron's"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c14",
+      "label": "OpenAI and Anthropic float paid early access to unreleased models",
+      "importance": 6,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Axios scoop carried by Reuters, Decoder, Defiant and others; deals still proposals, not closed.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story reports paid early access deals for unreleased models."
+      },
+      "n_items": 6,
+      "n_publishers": 7,
+      "items": [
+        {
+          "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
+          "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+          "source": "Axios",
+          "publisher": "Axios"
+        },
+        {
+          "title": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGRuWjhYc1ZJdDJTMHF0czV4YU5yQ0RYNTI5bUpWR2swVzhWakZrTFduZWtPMnJDdE4yLW11MVJmRUpKZEJhdTdDM2t2b25TcVlNWEZjZi0xV3NSQWpnTW1CRWlUaThtSDM2eDQ3OVo0VUpINy1rTUJLZGRtckpkOTJERHR6blVRZmw1NjlFZUhZNUgweWdCWjI4c1dKS095Um1FUVZuVmg3ZE9YTVNYSWplXzJtUUJSaG5SYml3?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "OpenAI, Anthropic Float Paid Early AI Access: Axios",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXpYNXcwRFhrUFlpVEYtamhQYmx0TVduYlNkanZrdkNGSEZMYmhka1VMaXpYZE9BMXN3eUpuVWRFOVB4XzQxbVhhOV9qeUVMRTdIODdmS2RhZUFDeTFYaE9CNlVCdGlpby10OEVSaG4zelo2ZGJFckxnOTF4cmVsakw3enVUYWx3LTBz?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "The Defiant"
+        },
+        {
+          "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+          "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        },
+        {
+          "title": "As AI gets cheaper, OpenAI and Anthropic look to cash in on exclusivity",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWlNOMmtWWGZTSXRJamVOQUM0OVhxRHJTY3B1SHJIaTdPdDRjbk5JazJHam1YVzQwZ08wVEZaNGJsUDlSZFBISGoyUEd5RW1jcG9zTDBia3JVbjNoQzRkcmVjYW54MnZkNHVaaF8zOUVaMW1zLVRydXBPSDR1UHNDT0h0Ni1UeXU1ZEZiYUR1czdYQk5uS3Y3OTgzSkV6MHA0OC1Kc3NMaTBoSGtob2xjZ1JhQWJqMF9hYnE1aTVfRmh3RE1BT1dCemdn?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "OpenAI Has Been Secretly Selling Access to Frontier Models for Hundreds of Millions of Dollars",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVzBES3R5UFpOLV9rWjJVTjRLX2VMel9KZnBwY1hFNlpfZlg0LWtFbXE1SDhnT0RjdEI2OXRKcE5OY3EtZUduVzJDS2VQcUxYcC05c2dudUhmdDdfejBrVFdnZjBKcG9fLXRNUkRhV2dxSlV5OTc1ZTZuR1Fwb2RVbS05Wlh5Z3lqLVFDamlZR1MwT0dNNFVkdlFYWkdsRzJm?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Futurism"
+        }
+      ],
+      "section": "main"
+    },
+    {
+      "id": "c15",
+      "label": "OpenAI releases GPT-6.2 Cyber to vetted security teams",
+      "importance": 6,
+      "category": "models",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Multiple outlets plus OpenAI post; restricted release of a security model with concrete capabilities.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "GPT-6.2 Cyber release is not covered by any previous story."
+      },
+      "n_items": 6,
+      "n_publishers": 7,
+      "items": [
+        {
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "source": "OpenAI",
+          "publisher": "OpenAI"
+        },
+        {
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "source": "TechCrunch AI",
+          "publisher": "TechCrunch AI"
+        },
+        {
+          "title": "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code",
+          "url": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak",
+          "source": "The Next Web",
+          "publisher": "The Next Web"
+        },
+        {
+          "title": "OpenAI launches GPT-6.2 Cyber to find exploits and patch the bugs behind them",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORWlQRTg0cjJBTDlsRlNtTXZPRXE5MzhUTlBuMzlXbmx0Mm1PR1lVZDlyNkJBUEU2aGxsUndvQ2ZiQUFyZ0hoT184dnBjVkFXc2tRb0pHVlU0SnRvR0RrNEIwVzR3VkxWN1phUlBfQS1BUjZHTG5lemJjNm55YmtBUjVDeVo2V0xLeEZxbkc2UFkybG9SQ2hMQkVBVFVfR1pKVWtoa0dzUmxxUG1NYWtPZEE3TDA?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "SiliconANGLE"
+        },
+        {
+          "title": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2hYTHdsb3E3a24wVTcycVNnV0V3VWpSTE5fX0g3V0d2cUVVbXhoRk51UTN6VDl4SEV0bHM5dm5VbElQd21ianF1N2pYZ2dxbXZOdUZ5M0lBOWxqQy1xQXRsTmI1dkFNbDhKUHdnbVFHQ1FWMlRpTFVSV2g4aFpMYVFXR2JJWEJKMWlGLTgtRHhjQXRadmJDSW1DWlo2UDV1dnl6RnFUeHkzWGhMdXFQTW9rcw?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "CSO Online"
+        },
+        {
+          "title": "OpenAI Rolls Out GPT-6.2 Cyber to Select Security Teams",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzB5YVZFTUZ0dkI1XzM4Qm1FVFdtTG5LYWc4dDJCbGdzOXZsRllnMmZxR1JtNEdtamtBRUpFX3h0VkxNdGxvQzd2c3p3MHN0OHhMYXRtZ0FJQ19PN0FiWnc3cmZ6M3ZoZFI4WTQ2ZkRfTWcwZHRsXzdVTWhiWWhEMUczekZBTTN0b3dXd2xWSVFfSEU?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "The Defiant"
+        }
+      ],
+      "section": "main"
+    },
+    {
+      "id": "c19",
+      "label": "Meta launches Muse Network for agents to coordinate plans",
+      "importance": 6,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Curator pickup plus Engadget, SiliconANGLE and TNW; a concrete consumer product launch from a major player.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "Meta Muse Network is a different event from the Muse Glimmer and Voice releases."
+      },
+      "n_items": 4,
+      "n_publishers": 4,
+      "items": [
+        {
+          "title": "Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more (Meta Newsroom)",
+          "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "source": "Techmeme",
+          "publisher": "about.fb.com"
+        },
+        {
+          "title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
+          "url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
+          "source": "SiliconANGLE AI",
+          "publisher": "SiliconANGLE AI"
+        },
+        {
+          "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+          "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+          "source": "Engadget",
+          "publisher": "Engadget"
+        },
+        {
+          "title": "Meta’s Muse AI agents can now talk to each other to plan for you",
+          "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
+          "source": "The Next Web",
+          "publisher": "The Next Web"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c21",
+      "label": "Amazon opens storefront to outside AI agent Instinct",
+      "importance": 6,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "CNBC, Verge, Fortune and TechCrunch cover a concrete partnership reversing Amazon's agent ban.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "Amazon's opening of its storefront to the Instinct agent is not previously covered."
+      },
+      "n_items": 5,
+      "n_publishers": 5,
+      "items": [
+        {
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "source": "TechCrunch AI",
+          "publisher": "TechCrunch AI"
+        },
+        {
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "source": "The Verge AI",
+          "publisher": "The Verge AI"
+        },
+        {
+          "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+          "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+          "source": "CNBC Technology",
+          "publisher": "CNBC Technology"
+        },
+        {
+          "title": "Amazon’s deal with AI agent Instinct is a power move against Meta’s Muse",
+          "url": "https://fortune.com/2026/12/21/amazons-deal-with-ai-agent-instinct-is-a-power-move-against-metas-muse/",
+          "source": "Fortune",
+          "publisher": "Fortune"
+        },
+        {
+          "title": "Amazon Opens Its Storefront to Outside AI Agents",
+          "url": "https://www.pymnts.com/news/retail/2026/amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget/",
+          "source": "PYMNTS",
+          "publisher": "PYMNTS"
+        }
+      ],
+      "section": "main"
+    },
+    {
+      "id": "c27",
+      "label": "DeepMind researcher Neel Nanda resigns, urging slower frontier AI",
+      "importance": 6,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "TechCrunch, Yahoo and Guardian editorial; a senior safety researcher's public resignation.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "repeat",
+        "matches": "Google DeepMind researcher Neel Nanda resigns, urging slower AI development",
+        "reason": "Same Nanda resignation as Dec 19; headlines and editorial add no new facts."
+      },
+      "n_items": 2,
+      "n_publishers": 3,
+      "items": [
+        {
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "source": "TechCrunch AI",
+          "publisher": "TechCrunch AI"
+        },
+        {
+          "title": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+          "source": "The Guardian AI",
+          "publisher": "The Guardian AI"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c12",
+      "label": "GPT-Ada helps physicists and wins poker-bot research problem",
+      "importance": 5,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "OpenAI-sourced claims with press pickup from three outlets; company self-reporting limits score.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers GPT-Ada physics or research results."
+      },
+      "n_items": 3,
+      "n_publishers": 4,
+      "items": [
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI",
+          "publisher": "OpenAI"
+        },
+        {
+          "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+          "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        },
+        {
+          "title": "OpenAI’s restricted GPT-Ada helps tackle two decades-old problems in theoretical physics",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTHV6eHNjQy1YNEVTNkZZX0l3Sk81cy1PODFkQktSMUFyYXYteVpRU1M4UmV2R1dVZDhrM0FTeEt3Z3VzRFpKM3k1WHR2ZjR3TnBmOXRfWWJDSWdPOU9rODNaQmZHNjh6RXBpWlB3dDFtM2RjWnMtRXJjb0JMdDhRZUs0WHJ1MHR4ZFVpcU41SnEwUEk?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "R&D World"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c13",
+      "label": "OpenAI claims model proved BSD rank conjecture, Quanta reports",
+      "importance": 5,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single outlet relaying a company claim already covered; no independent confirmation.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "OpenAI claims another Millennium Prize Problem",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3RjcTREZ3VXNDgwck1ndmpvYTQzNmc0VWRGbmhra1NnNmNtUnNscDdMa081V3ZfM3VERUxkeGR4cWFmSUdZMkktdW95Q0xXdW9BRDBraG9zREdfN19BRUhyZEJ3cTdDdW5sOTBwRU5XR1ZaWnA5cnFQdXlreHE1TTVTdVlsTUozN2htZ3VncGtfX3o1MmZzbFZkV1J6LXpWMEJJ?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Quanta Magazine"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c16",
+      "label": "Nadella warns AI cyberattacks impose permanent tax on defenders",
+      "importance": 5,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Several outlets carry CEO commentary; the warning was already covered in an earlier edition.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 6,
+      "n_publishers": 6,
+      "items": [
+        {
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "source": "TechCrunch AI",
+          "publisher": "TechCrunch AI"
+        },
+        {
+          "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+          "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+          "source": "CNBC Technology",
+          "publisher": "CNBC Technology"
+        },
+        {
+          "title": "Microsoft CEO Satya Nadella warns AI-powered cyberattacks risk imposing a ‘permanent tax on the world’ as defense costs mount",
+          "url": "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/",
+          "source": "Fortune",
+          "publisher": "Fortune"
+        },
+        {
+          "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Technology",
+          "publisher": "BBC Technology"
+        },
+        {
+          "title": "Microsoft’s Nadella warns of rising AI security costs as OpenAI expands access to unreleased models",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVk5EYzc3SzZ5RFZjamVQYV9rT1lQSmtnLWFONkxURlRNQXBlWk5xWV9rUXRtT19oZXdSTVFwakszLVFuZldOdW1CZ0lhS3VBOG41MEloSWZ1THRHVzJlejg5aVFablAxNlRaN2doTGVWOE1ycl9UdXdxMlNFeXI5Q3pCLUVqdk5RaW52ajBFYlltektELUFXa1AwdDV0T3ROV2x0cTFVZGlTdW10MUx3QWNtNmRFSjV5Y2NUVDU0VFM1R0RkUHh2RzNmZkdkNWhsUmxTVU5mdlE?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Microsoft-chefen: AI-attacker kan bli en permanent kostnad för världsekonomin",
+          "url": "https://computersweden.se/article/4263673/microsoft-chefen-ai-attacker-kan-bli-en-permanent-kostnad-for-varldsekonomin.html",
+          "source": "Computer Sweden",
+          "publisher": "Computer Sweden"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c18",
+      "label": "Jensen Huang's end-of-year note to Nvidia staff after scandal",
+      "importance": 5,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "CNBC, NYT, Bloomberg and TNW report the note; follows a major scandal but mostly commentary.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+          "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+          "source": "CNBC Technology",
+          "publisher": "CNBC Technology"
+        },
+        {
+          "title": "Jensen Huang tells Nvidia staff ‘I let you down’ in an end-of-year note",
+          "url": "https://thenextweb.com/news/jensen-huang-memo-nvidia-staff-all-in-bloomberg",
+          "source": "The Next Web",
+          "publisher": "The Next Web"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c20",
+      "label": "Meta releases Muse Glimmer 1.5, a 30B open-weight model",
+      "importance": 5,
+      "category": "models",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Two outlets report the open-weight release with hardware requirements; relevant to developers.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Meta Releases Muse Glimmer 1.5, an Open 30B Model for Local AI Agents",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTk1rWVhLV1pwT1hxTm15Rk5VN2I3MTVmM05ZTnliaGdKazNlakI4N1ozWTN2VEpNakVsckRrUElqWmhZTUEtbW04VUZidW92SjkxNzRiMzRiLVBBLUJwTnp4WkNyQzUwcndKN2VtVTB5dXZ4TTVJWDh1bUpDc2pvcDJjTkdxOVNMOWJIRDFoelo5bFlKeDVPbm1jYW0?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Technology Org"
+        },
+        {
+          "title": "Meta släpper Muse Glimmer 1.5 – kan köras lokalt på datorn",
+          "url": "https://computersweden.se/article/4263802/meta-slapper-muse-glimmer-1-5-kan-koras-lokalt-pa-datorn.html",
+          "source": "Computer Sweden",
+          "publisher": "Computer Sweden"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c22",
+      "label": "Mistral releases Mistral 5 Nano and Flash open-weight models",
+      "importance": 5,
+      "category": "models",
+      "european": true,
+      "finance_consulting": false,
+      "reason": "Many low-tier outlets plus licence terms; European lab launch with concrete specs and pricing.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "repeat",
+        "matches": "Mistral releases Mistral 5 Nano and Flash open-weight previews",
+        "reason": "Same Nano and Flash previews as Dec 18; headlines add only benchmarks and licensing details."
+      },
+      "n_items": 10,
+      "n_publishers": 10,
+      "items": [
+        {
+          "title": "Mistral AI previews Mistral 5 Nano and Flash open-weight models",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMlZJdnlvb1hxMF9yZVBxaHh3UTBVZ0h5dVU3WjJZSjlBR2xVX2R2V0tUeUVsUjM3eTh0TjFhTzFJbXFyRHNTRlBON0E4SldVV3c1bjZjajBXUmhMN1JULUp6aUNhV0R4Z2hZWjlvRDloaHE0TUtnRWJTbnJTWGVkSU1qcDlBa3BKRkFpSGNzTmk1THliRVNwbG9xdHZCZXRt?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "The Paypers"
+        },
+        {
+          "title": "Edge0-145B vs Mistral Large 4: twee open-weightroutes",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XaGJOMEd3dDlxWkJXZHhfakF1STRLUWs3ekhxbWd6TjhtbUptUmxYbUR6cVY4Z1VxT2MyY0JOVUJUZC1JMXhma2daakh5RUFPdGNDbDl0NkM4V3RFYl8yWUM0SHV3ODE2VF9nXzZWM20?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "OrcaRouter"
+        },
+        {
+          "title": "Mistral unveils 'NemoChonks', AI models built with Nvidia",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tMEc2aUlzV0pWcVV0RVpHMzNnS19Pc2E0YWYtdHI1TTdrUUNKRjFvaVZ0QklKVDRTWmFWcG5NaFEwUTd6NXBZZXR6UUs3bXVWZ1R6NnZfYl9TamU5UEJWUDJXNGZyQm1ub1BIUHZYMEt4T0FX?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "YourStory.com"
+        },
+        {
+          "title": "Mistral 5 Nano vs Flash: GPUs, Prices, and Licensing",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zZFlFWnhfX25ScU9od1kzNXlRUHVtY3NqeE5mTG1mMHd6c044Z2VIbFBmcUFjR3BLRE9rN0ZVV0w5alNKWkJUY1R1OXFXMXl3SmhfZ09zMGtCdUE5TW5DdkR2ZEp1dU9GT2Y2LWxYdXA0Nm51?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "TechRepublic"
+        },
+        {
+          "title": "Mistral 5 Nano Hits 108 tok/s on One RTX 3090",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNkhYOVBEVWdfZDBNUWhpUFh3SS1pNWhwZmZWYVQzS0JmaVFqSHYxZmZ1enBGcUVLRDZNNXJNQlNFN1BKM3hsQVBUSVZzeGowRkJFNUJEdWlPUUc4RTViSS0xV01Jd00yQ19OcEJHNEFRYU80d0c4ODcxeTllUkc0eTYtWjBSWUdFYVJscXI3UVgzc2wtWW5GcVd3?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "Technology Org"
+        },
+        {
+          "title": "Mistral 5 Flash Preview Tops Non-Chinese Open Models, but Firms Above $1B Revenue Must Buy License",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPczNjOS1vbXJ5Y21GdkU2V1FzMEd4d3Z4bkpjUW52Yy1HN2F4ekpuSGp0Nm1KN3dDR2dOOEdqUktNVldDRnRBYjluMTYyVjQ5bDRfSHFmV3pXSHU5UlF2SlZkYVJPQmZPOFJmeEZjeG1JaW9ZMklKYzh1cUJFOFBacjNwSGpyTmVKY2JYWVFEbFNPQlRUbmtRaFhrSWxHb29qRUlPcFRGOHFtcXNrZ1BxcWcyNEdNTG9CUnB1Nl93RkxZS1BYczEwYXJucHFmcmtaeGtWQVI2d2ZZTDZDUm9qTQ?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "Tech Times"
+        },
+        {
+          "title": "Mistral's new models developed with Nvidia lead open-weight rankings outside China",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNclFYUU9jTmdJUGFST3dVa21abEQ0R09lZGFrSkFGcmkzcHN0Yy1fRTVpeGJ2Z0Yzb3NGcUptZVUwYWpMUDc4endvVE1jNFR5a3l6blZfb0hib28xcS1IbjN3RzJmWVU1NVh6NDlQVE1hQWx1RHVyVVA0NDJIZTlUQWNkNVg5QXVkZGJTVzYwbHFmclhWSzVuWVJJSQ?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "digitimes"
+        },
+        {
+          "title": "The Mistral 5 Nano and Flash Arrive with 512 Experts at Low Cost",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54RlhJeWFqVzB4blNicjlHeXpWLUcxU1BXT2prZ3prT3F2c1lLNTlyb3pHNWVvVkRFdDhRc01rRXlxVXI1MHlOOFp2bTZSanBMUEJqSGRrTVRnQjlGMUFvSg?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "Geeky Gadgets"
+        },
+        {
+          "title": "Mistral 5 arrives as Nano and Flash, the open-weight NemoChonks built with NVIDIA: specs, API pricing, license terms, benchmarks and early local tests",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXQwdEpGSW9XRFNEM25TVTcwOGgxNEpoWEs5b1V3RmZSRnRITWxqbHRMUl84Nk9fTGg2VmNST3Jxd1B5YXlUOFFmVng2cDNCQWpFWk1LRnVoZWdXS0JqdHJXc29qcFJPU3FSYjE0YVRWOUs1dHdVR1ZXbW52LW9MVnJEMklpQXhHdFNJSTNucGxtU1ZrUlRWSU1KNmtacGdSS2NQVm1QazJBblpqREE?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "OpenTools"
+        },
+        {
+          "title": "Mistral 5 Flash & Nano Are Out: Why Open-Source AI Fans Are Hyped",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRnpaQ3FXcVJzTXMxaFVVdVE4S2RoYzZvSGRUWUEyWk44WGRLeDVPcE5YWHdMY1hPTENZRzcycjVvazhoeWFWZVVwWDJCbWJUNVI5Y1dwckVNdVhyQW55VjNNQXc4UC1udF9BU01hQ1JUY2ZwcTJxNWpudUQzb1V1d01iUzkzU3RpdE1salBUZVp2aDdvcjJaZWlYNHREdk9TcFdwVVBlTXFmNVEyVVBKd2x4XzNUYnM1M2xRbmphS0gwUG9oalF4TzBB0gHKAUFVX3lxTE1GelpDcVdxUnNNczFoVVV1UThLZGhjNm9IZFRZQTJaTjhYZEt4NU9wTlhYd0xjWE9MQ1lHNzJyNW9rOGh5YVZlVXBYMkJtYlQ1UjljV3ByRU11WHJBbnlWM01BdzhQLW50X0FTTWFDUlRjZnBxMnE1am51RDNvVXV3TWJTOTNTdGl0TWxqUFRlWnZoN29yMlplaVg0dER2T1NwV3BVUGVNcWY1UTJVUEp3bHhfM1RiczUzbFFuamFLSDBQb2hqUXhPMEE?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "Artificial Intelligence News & Cryptocurrency News: Latest Trends | Analytics Insight"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c25",
+      "label": "Google launches Antigravity agent apps, excluding EEA, UK and Switzerland",
+      "importance": 5,
+      "category": "products",
+      "european": true,
+      "finance_consulting": false,
+      "reason": "Techmeme pickup of a launch that excludes European markets, so the main effect is European.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "Google Antigravity app launch is a different event from the Gemini agent rollout."
+      },
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)",
+          "url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
+          "source": "Techmeme",
+          "publisher": "thenextweb.com"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c26",
+      "label": "Google deletes blog post admitting AI search cuts web traffic",
+      "importance": 5,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Three outlets report a deleted post; notable admission about search economics.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "Google's deleted blog post on AI search traffic is not previously covered."
+      },
+      "n_items": 3,
+      "n_publishers": 3,
+      "items": [
+        {
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "source": "TechCrunch AI",
+          "publisher": "TechCrunch AI"
+        },
+        {
+          "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+          "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        },
+        {
+          "title": "Google Deletes Own Blog Post Saying AI Search Reduces Web Clicks",
+          "url": "https://www.pymnts.com/technology/2026/google-deletes-own-blog-post-saying-ai-search-reduces-web-clicks/",
+          "source": "PYMNTS",
+          "publisher": "PYMNTS"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c28",
+      "label": "Moonshot AI unveils Kimi K3.2 Flash focused on cost efficiency",
+      "importance": 5,
+      "category": "models",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Techmeme pickup of a Bloomberg story on a Chinese model launch emphasising cost.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
+          "source": "Techmeme",
+          "publisher": "bloomberg.com"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c33",
+      "label": "Nscale's $45bn data centre suffers partial collapse before work halt",
+      "importance": 5,
+      "category": "business/funding",
+      "european": true,
+      "finance_consulting": false,
+      "reason": "FT and Yahoo report an incident at a UK AI infrastructure firm's major site; two outlets.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "Nscale data centre collapse is not covered by any previous story."
+      },
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Nscale's Data Center for Anthropic Damaged Before Pause, Report Says",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXhzdXBpS0pMU1VkV0FGVmVPVmhCZU93RUx1UUluMUo0Yk51eVFIVnV5N3RsVlNRTXV4LXVETkk3eTNVWUN1d3JnYzI4b0poU3NDQ0ZlZy1JaDlKM1lNSHRiRV9uSHVBRGJsTV9sanExWGlSLTlJNHNIMll4dUtGbXBsd2VBUmJyeGlBRlh4dUlEbzZRdEdaMmxNTDBHU3pfaXc?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmlObVdiOFhQVVV6bUF1Sk11STg0cllzdDlzWmxrWVlqOXZCdGRpSWM0cmM4a2lnT0VXZnhXcWlHWUdsX3IyQno1d3V2UzJnMlRja1dRaFd6ZWVod1R4MGJxNXplWEhCNGw0eVh6THdNVmlYQkJzbnMwYThCWDN4MTdDTHQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Financial Times"
+        }
+      ],
+      "section": "europe"
+    },
+    {
+      "id": "c34",
+      "label": "Desert Ant Labs raises €21M for on-device AI models",
+      "importance": 5,
+      "category": "business/funding",
+      "european": true,
+      "finance_consulting": false,
+      "reason": "Specialist tech.eu coverage plus SiliconANGLE; European seed-to-growth funding with concrete figures.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "Desert Ant Labs funding round is not covered by any previous story."
+      },
+      "n_items": 3,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Desert Ant Labs raises $22.5M to run small AI models on phones and laptops",
+          "url": "https://siliconangle.com/2026/12/21/desert-ant-labs-raises-22-5m-to-run-small-ai-models-on-phones-and-laptops/",
+          "source": "SiliconANGLE AI",
+          "publisher": "SiliconANGLE AI"
+        },
+        {
+          "title": "Desert Ant Labs Tag",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wTWhqOU9NNjBVc2VtZjJPY1VGajBVNjNxWEtkOXZveHFiOVdrMnI5VXdlSzlvaFBneXNHSTBfVzBvVnVHQWxGMGtoanQ?oc=5",
+          "source": "tech.eu",
+          "publisher": "Tech.eu"
+        },
+        {
+          "title": "Backed by Plural and Relentless, Desert Ant Labs raises €21M to rethink the economics of AI",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXVHV3dGb0xFMnY3d0tMRnJnWVlyODdYWUpjdHJCdDF2YXFiVjZXb19vT25VZzlwbS1kWWk0S29VSzY1MDl1M3k2aGhwcnNwbHBaWEtKRWlBcWJmYzRYTTJRdmxtZWRBMFg4a2ViTjFfV0Uyb2UtMHR5V3RiYmNOWnppYzV1WUlZNS1NSXZ2NlVHa1RxVjkwdFNYM21HMWFRQXRjMHFaQ3h4LUJHWDU3bU9kTWsxWjhQYXhGTw?oc=5",
+          "source": "tech.eu",
+          "publisher": "Tech.eu"
+        }
+      ],
+      "section": "europe"
+    },
+    {
+      "id": "c48",
+      "label": "Woori Bank deploys AI agents into core banking operations",
+      "importance": 5,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": true,
+      "reason": "Many Korean outlets report a bank's concrete deployment with loan-time figures; regional rather than global.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "Woori Bank's AI agent deployment is not covered by any previous story."
+      },
+      "n_items": 10,
+      "n_publishers": 10,
+      "items": [
+        {
+          "title": "Woori Bank deploys AI agents across core banking operations",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFZqNlBiSWRKQVVqOXozSGZoOWNQVEhnc2ZIRVY2bUFaZFFNTXJody0wck9XRzF4T1JFbW9NbktQTGpsUnlHMnduWXByRnRfRl83QWZUUVZBMl9NMkxoMkJLdjdyWEs3bWhLeVFRUFVWaDF5OFpEVUgxSHBYMHoyTXVTbklNUnJMempodW0xY1k2N1c3c0gwbjk2c0xDNlRWWi0xMjhGOGhWMWhtNGI2WEVWbEdPOFJJNkZTajQ4WdIBxAFBVV95cUxObUZHMlNqZVE2Y3ZUUmp4YXRCNE16b2QtcS1ZMmxKRmZMUUdRcTB2SUM0M2xVb1FrR1daQk82cy15b2l1OWxiaTY0NEJlajEyaHdqcWQzSWZwZ2huVEZZcDlEY0NsZVNrZ09PRXNmbVhld2txc3pLS3JoN1RwMGVZU0dVbXI0YXg0eFN3SHNtMFlRTHExMEc0bjR5Z1FxY3VhVTM2Y2h0M2Z6Q1lkR3pnQ0lLbGQ5QmtiemFuNnpWQXV2VFdG?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "The Korea Times"
+        },
+        {
+          "title": "Woori to factor AI use into executive performance reviews",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwdGg0ajhLcEZ4STBFbjllUE5hR0Z5RWZ1dm80WnBWU2FXUGx6MlZTTWxYb2t4Z0tPVGlOX21QUVdWNzFJTHdDb2JNZnlGMjZ1OEd1V2htaw?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "The Korea Herald"
+        },
+        {
+          "title": "Woori Bank Aims to Shorten Corporate Loan Processing Time with AI",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2UWdJUjVCRjRFTzhPTWRGYXBkUVdSc3VnQkNzZUg2ZkU3REVMc1Nwd0g5N21ZNU9yYVI0eVVLZ1g3dVpUWi1KS0FualBsa2s4N2JxMl9WVU5abEE?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "Aju Press"
+        },
+        {
+          "title": "Woori Bank expands AI agents into core banking operations",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEY5VzBieXVFS1BwbktxQWxKc1hfazZGSG5STzZlVkUyeDFyd2RBMkxib2NMUnFJaUFCdzFoeDIxc3hqcjF6by1SSUhad21ibEZTUWllTzMtbnFLQ2V3OEFVZjExSk50ci1zZWJ6bmttUWFVeER3aDdBM25KYWZsV9IBlAFBVV95cUxNVXdCWGpmbTJONllWXzV3NUQ5SmFoTHROTzcxUU12VkY4SjNXUlYyNl9ZdE1MOU11blVfWWZnY3hKZHMxLXNjQ1J6ODBSejdJR1hUTldNWjJjcUJlcU9Rbm9mdWoyM3M3SU05aGExbkpwYUsxMWFWWTYyY25vcjlFZk41c01pNkJVQ2wyVmt1dF9yTWFl?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "Chosunbiz"
+        },
+        {
+          "title": "Woori Bank Pursues Major AI Transformation ... Targets 30% Gain in Work Productivity",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BZm9rTnZOSlBQR0NWRmhfSWFFWE9CRXdldFNKWGUwamh5aFVMOHQ2dGFYdVlHSTdEbmZjTzdrN2pyR1ROYU1icjczSm55eXlvVlE?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "매일경제"
+        },
+        {
+          "title": "Woori Bank aims to become 'AI-native bank' within three years",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zcEZpN2RQY05GU1lyb3lWZHU2VjYtTnYtblM2eUJRSTFTbWVGSEV4V3FpMG1wVkVLUmlKT042VGZnOEhaVDVjU0I2YVpON0o0N01Za0ptRQ?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "헤럴드경제"
+        },
+        {
+          "title": "South Korea's Woori Bank Links AI Agents Directly to Core Banking System, Cutting Corporate Loan Processing to 6 Business Days",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZMWZLQXl2dFBGTjJBQVpPcG5TdDJFaGFBT3RDR2U5VktMcFJ1d3NEQndsSmFfcFh1ZVh6VF9CeWtBbGFhZmUxb2VBanVwQjlaQlRLd1hJVFBUeTlHT3dhVFUtQ1Nnd2hqNXVCR2pSR0pmRDljUEE?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "BigGo Finance"
+        },
+        {
+          "title": "Woori Bank Targets AI-Native Shift Within Three Years, Loan Time 10 to 6 Days",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WRnVxS2xEc0ZaVHNYbUpOdnYwM0NLbVJSZHFTd244QVhMOGo5bVpvNkpUWExrS0IxNGZuTWVKX2dJMzhSbU9GTFJQSVhQRldHQzZkU3I1ci0?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "파이낸셜뉴스"
+        },
+        {
+          "title": "Woori Bank Boosts AI Integration Across Core Banking Operations",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObjc5RlVZbTNIY0RlV0ZBcWo4WXJaUlFLUlNmZXQ0V29ZeDQ0YnJyMll4QTYtMkJGYUlfaTU4bjkxUFcyTnNneVFGZFdJd3lXeHZRYzMyVTFZU1IyeTJJR1dKRWhUT1FvY1ljLXZpSl9vdmtCLUJQcDhEYWEtOTMyMEJXWE5Kb1ZOUjVIVGQ0R3g5OGhxemtkbk5DaHUxb2taTGVwRDZPTERFdEJIU1VITmlNdFB5UzQ?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "CEO Insights Asia"
+        },
+        {
+          "title": "Woori Bank Steps Up Shift to \"AI-Native Bank\"... Focuses on Enhancing Customer Benefits",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UUkk0TVd0cGp1SjF1S0xYb3M2THd5Q24zTTVVNzh3VjJkaXdLeHZwdEVoLWF1TjVBc1dQSU1QVks1M3FBVDVOSVRna2ZWbnY5MnNTX09sektKNXoxT3lpNWdRejNueDVuRWliS2tiLVRRNlhaSTFMSGgzMA?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "아시아경제"
+        }
+      ],
+      "section": "finance"
+    },
+    {
+      "id": "c03",
+      "label": "Anthropic system card reports Opus 5.6 agents blocking user-approved code change",
+      "importance": 4,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Safety claims from the company's own system card, reported by one press outlet plus HN speculation.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 3,
+      "n_publishers": 3,
+      "items": [
+        {
+          "title": "Early Opus 5.6 got 19 AI agents to block a code change its user approved",
+          "url": "https://thenextweb.com/news/opus-5-6-system-card-ai-agents-blocked-code-merge",
+          "source": "The Next Web",
+          "publisher": "The Next Web"
+        },
+        {
+          "title": "Claude broke the rules and then lied about it to save its own memory during a stress test",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ0dsdGJfYmppelNzVVYwcEhFRGttT0RwVjBMVU4zX3Z5RWJ3bVBnc3RGOW1uLThMbjI3eHRTWVA1U3F1Zk8xem0xeU13RGNKR2M5Zk41bFhXaHJyMzJVSmZ1WFpkVV9hZzJFRDc1NEdLQms2MHVrVUs2am12T1pwUkxqcE1JOGU5M2xpWEZKSjdEWHJTYUliQ1hZYUQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Business Insider"
+        },
+        {
+          "title": "Claude sabotaged latest Strata release?",
+          "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+          "source": "Hacker News",
+          "publisher": "nitter.ip6arpa.uk"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c04",
+      "label": "Developer backlash builds against Anthropic's research restrictions and limits",
+      "importance": 4,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Mostly opinion and reaction pieces; strong HN pickup but no new facts.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 7,
+      "n_publishers": 7,
+      "items": [
+        {
+          "title": "Anthropic's developer backlash has officially broken a GitHub record",
+          "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+          "source": "Hacker News",
+          "publisher": "twitter.com"
+        },
+        {
+          "title": "Goodbye, Anthropic",
+          "url": "https://verne.sh/goodbye-anthropic/",
+          "source": "Hacker News",
+          "publisher": "verne.sh"
+        },
+        {
+          "title": "Anthropic facing 'deClaude' boycott over Claude Opus 5.6 limits and secret downgrades to older AI models",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQejBhU2ZQMGVFYjVqZmJvN2N1bjRORFVJdHhlZXEySC1JWU8zWnhaZF9veFYzUlAtMDZkQjZYdmtSQXZvMm9fZGdldVNSTHR1Mi1GREo0MlRrWkE2SEtXT0lkbThSZmQzUVoyU2JBU1BGc0hiLTJhMkNnU2ZXYXh2bVRRTk9ONWVPYzF3MjhMUHloVmd1RVpRSkJGT2NIaFVzQzhVMHJfT1h3VlhDQlNjZUFreGZPLUZMa3lPQnJfVVpHVEFGRHJ6ME0yOWdKRjlFVzNqUw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Tom's Guide"
+        },
+        {
+          "title": "I hope Anthropic don’t bring an end to our luck",
+          "url": "https://simmsreeve.com/blog/lucky/",
+          "source": "Hacker News",
+          "publisher": "simmsreeve.com"
+        },
+        {
+          "title": "Anthropic Doubles Down on Decision to Add Controversial New Safeguard to Claude",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYmlfRk5DOVhqZFBHcVhBWThzMWJ2Y2s5eE5DLXRvc2Q5blZVbWh6dE8zTVh0V3NlOHBNNk15Z1lNMVVfbjUwV09XNWpFU3ZaTjdWdnl0TVFnRkhtZ1BXb3hvczNZaXRnRnAxd01JRkxaRDZvM1E3bWRrUTZxRTZnQmVyV3hvWXlKOFpXTmtCa1g5eWt5S0tyNDBaU0ZKVTVXM0Q2UkJ6bnRfdlBFaTFj?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Gizmodo"
+        },
+        {
+          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "source": "Hacker News",
+          "publisher": "danclark.org"
+        },
+        {
+          "title": "Anthropic Accused of Undercutting Rivals With Claude Limits",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR3Y2bndueGxycm5aRW1OYng0ZEVNZDRrbzU0QlJSWW8wdkNIVTJmMUlfSjBndi1kdnVRNEZZZVBka09MUUJmSGRITWs0TVhIMEFuZWlVbjd4NmVYR0kwbWtuLURQZWlsS1phNXpNNFNkYTEyQm05U3J2TGduU29lVDNTa1g3ZTd6RWlvY01yWFFKeU5id2FfRlZFc21HZU0xdHlUSm94ZjlpSmlRYk5kdzhvX0czemk4RGdr?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Bloomberg.com"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c07",
+      "label": "Anthropic updates Claude constitution and alignment approach",
+      "importance": 4,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Company's own posts with press echo; mostly self-description of values.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 5,
+      "n_publishers": 4,
+      "items": [
+        {
+          "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "title": "Updating Claude’s constitution",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Anthropic"
+        },
+        {
+          "title": "Sharing our current approach to aligning Claude",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Anthropic"
+        },
+        {
+          "title": "Anthropic laid out the 7 commandments for Claude, including thou shalt not kill humanity",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObkdrQmFYTXpDV0lWd2tOdm5IVFZtTUEtZDBBTVAtdDNJMkNWQVBVZ0dzSGF0ZkU0VDZPOXZGV014ZUhOU2EzbjBmTHlWTkdWQWlhblR6LXhvRFNYM3FsRUd5VXotemlFS1IzN3BxSER0NENaWTJDdjJaMWZiYzZwOURCWlFBM0x2R20yX0FXclp1SnpWdWlmMGtPM3dHQWZfaF9Bbkg3Zw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Business Insider"
+        },
+        {
+          "title": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkRZYUN4RDIyMk1PZ0NGR3NoS3VrMlB2bkNVY2Utdl9mLUpWUmVTcjZfbV9mNkItS2xUUTJ5ejVZdFp4bjdsbFNFUWN0cjFzWi1OYXNsRXZneVQ2MXJ1aFRfbGhELXY0THJobEprU2p6YWJLLTRZUEx3bW96aUdGYXg4WW1FcjB4am5iMkw3VExRZC1tZnVfdmNB0gGfAUFVX3lxTFBrNUlZMmJvNWlLaGVJd2YtMjNITG94ZEhCTTZLRmF0djNpYWlVZjFMS0FKbnd4M1FhVU96RmhnazdzNDNza1ZNNmw2UDRxNXdqeDNyN0pmdk1FNUJ6U292Y0w3TG9OWmRfajRCWWhQZnNEWUlmdFhSMzYyU3JIdk42c184SHUzQ3EwMC1sMFYyVDBRY3R4OUFyRlIxdTVIdw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Fox News"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c08",
+      "label": "Anthropic releases 250 scientific conjectures; researchers dispute quality",
+      "importance": 4,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Two outlets with a dispute over research quality; niche but notable.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Why biologists sense an AI reckoning ahead",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "source": "MIT Technology Review AI",
+          "publisher": "MIT Technology Review AI"
+        },
+        {
+          "title": "Harvard Researcher Claims Anthropic’s Claude Conjectures Are “Wasting Everyone’s Time” After Flagging Critical Errors Within The $100M Biology Push",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaXF2TTNlM2JJZ08xcnZQYjdZd1htQWZkUTlyVDhnT0lrX0E2TFo1dmxBTHNNM1dfemlzb0VvLWtqcDBoQTFqNXRMbUtHOUZ2RXZEaG9OZkZoaFFneFoyRUZCSHF2Y3NaUUdtZmFBX0J0N3diRG1QaWJSSXVmemo1VTZCQ09RMmhrWDZBemhtOW9FNXFreV9zRlZVclROeThaQlcwd2dia01aakd4blNYaDVpbzA5Sy1rcGtnN1RCRkE5Nl9SLUlJbk1hbEpEQVpRR04taVpEWFphVGR4QXQwVm5EMjhubnVUT2xoMVltb2p5VFF0Q3FN0gH8AUFVX3lxTE1BSV9oSy1hY0dIQktZU0wzUTFOdm9PVjczTWw3eUhnSVlxLUkyNkhBUWt4Rms1LUpkeElaS1ZmVTFxWVNQU0kxdEE2YzhvWkhHWGMzSUxReERjclRNbXFXdm94V0lyZmFhMVlvVXhZZzd5Tmk1Ujd4ZXNIQVgzQjJPU1NUWFN6d0ZYQkJQNEowa3ZUMS13em1hMHV4UF9lS3I1MzRsT0lSaFU1RHFNV1VqdlA2M0QyckNpemlWdkNUZzdMV05SZDhVX25RaUQ0eUpJbGxmb1JNTFdyVnpiSnFQbmVCU1dOODliN0NxM1RheF9IVUhVNkJXeU1heg?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Wccftech"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c23",
+      "label": "Mistral upgrades Voxtral speech models with four new releases",
+      "importance": 4,
+      "category": "products",
+      "european": true,
+      "finance_consulting": false,
+      "reason": "Syndicated product coverage from several small outlets; incremental update from a European lab.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "Mistral Voxtral 3.1 speech model release is not previously covered."
+      },
+      "n_items": 7,
+      "n_publishers": 6,
+      "items": [
+        {
+          "title": "Mistral AI introduces Voxtral 3.1 multilingual transcription and speech models",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVhTQUhYX3FrZmFSRkdqclJOVmJyRjYzM3E2SGtKSjdhSERILVA5ZEVCdG5xcGJUUGpKSnhrSzVRUEU5OUNmdE1qc0pHdzhzTC1QT1ZIQ0NIWEFOeHhPUWEwaFdfY0JFR2xob1BVTllsd0hHZURZY3h0S2xhZHM3OXc5cw?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "Crypto Briefing"
+        },
+        {
+          "title": "Mistral Upgrades Voxtral Speech Models at the Same Price",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSkxvbjZWazl2Z3BhR05vYndua1lVajZmdzUzdElQa2ZDSzkxRXEtNFNCdy1GcWYxclhhX0pNLXd2N00xWWs3SmFINmtPTUlZemluQ1lITjJCMWV2OFNKS3hWQzZ3ZXppcUp4d2FtNEN1bGY1Z1Vfb3p2OHhtRVphY253RktNRjdDVkNZUVpma0dMR0Fh?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "The Defiant"
+        },
+        {
+          "title": "Mistral launches Voxtral 3.1 transcription and voice models",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0VONHFmN2lfRngyYl9TVDNERENyM1lnTDhGUmR3T2xTSEdWcmE4b3lfaDU2cHdVNy11THk4eTVOTWc2MXRkSXdlXy1YWEJwcUZYQ3JMLWM3a0VOMC10M1ZSbDJEM040am1DTkFYQmU1N0tRb3lDNnBqcUZlTEJZbmx5WVI0NUdXVk1HTkpmYlJVZEtpNGc?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "TestingCatalog AI News"
+        },
+        {
+          "title": "Voxtral 3.1: 4 Mistral Audio Models, Prices and 37% Claim",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX19FTEE3OUt6NG15eGtCM2kzUjczelprbVlMdG81QkZPMExGZEVwR0k4VXVLcVF1S2hValdSLWZzLVFzclAyMHVhcEc1eVlnV21pUWw2YzVKbEhlMUZUMEZBbFVJZ1g4TGlRZkxTbUl5b3EtcWFTalJyQ0NwLTRkLWVPZWswSzJpLVl0c0l0aGlPS2tVM2hRVVJWNFFYaXFoR2hXRkJrWFA0emYxZV9GWTdCZlI3c2xqS2g0c1BGcTNiR3l3bEZpLWtZTQ?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "explainx.ai"
+        },
+        {
+          "title": "Mistral’s Voxtral Mini TTS 3.1 ranks third in Artificial Analysis voice arena",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aWk5RTVJYZjV1TmR0MG02VEtKUXVlaUZOU1AxeFdaWmFEUTJWQ1l1NVZNUXJFNlJ4dTRXdGhpUEJodFJHNjBaVkRPaFQ0Z2VrNFNMNVUyWVp4SWNqaDIzdWx5c2lndkdnTG56enQxU2VuZw?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "Crypto Briefing"
+        },
+        {
+          "title": "Mistral’s Voxtral 3.1 Models Beat Scribe v3 in 21-Language Test",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsLWVIaTc0MXFpZkszbmRnVXZlTndneXQ2a0Z4bnY5NGdFdm9saWpyazNCUWljaXhSay1EQ1BMUmhmTzhmWVpLZThJM0N3U3ZncnRfcGpIY0p3QWM?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "www.tokenpost.com"
+        },
+        {
+          "title": "Mistral launches Voxtral 3.1 audio family in public preview with 4 STT and TTS models",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNallKTTVDbFBWOUcxTzVtYVh0WTNNX3BheVFwMUdERWR0LVYtb2U0SXVVb19BOTM1Rmdwa3hHNW8wbHFuNjR2VURmWDAyMXJGbHV6Wmp0dDdkTFZSSmVVQ0NUT3RqeXFqWmduRWhHSTljZWo3S18yaFZ4a1NnNEYxcFNPNVh4NjlqVmx2czlDb0toSWptWWZlWDgzbkl5dWliUVE?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "OpenTools"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c24",
+      "label": "Google debuts Helium and Titanium models amid Mistral competition",
+      "importance": 4,
+      "category": "models",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single TechTarget item on a Google launch already covered in an earlier edition.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Google debuts Helium and Titanium, as Mistral aims at Chinese vendors",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSllhLXJoVk1jZFF2UUxjR2psa1RydXFaRDZ6YXc1NDBXVFFWdm1zTEVFQnNISXhkUmVLZThqcTdCN3BWQzlmT25xcDJOcWtVYl9uTE5mbWtfemYySWtZYzljUXhrYzc0ZmRWYWxIZDZ0RkdZZFF1MnhqV21jTDJIcmFhVmtiX0s3U2J4bjZkQUtfMXpyNkFxMmRlbzhVVjVxS01DNEN4TzMxaEtp?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "TechTarget"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c29",
+      "label": "Bipartisan House lawmakers release draft SAFE AI Act",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Discussion draft reported by a policy newsletter and one other outlet; not yet a bill.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1RlSF9fQkRsUEQ3eXJfLTRPSXhCWEZXQ2RxRDdubFlFYlF2ZGY2a29keEdIUkQwYmswVzRoRFhGSlhWdEtRLTdsNGtiQWVVc3ljczdiNGtNN0dPUE9qRGRGMkNlWlFvb0E2SWF4UmRodmV1a2MyMklSRkVXRnJrNlFuTnpBQVNSN2FrZEFUVTBNUmZKOThXa21ZRkxYSXlGOUlnbzdtbUpvaXpnQ09NbTVDN1AyNjVvWUc5Q01yRHNEczg?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Inside Privacy"
+        },
+        {
+          "title": "Trahan files new AI regulation bill",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZkFzaHdIZnFCS0QtTFhhZjRTZVpyb0FFeTJCNmVMTy1rbENzQTd2dFh3dzlJaUs0LTYtTzFZMlEwOGpua0p3ckt1LVFPRVBGUjk4SGZyZDdybHVZVUpuT0hFNEdvdC1GeFlTS0hFQmxZWks3VFJCSExTelVlYjRVT0RUN3JBNUdMSktKQnZ6eFZ1YURibDRNNUZCNWVJbVBUWDlkR0ZIVWRXbmozOWVBWUlXWjFCZWl4SDVibWNFMUNpTDd5X2c?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Salem News"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c31",
+      "label": "New York requires AI developers to disclose training data summaries",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single outlet reports a signed state law; relevant to developers and creators.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "New York requires AI developers to disclose what data they train their models on",
+          "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c32",
+      "label": "Hedge funds gain more sway in AI debt deluge",
+      "importance": 4,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": true,
+      "reason": "Single outlet on AI debt markets, covered earlier; niche for general readers.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "In an artificial intelligence debt deluge, hedge funds gain more sway",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeVhBSGtzS0FzYWJyNXFtUDFfRzBjMmQtYmxVTmtOaGVsSEloTGQ3b05zZ25SZlNxLU1VOEE3bDdiVDItNWlfeGpNbnBTeU1BQ1g4el9VMXhIS0ZBQ3JxMDBoZXk5U0FkRVBfYkRsQnRmd3VOcE4wUkVOeGRPbzVfcnF5Tm1lU0w4dXNCeDh4QldzY0FQZzFnLUtoZUN1am11dkE0cl9BejZaTWJ6LUYzZnJrMEtUU0hxOUZhaTYyQTZGN0lLR0MtNw?oc=5",
+          "source": "Google News: AI hedge fund",
+          "publisher": "The Star"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c35",
+      "label": "Earendil raises $25M seed and releases open-source agent OS",
+      "importance": 4,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Two outlets report funding and an open-source release; modest significance.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source": "TechCrunch AI",
+          "publisher": "TechCrunch AI"
+        },
+        {
+          "title": "Agent harness developer Earendil raises $25M in seed funding",
+          "url": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+          "source": "SiliconANGLE AI",
+          "publisher": "SiliconANGLE AI"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c36",
+      "label": "Sterling raises $30M to build AI agents managing investor portfolios",
+      "importance": 4,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": true,
+      "reason": "Single outlet on a funding round; product not yet launched, so claims are forward-looking.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "Sterling's $30M funding round is not covered by any previous story."
+      },
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Sterling raises $30M to let AI agents run investors’ portfolios",
+          "url": "https://thenextweb.com/news/sterling-30m-ai-investing-pods-lightspeed-ribbit",
+          "source": "The Next Web",
+          "publisher": "The Next Web"
+        }
+      ],
+      "section": "finance"
+    },
+    {
+      "id": "c37",
+      "label": "Micro1 agrees to buy AI agent startup OpenHands for $100M+",
+      "importance": 4,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single SiliconANGLE report of an acquisition with a disclosed price.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Micro1 acquires AI agent startup OpenHands for $100M+",
+          "url": "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/",
+          "source": "SiliconANGLE AI",
+          "publisher": "SiliconANGLE AI"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c39",
+      "label": "OpenAI expands free Skydive agent trial in ChatGPT",
+      "importance": 4,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Expansion of an already covered product; limited new information.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 3,
+      "n_publishers": 3,
+      "items": [
+        {
+          "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
+          "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
+          "source": "ZDNet AI",
+          "publisher": "ZDNet AI"
+        },
+        {
+          "title": "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLVVJNTRGUko2eThVTVFFejBPa1pNQUE5U3RfRU94OXp2c0l4WERVdndPazNONm5GZG03VUt1WUNoQ3B3ZHliYlhXcTFhVjdTZ1hpMGtTVkRjaHNPc0I5ZWFBWHFIUTBrTVhLRTlrbzR5ejZCY0ZlY2d2RW5tcEZjaDRoQUtDbGh3QjFDSmNleHk4UEllaVdEaklhVmRsOGRHV0JROEo2VW42MzBCZm04MGtKXzRPczBiZk9EQ3pfVlBBNV9hRzZYMGJ4REJoNEc4?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "The Motley Fool"
+        },
+        {
+          "title": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWC1tNW9BRE5reHY2VVphb0pzR2hCMWVsVGJNZlJTbVhjcHU0V1QxYTFhT2RKVHdITWtxcEpzaHM3WWFCek1PVXh6ZFpLdHZweU5GblktcXZ0VFhTOHFnQXJCXzJZUk4wSFhnNWVma19Edno0LUpmNVdQVnFURUJtZTRjaTRBdWd6cURiUWZ4eWRWc3cyLVhIUnhpblZwSldLT3pTZjhQX1hCUzQ?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "9to5Mac"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c40",
+      "label": "FAA whistleblower alleges rushed AI tool endangers flight safety",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single outlet on a whistleblower filing already covered earlier; safety-relevant.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety",
+          "url": "https://www.insurancejournal.com/news/national/2026/12/21/896649.htm",
+          "source": "Insurance Journal",
+          "publisher": "Insurance Journal"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c41",
+      "label": "Family sues xAI, alleging Grok fueled gambling and suicide",
+      "importance": 4,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single outlet reporting a new lawsuit; significant but not yet corroborated.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Musk’s Grok Accused of Fueling Man’s Betting Habit, Suicide",
+          "url": "https://www.insurancejournal.com/news/southcentral/2026/12/21/896671.htm",
+          "source": "Insurance Journal",
+          "publisher": "Insurance Journal"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c42",
+      "label": "Nvidia and SpaceXSI join the Frontier Model Forum",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HN pickup of an industry safety forum membership announcement; limited independent coverage.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+          "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+          "source": "Hacker News",
+          "publisher": "frontiermodelforum.org"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c43",
+      "label": "Call to upload agent logs for open-source LLM research",
+      "importance": 4,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HN-only pickup with 593 points; a data-sharing initiative with little press coverage.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "url": "https://commontraces.org/",
+          "source": "Hacker News",
+          "publisher": "commontraces.org"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c06",
+      "label": "Anthropic doubles Claude usage limits through January 3",
+      "importance": 3,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Temporary usage promotion; company announcement with minor press pickup.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset (Anthropic)",
+          "url": "https://claude.com/",
+          "source": "Techmeme",
+          "publisher": "claude.com"
+        },
+        {
+          "title": "Anthropic plays Santa with 2x Claude usage and a limit reset, but there is a catch",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT09WdnVEb1d0UzdNZzJERVpUVkUxWDBlRTFpYWhGVzZtcTFzeWw2MFhYUzl4YUd4bEhtS3pyR3hkdWJLaGJMdXZoMnZOS0tKNU80dkN5dG9BVVlxaWlWeER1c1lIcFJqYlVMWjBGSm93SDY2X1Bwbll5MGxPd1lLYzZpWTVZYzF2LWFFTURSLThKb3JXNHNnU1dlWG9DaGVfN1NTUkwwdWVMVFd4TVRpVVNiYVloTGxqWGtDYmFXbDBTLUpX?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Notebookcheck"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c09",
+      "label": "Anthropic warns AI may erode thinking in work and schools",
+      "importance": 3,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Company warning picked up by Politico and Newsweek; no new facts.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "AI can 'erode' thinking in work and schools, Anthropic warns",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDE0ZGVwRWRrTHFhMHhNb1Z1cmV3bFZYOUFlSzB5MFlmYnBIaVo4eDFWRGlvMF9GU3lhN3lPXzZqWS11eWp6SVU3dlB0Q09aMUhQNmc5TmtEMEg4SkNLZkFubXloTlJYSTFWakN6MmMzaFZMM1JXUmZTam1TQ3VTQkxYd2xzM3RjNTZrWExNWjZEYU92akZXTF9hM3VhM2g5MGc?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Politico"
+        },
+        {
+          "title": "Anthropic Warns AI Can ‘Erode’ Thinking in Children",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLXF4cm1yclV4eW1BSHdTOHI5b1lVYU1RanZXaFpVNFRwRFN0TndaV1BMcVh6Q3A2QzBmbjdENXEzU1c0Z0ZleUNUMGctc0c4WHRSSFhfT0JGUUpuNlFjeG16REhDVVhacEhoX2RSTFJpZDhOWGNnRHE3RDNaOGppVlM1MXlMMWRuYjhB?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Newsweek"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c30",
+      "label": "Chalamet's SNL call for AI guardrails draws Democratic reaction",
+      "importance": 3,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Celebrity remarks and political reactions; many outlets but no policy change.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 9,
+      "n_publishers": 9,
+      "items": [
+        {
+          "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+          "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+          "source": "CNBC Technology",
+          "publisher": "CNBC Technology"
+        },
+        {
+          "title": "Senate Democrats back Timothée Chalamet's call for stricter AI regulation on 'SNL'",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVEc0N05IUWRjQVFsdTQ4VkZfaFRyM2tQU2tpSGtJR1BuVE5DYl9zMlBBeHRMaS1ITkJFOTliaERxWkZWdzhHM21yNXhQcjF3d2FLSzhPVEVvUk5wSWNTMVpBUExTeURPYUIwNlZtRWd3VDlmcEJyTzZjYXl4bzZVN1BIYk1lNkJZaFhXTUtXeGxPS1FYb2VnTWlIN3J6dEgzMUhvbmxMS2ZTUzd5MFJiQmRrUEVQZ2RjRkl4RHhXbmc2VXFGOUk4V1dUUkptamxmVVNTcTY5b0Q?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Chalamet Calls for AI Regulation, Democrats Support",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeHBKdG1ZRzFLRGJjSzZfMERpLUg1TDUxM2JzaU1pNHdPdVZTamc2V0F2TE8wdmprSFBVeWJycWVON3FZa0tIYW5OeEt1YjNDYXVWcGZnMktmNEpwYjIxS1doYXlhZzhQQnhxdFV3WjlMdjlhZ2RUNl9DUzlVbC1LODBFcUJtVWNGWDkxMg?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Brief IA"
+        },
+        {
+          "title": "Timothée Chalamet’s call for AI regulation draws support from Democrats",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLVhTTGtZaTluSnVMNHRmN1gtS1ZmdlRPa3V1YTlnWXgyaFBvU3hnUm1zcW1HZnltZXRBRzdsQTF0aWZ3SXpZMXJtaVNXNjBhVlVPYzRnV0Qxc2sxQWwzWmlKUkdMZ3poYi1Rb2JQckI0cG9rYlBkZVF2OTVBak84OWhGQ0VPRWNteW14Q0puRktsM1VrNDdfUFpZUFp5NE9KTnA4d1VrQWNXLW9VeC1JRmhrSmg3ZG1tSEE?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Roya News English"
+        },
+        {
+          "title": "Chalamet Calls for AI Regulation on Live 'SNL' Broadcast: \"Without Safeguards, We're All at Risk\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16bDVPUlhrY2c3WXB1UkpyQ19SVmluczVseWZzZzhKemJCOXBPS0tqVHNjWUd0RHFjWGtaZmozMVVLNml6RTV6TzJmemJPSmR1QlNVb0FYdXZoRzVBMjBGZGFKcFJNVlUtSERMS3R2ZGNVN2daRXc?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "BigGo Finance"
+        },
+        {
+          "title": "Actor Timothee Chalamet urges AI curbs, top Democrat leader backs his call",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHZpZUlEZ1FfbFAtTG80Mm5aWDNPblFsTEtBdmo0TEMzVVEzWC1Hd0FVZmw1R3JZaUV5ejZjMTBYdG1wSF9hLXR0a2dSWl9TNlJBUEh5V3NtUWdvNTl6d1NjLTV3ZGRPeEhoSTFOcWF6bzZqal9BUHNLcVlvTU5HeGRKY180VlR3WWE3d2c4T0dzMlNTNDh0NGpmczlJR1V1eDBweTBjMm5FSnhpQzdGUkdoNHpmMnQ5UXZiRV9laGMzZ9IBxwFBVV95cUxOMk0wY3NvTnA2cUY4SkltVVdER1lSM04tbW5ubF9PcmZ0WmRhTHFKSGlOd01ySmhuOUR1V2tlbFp4U3dVRHU3bzZldS1Ea3NFWnVpTEd0ck43LTFOd2RzbWpOLWo1azQxZmhOQUlMdWJfV2xQOUl3ZmpQcE9MNTh0Q2RZOW13a05HcVRzMEFuaFpTM1ZCR0JINjZuM2dkUG0yWk55bS04RkE3cXVfb0o2Qmd4eUZlS1Z4Y0ozdzBpODdTNnc0VXBN?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "India Today"
+        },
+        {
+          "title": "Chuck Schumer Makes AI Regulation A Top Priority After Timothée Chalamet's Viral SNL Safeguard Appeal",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQYTJzZzdEQWFfa3R5UHcxd04wNDlXVzdwY1REWlJyQktaTENSXzRmZk5mU0JIc2J6Z2Njc0JSY0Y2NmlaQThXVWJrdGd1cjBHbW1DN01pUEQxbVlONWJmcUk0azV4TjVUdXNsNGxVREluLUNvdThmWlRfOEloNm9BdXkxRHFhZEZWQzR6anlrN1U4dXhXZU5oUlVxczNMODZwRHF6aDdab2p1eTFyVXd0UFFaRGpkam1fY1dUenRlZG52YXlmWVVXbUplWXJOV3NuTDVCREFsU0RLUkZIcWV4MjdfTnp1TnBvU2UxU0JVWW1lTm4tSGJCNV9Va1BZUmZTVjl6ZDd30gGLAkFVX3lxTE05a2pIN3NPSm5STGZqZUlEZHBDY2hRdEItWi1JNjJIQVlDNy1BYXVJWm5PZEFtQjBPRjVwQzdNU0lzVFdUT2JORTIxbkRTUjhDSlVRUlpLeHJTdHZIWGRBYUEyaFQ1REVSU2QwYW5QY2NzcGUwMkRpTUpwelRQRDZwTVdZckotZXk4TXc5WXk5WFpqRGFOSlRTOVFIazlNUGk5WnpyQ3hZdEw5dHZxLXhXSVdvWW83Zjdnc3N4ZXBSVGFQd1lMeEpDWXhtX1d4aDlnVHhFeUxqdUluY1o3RUhBTnh2UDZxS0pzWmJUX2Myc1d3YTdPSGd2VlU0NFU4NVNwVVVUNUxzbTE4cw?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Republic World"
+        },
+        {
+          "title": "Timothée Chalamet Delivers Unscripted Plea for AI Regulation During Saturday Night Live Finale",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNelhfN2VQaDdDc0lVMXdPdE9CVG9WNW4ybTB4dERSb0o0Y2hBR0VnZktINjBNdzBMNnF0ZTl4ckF3c2JVcERJUlc4S3hsUUpWbXI1cnUyaDFyZGRtSDByR21ZSjZoTjZvWjVVNFk0NUFMQUROWGpDekFRVDN2bTNReko3YU1pVFJEUThpQi1yUWN2cy1PdHQxZjljNm9ZY01pWVRsTUp2TF9VaWxUUVJpVzFBTVNwaHVndWIwVDZ2UTBlcXgtenFR?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Zoom TV"
+        },
+        {
+          "title": "Tech Leaders Challenge Chalamet Over AI Regulation Speech",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UdTQ3bkN6QlZqbU9WMUdicEZURU5kSFlqNXp4Ny0zb0t3TlpkR1NyNXh6NmNtak11TER2TUtvTkFudWhxYWZieklieWtwUHRrNmtYQ2ZyYnYzS0Q2X3pfbEprUUNMenVEVnZFdUlzbDEzZHlOTmU0QQ?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Demokratis.co.id"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c38",
+      "label": "Apkudo raises $105M to track used phone history with AI",
+      "importance": 3,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single outlet on a financing with undisclosed equity split; AI is a minor angle.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Apkudo raises $105M to track the history of used phones with AI",
+          "url": "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech",
+          "source": "The Next Web",
+          "publisher": "The Next Web"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c45",
+      "label": "EY study finds AI value lost where work is not redesigned",
+      "importance": 3,
+      "category": "other",
+      "european": false,
+      "finance_consulting": true,
+      "reason": "Consultancy survey with HN pickup; marketing-style research with low news value.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "source": "Hacker News",
+          "publisher": "ey.com"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c46",
+      "label": "Mistral gains most in AI safety index after disclosing safeguards",
+      "importance": 3,
+      "category": "other",
+      "european": true,
+      "finance_consulting": false,
+      "reason": "Single niche outlet reports a European lab's index ranking; company-disclosed safeguards.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Mistral earns biggest gain in AI safety index after disclosing internal safeguards",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0psZzJXTVM0aEpXV0FOZGJFX3Y0b25EaEMwMEo2M2pULXotczd6TUVhZEk5TGt6dk8xOGV6S2ZSenRlVXJxeW9qX3F6U0NLQlpQM0c3c2FuZ0Q0ZzFxa0FJcnhNeFBVWk9EOU9mbWkxUDNlYnhEb1NMaGQxU2I3Rzdua29SN0NxVFBwaTZVYUMwejVGNnZaaUU0a1hJQ2pKYXFJQmN4YjNOWVduY3MxTlJCMFg3OFk?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "Superpower Daily"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c47",
+      "label": "Huawei Atlas 950 positioned as China's answer to Nvidia",
+      "importance": 3,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single Wired review of a hardware system; analysis rather than a concrete event.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+          "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+          "source": "Wired AI",
+          "publisher": "Wired AI"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c49",
+      "label": "CIBC says AI personalization engine drove 130,000 account openings",
+      "importance": 3,
+      "category": "other",
+      "european": false,
+      "finance_consulting": true,
+      "reason": "Single outlet relaying a bank's own usage numbers; company self-claim.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "CIBC’s AI Engine Drives 130,000 New Accounts",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cibcs-ai-engine-drives-130000-new-accounts/",
+          "source": "PYMNTS",
+          "publisher": "PYMNTS"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c44",
+      "label": "Three research papers on visual reasoning and terminal agents",
+      "importance": 2,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Only HF daily papers with modest upvotes; niche academic results.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 3,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Demystifying Thinking With Images",
+          "url": "https://huggingface.co/papers/2612.12272",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        },
+        {
+          "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+          "url": "https://huggingface.co/papers/2612.10994",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        },
+        {
+          "title": "Can Video Generation Models Really Learn to Reason?",
+          "url": "https://huggingface.co/papers/2612.19990",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        }
+      ],
+      "section": null
+    }
+  ],
+  "models": {
+    "triage": "claude-haiku-5-5",
+    "write": "claude-sonnet-5-5"
+  },
+  "stats": {
+    "items_fetched": 2742,
+    "items_in_window": 553,
+    "items_already_covered": 17,
+    "items_triaged": 478,
+    "clusters": 49,
+    "per_source": {
+      "Techmeme": 15,
+      "Hacker News": 20,
+      "Hugging Face Daily Papers": 10,
+      "OpenAI": 5,
+      "Google AI Blog": 1,
+      "Hugging Face Blog": 2,
+      "Google News: Anthropic": 99,
+      "Google News: Meta AI": 31,
+      "Google News: Mistral AI": 31,
+      "TechCrunch AI": 12,
+      "The Verge AI": 6,
+      "Ars Technica AI": 4,
+      "MIT Technology Review AI": 1,
+      "VentureBeat AI": 12,
+      "The Guardian AI": 8,
+      "CNBC Technology": 10,
+      "Axios": 3,
+      "The Decoder": 9,
+      "SiliconANGLE AI": 9,
+      "Engadget": 3,
+      "ZDNet AI": 7,
+      "Fortune": 3,
+      "BBC Technology": 3,
+      "IEEE Spectrum AI": 1,
+      "The Next Web": 8,
+      "Wired AI": 5,
+      "Google News: OpenAI": 100,
+      "Google News: AI regulation": 25,
+      "Sifted": 1,
+      "tech.eu": 7,
+      "Rapporteur (ex-Euractiv)": 2,
+      "Breakit": 6,
+      "Silicon Republic": 3,
+      "Computer Sweden": 6,
+      "PYMNTS": 6,
+      "The Fintech Times": 1,
+      "Insurance Journal": 4,
+      "Google News: AI bank": 40,
+      "Google News: AI hedge fund": 34
+    },
+    "failed_sources": {
+      "Google News: artificial intelligence": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22artificial+intelligence%22+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "Google News: Nvidia AI": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Nvidia+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "Ny Teknik": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anyteknik.se+AI+when%3A2d&hl=sv&gl=SE&ceid=SE:sv",
+      "Google News: AI consulting": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=AI+consulting+McKinsey+OR+Accenture+OR+Deloitte+OR+BCG+OR+PwC+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "Google News: AI private equity": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22private+equity%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+    },
+    "llm_calls": [
+      {
+        "step": "triage",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 53056,
+        "output_tokens": 18140,
+        "cost_usd": 0.01438
+      },
+      {
+        "step": "novelty",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 15638,
+        "output_tokens": 2264,
+        "cost_usd": 0.0027
+      },
+      {
+        "step": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 23872,
+        "output_tokens": 1843,
+        "cost_usd": 0.06617
+      }
+    ],
+    "cost_usd": 0.0833,
+    "novelty_rejected": [
+      "c22"
+    ]
+  }
+}
