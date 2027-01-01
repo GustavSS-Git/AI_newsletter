@@ -1,0 +1,2874 @@
+{
+  "schema_version": 2,
+  "publication": "AI Daily",
+  "date": "2027-01-01",
+  "edition_number": 56,
+  "generated_at": "2027-01-01T05:30:39+00:00",
+  "lead": {
+    "id": "c02",
+    "headline": "Anthropic says Claude sent chat titles to fraud vendor Sift",
+    "summary": "Anthropic has acknowledged that Claude sent user data, including chat titles, to the fraud-detection vendor Sift, according to Forbes and Superpower Daily. Business Insider Africa and Investing.com report the company says the sharing was unintentional; Business Insider Africa puts it at two years of data. Anthropic's Rahul Patil apologized for \"two privacy incidents\" and announced audits of vendors and of the company's data collection practices. A GitHub post of cached files from Claude Desktop on macOS shows Sift's script loaded through a first-party-looking Anthropic subdomain and receiving chat titles, account IDs and device fingerprints, but not message text.",
+    "sources": [
+      {
+        "name": "x.com",
+        "url": "https://x.com/anthropicai"
+      },
+      {
+        "name": "GitHub",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+      },
+      {
+        "name": "unite.ai",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEFqbmZlUHZXUG9pdTJoREJqWGY0WDJEdTgzRWMtQkZBWmE1bG9KNWV5VzBVWVQ1cnc0N1EySm5xdXZya19LZTV3SlRrWWQ5bEY0TUhReVhSTmJCZTROWFlpU1ZuVWgyT1FNUVBlaHZMdGU0Z29qVGVaRHVCR3FyQThPd0I1NDZGdW5BZkJUM2d0RUJtSWVB?oc=5"
+      },
+      {
+        "name": "investing.com",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEhKdURQSVQwYzdqSVVtLWFuakp0UmVqRkR1cG0tNkZ3M0R6ejJKaExvbUVsZUE2dWlHS1lkOWU0dkxDMzdKTW1qeUhCQVlNZTVjUTIxVkRPOURQLThQRVFXWjlPdEVKaVExbjBxeWlWOTFZUW9UczJjeDVUaS1SeVhqOWNLY19pNGlnQnJnTkhsemFrV2NWQlZSekVzX0llODVFYkUtcHdCSHpYY3pWdjRSdnlPX1ljSGRnaG1vVHFQUQ?oc=5"
+      }
+    ],
+    "importance": 8,
+    "material": "fulltext",
+    "item_urls": [
+      "https://x.com/anthropicai",
+      "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEFqbmZlUHZXUG9pdTJoREJqWGY0WDJEdTgzRWMtQkZBWmE1bG9KNWV5VzBVWVQ1cnc0N1EySm5xdXZya19LZTV3SlRrWWQ5bEY0TUhReVhSTmJCZTROWFlpU1ZuVWgyT1FNUVBlaHZMdGU0Z29qVGVaRHVCR3FyQThPd0I1NDZGdW5BZkJUM2d0RUJtSWVB?oc=5",
+      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEhKdURQSVQwYzdqSVVtLWFuakp0UmVqRkR1cG0tNkZ3M0R6ejJKaExvbUVsZUE2dWlHS1lkOWU0dkxDMzdKTW1qeUhCQVlNZTVjUTIxVkRPOURQLThQRVFXWjlPdEVKaVExbjBxeWlWOTFZUW9UczJjeDVUaS1SeVhqOWNLY19pNGlnQnJnTkhsemFrV2NWQlZSekVzX0llODVFYkUtcHdCSHpYY3pWdjRSdnlPX1ljSGRnaG1vVHFQUQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYjVISkd6bW54NDNvczFhVjhnQl9kS2xnQU1rZEw2bk5Ld1k0NjNUSXRwZUpWNWQyVkNmVDZfMGgyVVo1MzB3VGJ5NURyVTg1QWtReFV1dmVxV0x5TzdOLTdYbl9ieVdZcDh0Wlo4a2lFU29uX2RoanNMN0FHSnNWUW9nX19sNHV6d1ZrNEdHaWx2RlY4d0U3OXJocm5IU19lWjd6S1g2VC1YN3RYWkl2VXo4TG9IaG5sN1FGdUlmMlI?oc=5",
+      "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0NaLUNaSm1ucVllWlhUYWxaeTJaUkxyUkxsc25iaUh2OEFab2hEUk9wNXRZY3NQOWV3RE1DdjQyOUY1NEtHc1VmRkFSX1JZOFFGeml6UzhvM3pqcXhqWnNzZXNya2g5S0RfZk5yUFJuMUwwNDhCOW9pNXVUWFQ4SjU3NXE4aDQwb0hveGsyYVdOV3RaZ1VxNXFVSGJOTzM2dEpnV0ZhOFFXVE5sQlhfSHhlbWc3VXFIRDdCYmgyYTVVaU9WNmFTSUhGTm1Zdw?oc=5",
+      "https://news.google.com/rss/articles/CBMixAFBVV95cUxQenZmNzBSZXVwbXJITzIzUUtTNG84N0RMUHo5X1F1TkZ0V2EzaFVUNzlNclpoaDYyZ3ozb25Oc2ZBUFlhSjh0MEh5Vjc3QUVCZm44dUhBRmlBWU02eTVRMUNGUm1sY01tTDZNQ2tUajlZZF9IX05JZnZsWHdQLXVYNGliWEllNVk3TnY5aXhaaEN1d1Z1RzBxTlgwM3plX0E3NXo5d2FzTUVtSF9tTmdZbVBFc1pPVDQxSmxSSkNGWjFXRFpR?oc=5",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU12ZmMyMG9fc3pKUHRsWW5fa0lQOUxkZGFBUkt3WlhBWkdyalRfNnRrSHU1bl9waGNYRmtRUkZzTUp6eldScHZ1ZUNseWdfNzBrREp1U1QyUGFfcnFvOU5Bc25pVEdnbXhjT3MzQkpIcVlZRmFNZ0FYYnBRNmdUeFUxNEJFc2lIcHhEVQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWd2elhRdk1kdko3amowb1d1OVRGNHp6Xzhhc2hkUmR2TFMyMy1yeGFmTnBFdTdIQURycWdta3ZudFNMVGJLVDBEMVFRMGNOa3RBcm83aXRUZ3pkSzNuNi1DSkVMUXR4YWxITXRmZ292MUJBU011Ml94MzhyWG0yQzdoVUxvNHoyaVZ0bldubzhLUVhLRWJuM3A0Nm95djRoWlB3dVRteklqOXR5YmlaT096UkE4eWQ1RjBZ?oc=5",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkVzbGNuUGhPS2ZKRm9IMHV4OGRpQzZVY24taVRrWlltbnN6VlhUbmhhOXBJVTNyeFNNNTdBMjJadlI0cGIxU0JNd3FCRnF5ZDFLZkc0WEhmUXU2RU9RTkZyeFAtZ2xjeUFQSnh6MEVNZVVOVnRrSEc0UEV3N0hIWWhWdGV3Q0JOcGplMnNNMFJGZkNTR24yOEFLcl9nd20zTHMwdXVzNElBYkM4eTFJ?oc=5",
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX3l3WU1lZHFJV3lsVzUzM19xZ0dFa3lqQkVyc2R5RjlJLVlYQnhTc1BLc2pXUmRsSHYxWG02d1FWOFd2dHVGOXJjQndFS3l1WndpX1NLX1BPaGw4TzZma0NSejRuR3FIZEJFUkJuTGZuYWZhbnAtZEZEc28zSzZlc3c1SmRTYjV1cV9lVjBXelU?oc=5",
+      "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUVFZXzhDNFZFaTBjN0dtNW1sVUZFTUJDdnRWZmNvZHRwZTRwN3BLLWlaWmNlaFlqRFBNMkVLSk9PbEdjLXJUVTF0SUxEd0lnNjVZcmV0QUJaMTFmNjJmbHlPckYtXzMwOEhQakJnTXo1clNxbGYwdWJITVdUamNXeDR4RHp2M0NVc2ZhRkZBejlmV2ZKN3FDZUlPandGRmFWZERTWmlIMmdqSk9rOGE0bFRKaTZzQS1jM3FEMXM3cUU1Q2loRXZGMEFLWGV0cHPSAdQBQVVfeXFMTmFValkydW9sYjlzY0JPSkpVZExrZmF4SjA3cGJBNWMtcEZZZnQ2X1pjWVJYLXRDbWgzVklXbUV4blVZQWJQLTZCOWZDTVNSWHZPdnhJMjR3NzRUa00tV285bzBFeHBkU3hvMVBKUWhNamtjR1dDaDB2RWNzOHdxYmNOVGRRWHdNNU9DS1Y2Y0xTTVE0MkRLZURheTUxcUxlRVpoQUZWNVJ3RGNuR3NSUzVFNGFjeU5HUFhqYTRYQ3kwNmNxa1pHVGFOaE13VlBQRTV4Qkk?oc=5",
+      "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeTdKQVVWZWZfUVVuMEdyNFdEOTlacGtxcFNaVUhlcTBhbDdrMnh6dWxtVnNXLXBZNEh5M3lyXzM3WGJVckZSUXlYT0NZOHN5OUl6UG1LNWdVUDdtQ3Q0cGUwTXpLTFRNOEo1ekV4NDhocnJXRTNSdVpEMWdHVjl5cTg4c281RExZenVOSDV6NkNQcVpoTzEwakk5a3ZvZlBSZXpWLWlYRlBzNmJKdDdTQTYxX0p3Q1NnVkhaNEpHTk1mb2xEUmdyVFFaWG5BYjZjem9JZ2dGcGRxUdIB4gFBVV95cUxOckM4ODZUM2Q4NVotMkVXWlNTY0FuS3drZjJMcmktbU5GUXlrV1k1d09QcmkzdWVaemQ1bUU2UlloNmIwS3EyT3BDRDA1NHh2eXZhMFBLSFpycmJKMUM0U0RnSmZtaFMyZXJHaER6V0hKVmtPREtyTkFWX2ZXUG5FeExqYml2bXBkclZvQUlPOU5FTVUwREw1UjlfQTlCZy1keGVGSXp4cG9GSEVRaEZMN09qTlJ4RDdGSmZlRDRRc3ZPcHRhUG4xUGVwUkV5Z1JoY3A4dnAxa2thSEt6aWZtcEtR?oc=5",
+      "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQalFqMkRKbjlFZk1zUGo1RkNpNVliMjNuaVBPV1hoV1pMYVkyRmJpRlZUWHBpYnVGYUNISWxCU2RYcHlXRVlRMi1wZGJ2a254V3ZOa3czLWNWdlFFWXZMa3dCVnpFVW1WMmFMb282ZEVQdGNveWR5UDNsN3dpd0JMMHFWdFVsMkp3ekw5N2c2UVB6WF9GUGR2VHBxOXVWRkx4WkVBWEtpR3JROUxCbFV0SEFSMzIwNW5QYjVYZ0VGTGNMcjEwYjNVamdZWWxHdXpjU25qcHBRVFpqZEp0Z05ack9SM2J3LWhZYlJTMFd3?oc=5",
+      "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9WRUtETC14YXVRV1ExS3VOTWdoaFdzaC10YVREd29tVWtGN01FR1g0bElXVm9JOTI2ZTVEdTdGMENLNTVKaGhfQzFUUmtEMTBLdkV5MUFtMzdCSU8zYkI4N2lHc0t2SHpnaGFOZ2Jic3ZzbkRDTzhYbVc3OV9sSXMyMlRPTDhPc3lwTHI2MFA2VUhnT01tLVNpXzgyZzVldHJra0g4SWF1Y3NaRTRSZGwwWDhqZFJVb1VvUUR5Y3htOFE5MXh2ajZtbVJtdmc?oc=5",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbnBSRmpldlpqb3NzQlhyUFBvdEx5UldqVGxHd01Rd2I5c2xtOUtFOWl4S29OMXY3NFZmdnlZYTJIc0g2LTlZQTAtQUoyMmNMSHJDaG9oQldmTW5td0w3d3BrYjV6U2k4UXhKejJpYlNVQ0RfVlNnQkVHakY4V08tTmJmTzBmUzBpanlscUNHeDhObW8tZlhoekJVTHh1bjByU0E?oc=5"
+    ],
+    "item_titles": [
+      "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+      "Claude Sift Beacon Evidence",
+      "Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits",
+      "Anthropic says Claude ‘unintentionally’ sent user data to third party",
+      "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+      "Anthropic is under fire again as it’s accused of sending plaintext Claude conversation titles to a third party",
+      "Anthropic to audit data practices, vendor ties after privacy incidents By Reuters",
+      "Anthropic Discloses Erroneous Sharing of Claude Data With Sift",
+      "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift",
+      "Anthropic acknowledges sending Claude chat titles to fraud-prevention vendor",
+      "Anthropic CTO apologizes for safety issues",
+      "Anthropic engineering head apologises over Claude privacy lapses, promises changes in 2027",
+      "Anthropic's Indian-Origin Engineering Head Rahul Patil Apologises Over Claude Privacy. What Happened?",
+      "Anthropic engineering head apologises for privacy mistakes, slow disclosure",
+      "Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government",
+      "The latest Claude privacy discovery isn’t a good look for Anthropic at all"
+    ],
+    "category": "other"
+  },
+  "main": [
+    {
+      "id": "c10",
+      "headline": "OpenAI says bug sent local code changes to its servers with analytics off",
+      "summary": "OpenAI says a bug dating to June caused the Codex app to send local code changes to its servers even when analytics was turned off. The company says it has disabled the related feature. Security firm Mooth reports that ChatGPT Desktop for Mac uploaded up to 1 MiB of uncommitted changes and untracked files per turn, even with model training and analytics disabled. Mooth says its tests found that the upload ran through a separate path that checks neither setting.",
+      "sources": [
+        {
+          "name": "x.com",
+          "url": "https://x.com/thsottiaux"
+        },
+        {
+          "name": "mooth.ai",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w?oc=5"
+        },
+        {
+          "name": "unite.ai",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDg4WUFMcTNhVndIaWpSWkRaMEhHNm1RVFNDSlpXSUM0LXhoa1FGZGRiVW03SktaVzNBWExnUmhnTHNUR0pJYVhkRG5acXZ3d0p5czNsSXNoWi1QSE1pM1YwVnAzM0FQWm1ZdVFob2IzZ3lpTm5seWxGNjdfMWJUNThGX3FhZVdZSE4xRA?oc=5"
+        }
+      ],
+      "importance": 7,
+      "material": "fulltext",
+      "item_urls": [
+        "https://x.com/thsottiaux",
+        "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w?oc=5",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDg4WUFMcTNhVndIaWpSWkRaMEhHNm1RVFNDSlpXSUM0LXhoa1FGZGRiVW03SktaVzNBWExnUmhnTHNUR0pJYVhkRG5acXZ3d0p5czNsSXNoWi1QSE1pM1YwVnAzM0FQWm1ZdVFob2IzZ3lpTm5seWxGNjdfMWJUNThGX3FhZVdZSE4xRA?oc=5",
+        "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRzBsZ3oxZGxDVGx5STI1eHVyLUdEczBWQ2hHbERhVEF1MVgxb01JbS1WM08yNFY0Z3hoOHREWkQzY1FIdGdlejQtVE9kR0szRC1lSUVDNVFsZzdVRnN1VjBmSEZWQU5kRmJhX2E5VkhKSGZGN05zbF9PTTBvUFdIS1hJdTNmV3VmN3p1M3UydDh5bVp4a1dLc3dZbUlDQ2t1ZXAxN3lRLVNrV3lLcElneXQxRkpkak9obVA1UW01LUZjYU9yZW03c0N6YjFabUR6THRVM1A1bUc?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUhnV1pLSVhsVDl4cDNyV3pKQmdEcmxKcVFPaDhWRmFER3o1OW1sRHh4RVN3dDhjMDh3a0V6OFRNbHdkN3N2NmlpQXBac0pfQnZqUmtPMzQzaThsRTFZWGloNFFKcDBieGhJR19xUTlocktLdjA3Q3pXZFFURXExUXRraVBzQXk0RXlEMnFkdnh0M1B1TmZadk93?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYlJpS3d5cHJ0OHNUdUdGTmlIenR0ek9lSGVEYjJKWjloMlBheGw3Rm5QY2hQdlM3Rm5UbW5vUHBuOWlIV3ZsMnIwNVhHaU5qTDhfQURVQUNoVmU0a1E1Z3FiWlhFTUlYc2VFblBET2lwLUpkdVVEQjZ5amRhLVM5RmdvbV9yalNtWjJsTS1JQjh1R1hIdXNQN0lJSWwxTTcwMVlzY2tXaGJwRU1IejFCOHhlMA?oc=5",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TaXE5aENNbHVxM0otSzB2NVJVcUdKQ3A2QWpfWkNwNGdBWGV0ZnVSb01SUnJIMms0eU1jVDRZYW5GLUpRZ0dyak5GWFp6eV9uaE9QX0ZIOUVhcmdJV0dVVGFudm9id3Jnb2c?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoZU9ZZi02UFNqSDRQaDhnZkhhbnI2bkdHNzlES2REYzRpNWYteEdrNXhoZnVuSHhqQVhIVVdiQ2NweGJpcEJ5cFZQc0J4VlV2MllQckF2VFAwMXg2WXpYZVlvbjYyWEdMMXpNMnB2anV6ZDM5MGc?oc=5",
+        "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDJma2lLM3ZhTTREMkhGZThOZ2FiTzNWZ0FWcHZ2a0tlVmJDcFlhUTBmNDF1S1BkWXRJSkphME8yYnNlaGpmdXBFekhzRHJNTnNWNms0cGc1MGRIQW5zTE5vcDc5c21TdnJkMjNQdjRPZ1MyekFFN21VMElmckZ1THZzSlNMTVZxcGh1Y0tuVWpMeVlwVEQ4ZzFfRlV2eGROXy1CalZBTl9nRlo2cjBvTGpNSFdMTzA?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjYkR4ZHRFT0R1Y1piZ3ZRSW1OVGhTa053SUdHUF92M2NuZ3lPbllXemhqczRKaVhfVzJhamZ2UXpHOFhwdVdKUkVrN0tBNWZLUXBON1RqaS1zbXNmMW1fSlpSRFhzaDNwQjNkSjFidTFzVEpxdDE4?oc=5"
+      ],
+      "item_titles": [
+        "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+        "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+        "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+        "OpenAI Disables Codex Analytics Feature After Git Diff Uploads",
+        "OpenAI Acknowledges Codex Uploaded Local Code Despite Analytics Being Disabled",
+        "OpenAI admits its AI coding app sent users’ code changes to its servers with analytics off after June bug",
+        "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
+        "OpenAI Confirms Codex Sent Code With Analytics Off",
+        "OpenAI says Codex bug sent user code to its servers since June",
+        "OpenAI disables Codex feature after app sent local code changes despite analytics opt-out",
+        "ChatGPT Desktop sent local code diffs to OpenAI despite privacy opt-outs, Mooth says"
+      ],
+      "category": "products"
+    },
+    {
+      "id": "c01",
+      "headline": "Two Claude users file class action against Anthropic over Claude Desktop scanning",
+      "summary": "Tom's Hardware, Notebookcheck and Digital Trends report that Claude users have sued Anthropic over Claude Desktop software called Umber Finch, which checked users' computers. According to Tom's Hardware, the proposed classes cover Free, Pro, Max and Ultra accounts checked between December 15 and 27. Shattered.io says two users brought the suit.",
+      "sources": [
+        {
+          "name": "hallattorneys.com",
+          "url": "https://www.hallattorneys.com/dockets/anthropic"
+        },
+        {
+          "name": "declauding.org",
+          "url": "https://declauding.org/"
+        },
+        {
+          "name": "reddit.com",
+          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+        },
+        {
+          "name": "Tom's Hardware",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5"
+        }
+      ],
+      "importance": 7,
+      "material": "headline_only",
+      "item_urls": [
+        "https://www.hallattorneys.com/dockets/anthropic",
+        "https://declauding.org/",
+        "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+        "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRXJYbVhUVk9COXE1NU1RdTlta1ltS2d3eXRERU9KLTE2aTBNZWw1Z2FnVjlyeWRXQklIajE2Q2RCU1J0aEE5M25oMXRhZm9OWjhUYURzQ1FBU2FkaVNTcHZrQzBVWE5HSVpQdzN4cWRaWFg4aUFadjZ2RUpwVU53dWJsUnZvZlVubjFUTXZpX1V3c19VVDFJQmxUUFk4ZkpfRzREYkNTbWFPMEczdU4xRXdqTHNldFI1andXTk16V3NmT2doTTdZZURrc2I?oc=5",
+        "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXM4dXZSaGVONFRuSjY5WUdDNU1sTjc1RnNtS0FxZmtDMk03dU5PcFZIcHI0c0dsNTJKYkh0ZjB3eU9TNkJqY3RoLXVvcVlTcFFuNjdEbXA5MWtwYTJkNktDNjNLc0FfdU1ZSVI5cWJKbTZxclNRZmdMblJ4U0ZBYzFhbE5uR3E0M0ROTTJPSjM1SnZSYTZTMHdILU02QVliQkZuRXZCU3VwXzdQTFpabWhJdUJCM09IZEFpa1VQYw?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTI4LUZQZ2N2ZTRqSkNUM0lUa3oxelNQd1Zadjh5cjV1b0hxQkRLWFdLYzF3Q3FyeDV3Vjk4VlhKNGU5b3U4Y2pxU1lFcC1pQkJfbDIzeHU1enBoQ3dwWFNZeVRGZVZESkpnMGw5eG5oeWpXSnNPcFEzbWhhZkdYcFNPTjl0ZGJ1YWZtM25QSkFHc3B1aEZxLXpOdE9nczU5UlE?oc=5",
+        "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2pMQWM2VE9kYnc3RVBzdE9VdjRaQnlsWjRLdmtkOGE5c1ZWX25Ea0FISmNfRUxjWHV1ZjNFYzFzZXdjWWpscmdab0dWMFNrWTJGQTdsTHJkc3U0empLV3dDNHR4Z3YwdVE0d0NFSy1wSm9tTkJGaGVxQWo1cmVjM2VkaDhNNnR0Zmh6SV9zdw?oc=5"
+      ],
+      "item_titles": [
+        "Anthropic Claude Desktop Privacy Class Action Complaint",
+        "Request Your Claude Data",
+        "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+        "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+        "Anthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs",
+        "Anthropic Class Action Lawsuit Over Hidden Claude Desktop Device Check",
+        "2 Users Sue Anthropic Over Claude Desktop’s Umber Finch",
+        "Anthropic is now being sued for snooping around Claude users’ computers"
+      ],
+      "category": "policy/regulation"
+    },
+    {
+      "id": "c05",
+      "headline": "SpaceXSI opens Grok 5 beta with $2 per million input tokens",
+      "summary": "SpaceXSI launched a beta of Grok 5, a model for coding, engineering and knowledge work, available to Ultra subscribers and approved testers. The company claims it beats all public models on engineering benchmarks built from SpaceX and Tesla work, scoring 85.3% on TeslaBench against 82.7% for Anthropic's Claude Opus 5.6. Artificial Analysis puts Grok 5 at 60 on its Intelligence Index, fourth behind Claude Opus 5.6 (65), Claude Fable 5.2 (62) and OpenAI's GPT-6.3 Astra (61). API pricing is $2 per million input tokens and $6 per million output tokens, each discounted 50% during the beta.",
+      "sources": [
+        {
+          "name": "SiliconANGLE AI",
+          "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+        },
+        {
+          "name": "9to5mac.com",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+        },
+        {
+          "name": "spacexsi.com",
+          "url": "https://spacexsi.com/news/grok-5"
+        },
+        {
+          "name": "artificialanalysis.ai",
+          "url": "https://artificialanalysis.ai/articles/grok-5"
+        }
+      ],
+      "importance": 7,
+      "material": "fulltext",
+      "item_urls": [
+        "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+        "https://spacexsi.com/news/grok-5",
+        "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+        "https://artificialanalysis.ai/articles/grok-5",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYVI0Z3hEeHVLdmM4V1BYLUZLREVCd3JlempqNC1maUhoN2ZCVWkyZmpuRlpZVWpvRW1nUGZQbFB5MUZSc0NueHE0NjYxeTBfVmxzZjFwNTRXMjBpajk3ZzNScmlTZlZ1T0Z2QW5PbWdqNnFseTF1MmY0dU1QQkYxcjRWWDBZZlJwWWVCSHdLR3I0MWZ2?oc=5",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnktUDA2eHZrQUJLVXp6UGVPd2M3MHFwWmIxQmhkTVhoaWNhR0VNT0g3NmdTb1JXc1RqME5ZSUZyeDd4bU9BQVdsMU5Xbkk0QV9kZWNTMWNNUkQ1b2FVMnV1Z05oX2l2RWpPTC1LZWlBSE9FZk5qRGhjV2pXTVNzSmZVTmU3Y2VmYkhidi05MFViNjlOZDZ6WXdqdVN3V09CaUxpSVl1VDVCNFE0enQxRUcwWGZyUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc3o3OU1zS0NRbWVNMWJFUzNWNDB3dFVxZUJYeER5MjVyYW1ENG5LR0c5NzUteDlheFBBOFRhQTg2WVZXRzJiYUR5TlYtWDdTWW9TQW9kWDRYSEQxc1RhOENyam1adWpiSnUzdFdYX0ZNZDRUb1I1ZnY5T0R4UUxyZHM3anpKd2dGWGhCNk1vS0Nsbl9qTU93RldrQVNiVWRY?oc=5"
+      ],
+      "item_titles": [
+        "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+        "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+        "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+        "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+        "Grok 5 hits 60 on AA Intelligence Index, behind OpenAI, Anthropic",
+        "Grok 5 ranks fourth on Artificial Analysis index, behind only Anthropic and OpenAI models",
+        "\"There is now a clear path to #1\": Musk touts SpaceX's Grok 5"
+      ],
+      "category": "models"
+    },
+    {
+      "id": "c17",
+      "headline": "FAA gets option to buy up to 10% of Air Space Intelligence",
+      "summary": "The Federal Aviation Administration says it has acquired a warrant giving it the option, but not the obligation, to buy a 10% stake in AI startup Air Space Intelligence. The agency says the deal costs taxpayers nothing; the length of the buying window and the value of the stake were not disclosed. Exercising the option would also give the FAA priority access to the company's SMART air traffic platform. The Wall Street Journal reports the company won an $875 million FAA contract in June and was valued at $3 billion in September.",
+      "sources": [
+        {
+          "name": "SiliconANGLE AI",
+          "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5"
+        }
+      ],
+      "importance": 6,
+      "material": "fulltext",
+      "item_urls": [
+        "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share",
+        "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+        "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5"
+      ],
+      "item_titles": [
+        "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+        "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+        "FAA finalizes deal for potential stake in AI startup Air Space Intelligence"
+      ],
+      "category": "business/funding"
+    },
+    {
+      "id": "c16",
+      "headline": "FCC approves Nvidia-backed Starcloud for up to 88,000 data-center satellites",
+      "summary": "The Federal Communications Commission authorized Starcloud to deploy up to 88,000 satellites for an orbital AI data center. Deployment may begin by December 30, 2033, and must finish by December 30, 2040. The FCC approved a SpaceX constellation of up to 1 million satellites in November, the first such orbital data-center authorization. Critics cited by Engadget raise concerns about heat dissipation, collision risk and space debris.",
+      "sources": [
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers"
+        },
+        {
+          "name": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDhfMS1TcV9kSWlJUlhqX1hOZHNpRnM0VGZHcHl2dm9wam5tYWdkWS05anlxaG1fNzR5Y2Y1b2ZCRUxHZUswbGxvQU1Dd1l3REcxTUFCYmlHRTJoMDlCdUhPVTFVaWdjSXVPTXpCa3F2aWlERW9rOGZ6cnprQVFaU1BqRVJKbDIxd2w3bU9OcThOMEVCQ1IteXZiQktFaFJrT0VZUUJ3?oc=5"
+        },
+        {
+          "name": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUhybWRFaUlEMlhBcWg3ZDNiVV9fclFjSzB3WHQxa3RqRmtBd2RsNVVpWThXV0pncmNTTGM5X1dNRWRVVlY4UzdFcGhFVGw2UDhTei1VLW1Ec1gyVzA1NXRFNlhJeFRZYWpCX1ZmcG8zeFQ0ZDQ3QVJFU3J4UUFMSHZHTmk0U2w5TEdiR3Vza3hsdjFEVmpZSTlub1NtMnpaT3BuVVVwWjVVVW8?oc=5"
+        }
+      ],
+      "importance": 6,
+      "material": "fulltext",
+      "item_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+        "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+        "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDhfMS1TcV9kSWlJUlhqX1hOZHNpRnM0VGZHcHl2dm9wam5tYWdkWS05anlxaG1fNzR5Y2Y1b2ZCRUxHZUswbGxvQU1Dd1l3REcxTUFCYmlHRTJoMDlCdUhPVTFVaWdjSXVPTXpCa3F2aWlERW9rOGZ6cnprQVFaU1BqRVJKbDIxd2w3bU9OcThOMEVCQ1IteXZiQktFaFJrT0VZUUJ3?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUhybWRFaUlEMlhBcWg3ZDNiVV9fclFjSzB3WHQxa3RqRmtBd2RsNVVpWThXV0pncmNTTGM5X1dNRWRVVlY4UzdFcGhFVGw2UDhTei1VLW1Ec1gyVzA1NXRFNlhJeFRZYWpCX1ZmcG8zeFQ0ZDQ3QVJFU3J4UUFMSHZHTmk0U2w5TEdiR3Vza3hsdjFEVmpZSTlub1NtMnpaT3BuVVVwWjVVVW8?oc=5",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5"
+      ],
+      "item_titles": [
+        "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+        "FCC grants second approval for an orbital AI data center",
+        "Data Center Space Race: Nvidia-Backed Starcloud Challenges Musk’s SpaceX",
+        "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers (NVDA)",
+        "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers"
+      ],
+      "category": "policy/regulation"
+    }
+  ],
+  "europe_brief": [],
+  "finance_brief": [],
+  "clusters": [
+    {
+      "id": "c02",
+      "label": "Anthropic admits sending Claude chat data to fraud vendor Sift, promises audits",
+      "importance": 8,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Curator pickup (Techmeme, HN 779) plus 15+ outlets; concrete data-sharing admission and audit pledge.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers Anthropic sending Claude data to Sift."
+      },
+      "n_items": 16,
+      "n_publishers": 17,
+      "items": [
+        {
+          "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+          "url": "https://x.com/anthropicai",
+          "source": "Techmeme",
+          "publisher": "x.com"
+        },
+        {
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "source": "Hacker News",
+          "publisher": "github.com"
+        },
+        {
+          "title": "Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZEFqbmZlUHZXUG9pdTJoREJqWGY0WDJEdTgzRWMtQkZBWmE1bG9KNWV5VzBVWVQ1cnc0N1EySm5xdXZya19LZTV3SlRrWWQ5bEY0TUhReVhSTmJCZTROWFlpU1ZuVWgyT1FNUVBlaHZMdGU0Z29qVGVaRHVCR3FyQThPd0I1NDZGdW5BZkJUM2d0RUJtSWVB?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Unite.AI"
+        },
+        {
+          "title": "Anthropic says Claude ‘unintentionally’ sent user data to third party",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOEhKdURQSVQwYzdqSVVtLWFuakp0UmVqRkR1cG0tNkZ3M0R6ejJKaExvbUVsZUE2dWlHS1lkOWU0dkxDMzdKTW1qeUhCQVlNZTVjUTIxVkRPOURQLThQRVFXWjlPdEVKaVExbjBxeWlWOTFZUW9UczJjeDVUaS1SeVhqOWNLY19pNGlnQnJnTkhsemFrV2NWQlZSekVzX0llODVFYkUtcHdCSHpYY3pWdjRSdnlPX1ljSGRnaG1vVHFQUQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYjVISkd6bW54NDNvczFhVjhnQl9kS2xnQU1rZEw2bk5Ld1k0NjNUSXRwZUpWNWQyVkNmVDZfMGgyVVo1MzB3VGJ5NURyVTg1QWtReFV1dmVxV0x5TzdOLTdYbl9ieVdZcDh0Wlo4a2lFU29uX2RoanNMN0FHSnNWUW9nX19sNHV6d1ZrNEdHaWx2RlY4d0U3OXJocm5IU19lWjd6S1g2VC1YN3RYWkl2VXo4TG9IaG5sN1FGdUlmMlI?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Business Insider Africa"
+        },
+        {
+          "title": "Anthropic is under fire again as it’s accused of sending plaintext Claude conversation titles to a third party",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU0NaLUNaSm1ucVllWlhUYWxaeTJaUkxyUkxsc25iaUh2OEFab2hEUk9wNXRZY3NQOWV3RE1DdjQyOUY1NEtHc1VmRkFSX1JZOFFGeml6UzhvM3pqcXhqWnNzZXNya2g5S0RfZk5yUFJuMUwwNDhCOW9pNXVUWFQ4SjU3NXE4aDQwb0hveGsyYVdOV3RaZ1VxNXFVSGJOTzM2dEpnV0ZhOFFXVE5sQlhfSHhlbWc3VXFIRDdCYmgyYTVVaU9WNmFTSUhGTm1Zdw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "XDA"
+        },
+        {
+          "title": "Anthropic to audit data practices, vendor ties after privacy incidents By Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQenZmNzBSZXVwbXJITzIzUUtTNG84N0RMUHo5X1F1TkZ0V2EzaFVUNzlNclpoaDYyZ3ozb25Oc2ZBUFlhSjh0MEh5Vjc3QUVCZm44dUhBRmlBWU02eTVRMUNGUm1sY01tTDZNQ2tUajlZZF9IX05JZnZsWHdQLXVYNGliWEllNVk3TnY5aXhaaEN1d1Z1RzBxTlgwM3plX0E3NXo5d2FzTUVtSF9tTmdZbVBFc1pPVDQxSmxSSkNGWjFXRFpR?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Investing.com"
+        },
+        {
+          "title": "Anthropic Discloses Erroneous Sharing of Claude Data With Sift",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRU12ZmMyMG9fc3pKUHRsWW5fa0lQOUxkZGFBUkt3WlhBWkdyalRfNnRrSHU1bl9waGNYRmtRUkZzTUp6eldScHZ1ZUNseWdfNzBrREp1U1QyUGFfcnFvOU5Bc25pVEdnbXhjT3MzQkpIcVlZRmFNZ0FYYnBRNmdUeFUxNEJFc2lIcHhEVQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Unite.AI"
+        },
+        {
+          "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWd2elhRdk1kdko3amowb1d1OVRGNHp6Xzhhc2hkUmR2TFMyMy1yeGFmTnBFdTdIQURycWdta3ZudFNMVGJLVDBEMVFRMGNOa3RBcm83aXRUZ3pkSzNuNi1DSkVMUXR4YWxITXRmZ292MUJBU011Ml94MzhyWG0yQzdoVUxvNHoyaVZ0bldubzhLUVhLRWJuM3A0Nm95djRoWlB3dVRteklqOXR5YmlaT096UkE4eWQ1RjBZ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Forbes"
+        },
+        {
+          "title": "Anthropic acknowledges sending Claude chat titles to fraud-prevention vendor",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkVzbGNuUGhPS2ZKRm9IMHV4OGRpQzZVY24taVRrWlltbnN6VlhUbmhhOXBJVTNyeFNNNTdBMjJadlI0cGIxU0JNd3FCRnF5ZDFLZkc0WEhmUXU2RU9RTkZyeFAtZ2xjeUFQSnh6MEVNZVVOVnRrSEc0UEV3N0hIWWhWdGV3Q0JOcGplMnNNMFJGZkNTR24yOEFLcl9nd20zTHMwdXVzNElBYkM4eTFJ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Superpower Daily"
+        },
+        {
+          "title": "Anthropic CTO apologizes for safety issues",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX3l3WU1lZHFJV3lsVzUzM19xZ0dFa3lqQkVyc2R5RjlJLVlYQnhTc1BLc2pXUmRsSHYxWG02d1FWOFd2dHVGOXJjQndFS3l1WndpX1NLX1BPaGw4TzZma0NSejRuR3FIZEJFUkJuTGZuYWZhbnAtZEZEc28zSzZlc3c1SmRTYjV1cV9lVjBXelU?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Breakingthenews.net"
+        },
+        {
+          "title": "Anthropic engineering head apologises over Claude privacy lapses, promises changes in 2027",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUVFZXzhDNFZFaTBjN0dtNW1sVUZFTUJDdnRWZmNvZHRwZTRwN3BLLWlaWmNlaFlqRFBNMkVLSk9PbEdjLXJUVTF0SUxEd0lnNjVZcmV0QUJaMTFmNjJmbHlPckYtXzMwOEhQakJnTXo1clNxbGYwdWJITVdUamNXeDR4RHp2M0NVc2ZhRkZBejlmV2ZKN3FDZUlPandGRmFWZERTWmlIMmdqSk9rOGE0bFRKaTZzQS1jM3FEMXM3cUU1Q2loRXZGMEFLWGV0cHPSAdQBQVVfeXFMTmFValkydW9sYjlzY0JPSkpVZExrZmF4SjA3cGJBNWMtcEZZZnQ2X1pjWVJYLXRDbWgzVklXbUV4blVZQWJQLTZCOWZDTVNSWHZPdnhJMjR3NzRUa00tV285bzBFeHBkU3hvMVBKUWhNamtjR1dDaDB2RWNzOHdxYmNOVGRRWHdNNU9DS1Y2Y0xTTVE0MkRLZURheTUxcUxlRVpoQUZWNVJ3RGNuR3NSUzVFNGFjeU5HUFhqYTRYQ3kwNmNxa1pHVGFOaE13VlBQRTV4Qkk?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Firstpost"
+        },
+        {
+          "title": "Anthropic's Indian-Origin Engineering Head Rahul Patil Apologises Over Claude Privacy. What Happened?",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeTdKQVVWZWZfUVVuMEdyNFdEOTlacGtxcFNaVUhlcTBhbDdrMnh6dWxtVnNXLXBZNEh5M3lyXzM3WGJVckZSUXlYT0NZOHN5OUl6UG1LNWdVUDdtQ3Q0cGUwTXpLTFRNOEo1ekV4NDhocnJXRTNSdVpEMWdHVjl5cTg4c281RExZenVOSDV6NkNQcVpoTzEwakk5a3ZvZlBSZXpWLWlYRlBzNmJKdDdTQTYxX0p3Q1NnVkhaNEpHTk1mb2xEUmdyVFFaWG5BYjZjem9JZ2dGcGRxUdIB4gFBVV95cUxOckM4ODZUM2Q4NVotMkVXWlNTY0FuS3drZjJMcmktbU5GUXlrV1k1d09QcmkzdWVaemQ1bUU2UlloNmIwS3EyT3BDRDA1NHh2eXZhMFBLSFpycmJKMUM0U0RnSmZtaFMyZXJHaER6V0hKVmtPREtyTkFWX2ZXUG5FeExqYml2bXBkclZvQUlPOU5FTVUwREw1UjlfQTlCZy1keGVGSXp4cG9GSEVRaEZMN09qTlJ4RDdGSmZlRDRRc3ZPcHRhUG4xUGVwUkV5Z1JoY3A4dnAxa2thSEt6aWZtcEtR?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "NDTV"
+        },
+        {
+          "title": "Anthropic engineering head apologises for privacy mistakes, slow disclosure",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQalFqMkRKbjlFZk1zUGo1RkNpNVliMjNuaVBPV1hoV1pMYVkyRmJpRlZUWHBpYnVGYUNISWxCU2RYcHlXRVlRMi1wZGJ2a254V3ZOa3czLWNWdlFFWXZMa3dCVnpFVW1WMmFMb282ZEVQdGNveWR5UDNsN3dpd0JMMHFWdFVsMkp3ekw5N2c2UVB6WF9GUGR2VHBxOXVWRkx4WkVBWEtpR3JROUxCbFV0SEFSMzIwNW5QYjVYZ0VGTGNMcjEwYjNVamdZWWxHdXpjU25qcHBRVFpqZEp0Z05ack9SM2J3LWhZYlJTMFd3?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "The Economic Times"
+        },
+        {
+          "title": "Patrick Moorhead Calls Anthropic’s Claude Tracking Practices ‘Worse From A Company Who’s Selling Safety’ To Government",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9WRUtETC14YXVRV1ExS3VOTWdoaFdzaC10YVREd29tVWtGN01FR1g0bElXVm9JOTI2ZTVEdTdGMENLNTVKaGhfQzFUUmtEMTBLdkV5MUFtMzdCSU8zYkI4N2lHc0t2SHpnaGFOZ2Jic3ZzbkRDTzhYbVc3OV9sSXMyMlRPTDhPc3lwTHI2MFA2VUhnT01tLVNpXzgyZzVldHJra0g4SWF1Y3NaRTRSZGwwWDhqZFJVb1VvUUR5Y3htOFE5MXh2ajZtbVJtdmc?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Stocktwits"
+        },
+        {
+          "title": "The latest Claude privacy discovery isn’t a good look for Anthropic at all",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbnBSRmpldlpqb3NzQlhyUFBvdEx5UldqVGxHd01Rd2I5c2xtOUtFOWl4S29OMXY3NFZmdnlZYTJIc0g2LTlZQTAtQUoyMmNMSHJDaG9oQldmTW5td0w3d3BrYjV6U2k4UXhKejJpYlNVQ0RfVlNnQkVHakY4V08tTmJmTzBmUzBpanlscUNHeDhObW8tZlhoekJVTHh1bjByU0E?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "MakeUseOf"
+        }
+      ],
+      "section": "lead"
+    },
+    {
+      "id": "c01",
+      "label": "Anthropic faces class action over Claude Desktop Umber Finch device scanning",
+      "importance": 7,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "10+ outlets incl. HN 605-point thread; lawsuit filed is new, the module removal was already covered.",
+      "covered_before": true,
+      "new_development": true,
+      "novelty": {
+        "verdict": "development",
+        "matches": "Anthropic removes Claude Desktop module that collected device data",
+        "reason": "Same Umber Finch storyline; class action lawsuit filed is a new fact."
+      },
+      "n_items": 8,
+      "n_publishers": 8,
+      "items": [
+        {
+          "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+          "url": "https://www.hallattorneys.com/dockets/anthropic",
+          "source": "Hacker News",
+          "publisher": "hallattorneys.com"
+        },
+        {
+          "title": "Request Your Claude Data",
+          "url": "https://declauding.org/",
+          "source": "Hacker News",
+          "publisher": "declauding.org"
+        },
+        {
+          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+          "source": "Hacker News",
+          "publisher": "reddit.com"
+        },
+        {
+          "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Tom's Hardware"
+        },
+        {
+          "title": "Anthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRXJYbVhUVk9COXE1NU1RdTlta1ltS2d3eXRERU9KLTE2aTBNZWw1Z2FnVjlyeWRXQklIajE2Q2RCU1J0aEE5M25oMXRhZm9OWjhUYURzQ1FBU2FkaVNTcHZrQzBVWE5HSVpQdzN4cWRaWFg4aUFadjZ2RUpwVU53dWJsUnZvZlVubjFUTXZpX1V3c19VVDFJQmxUUFk4ZkpfRzREYkNTbWFPMEczdU4xRXdqTHNldFI1andXTk16V3NmT2doTTdZZURrc2I?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Notebookcheck"
+        },
+        {
+          "title": "Anthropic Class Action Lawsuit Over Hidden Claude Desktop Device Check",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXM4dXZSaGVONFRuSjY5WUdDNU1sTjc1RnNtS0FxZmtDMk03dU5PcFZIcHI0c0dsNTJKYkh0ZjB3eU9TNkJqY3RoLXVvcVlTcFFuNjdEbXA5MWtwYTJkNktDNjNLc0FfdU1ZSVI5cWJKbTZxclNRZmdMblJ4U0ZBYzFhbE5uR3E0M0ROTTJPSjM1SnZSYTZTMHdILU02QVliQkZuRXZCU3VwXzdQTFpabWhJdUJCM09IZEFpa1VQYw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "ClashReport"
+        },
+        {
+          "title": "2 Users Sue Anthropic Over Claude Desktop’s Umber Finch",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTI4LUZQZ2N2ZTRqSkNUM0lUa3oxelNQd1Zadjh5cjV1b0hxQkRLWFdLYzF3Q3FyeDV3Vjk4VlhKNGU5b3U4Y2pxU1lFcC1pQkJfbDIzeHU1enBoQ3dwWFNZeVRGZVZESkpnMGw5eG5oeWpXSnNPcFEzbWhhZkdYcFNPTjl0ZGJ1YWZtM25QSkFHc3B1aEZxLXpOdE9nczU5UlE?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "shattered.io"
+        },
+        {
+          "title": "Anthropic is now being sued for snooping around Claude users’ computers",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2pMQWM2VE9kYnc3RVBzdE9VdjRaQnlsWjRLdmtkOGE5c1ZWX25Ea0FISmNfRUxjWHV1ZjNFYzFzZXdjWWpscmdab0dWMFNrWTJGQTdsTHJkc3U0empLV3dDNHR4Z3YwdVE0d0NFSy1wSm9tTkJGaGVxQWo1cmVjM2VkaDhNNnR0Zmh6SV9zdw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Digital Trends"
+        }
+      ],
+      "section": "main"
+    },
+    {
+      "id": "c05",
+      "label": "SpaceXSI launches Grok 5 beta with $2/$6 pricing and benchmark claims",
+      "importance": 7,
+      "category": "models",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Techmeme plus 8+ outlets; frontier model launch with pricing and Artificial Analysis ranking.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers the Grok 5 beta launch."
+      },
+      "n_items": 7,
+      "n_publishers": 7,
+      "items": [
+        {
+          "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+          "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+          "source": "Techmeme",
+          "publisher": "9to5mac.com"
+        },
+        {
+          "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+          "url": "https://spacexsi.com/news/grok-5",
+          "source": "Techmeme",
+          "publisher": "spacexsi.com"
+        },
+        {
+          "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+          "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+          "source": "SiliconANGLE AI",
+          "publisher": "SiliconANGLE AI"
+        },
+        {
+          "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+          "url": "https://artificialanalysis.ai/articles/grok-5",
+          "source": "Techmeme",
+          "publisher": "artificialanalysis.ai"
+        },
+        {
+          "title": "Grok 5 hits 60 on AA Intelligence Index, behind OpenAI, Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYVI0Z3hEeHVLdmM4V1BYLUZLREVCd3JlempqNC1maUhoN2ZCVWkyZmpuRlpZVWpvRW1nUGZQbFB5MUZSc0NueHE0NjYxeTBfVmxzZjFwNTRXMjBpajk3ZzNScmlTZlZ1T0Z2QW5PbWdqNnFseTF1MmY0dU1QQkYxcjRWWDBZZlJwWWVCSHdLR3I0MWZ2?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "AI Weekly"
+        },
+        {
+          "title": "Grok 5 ranks fourth on Artificial Analysis index, behind only Anthropic and OpenAI models",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQnktUDA2eHZrQUJLVXp6UGVPd2M3MHFwWmIxQmhkTVhoaWNhR0VNT0g3NmdTb1JXc1RqME5ZSUZyeDd4bU9BQVdsMU5Xbkk0QV9kZWNTMWNNUkQ1b2FVMnV1Z05oX2l2RWpPTC1LZWlBSE9FZk5qRGhjV2pXTVNzSmZVTmU3Y2VmYkhidi05MFViNjlOZDZ6WXdqdVN3V09CaUxpSVl1VDVCNFE0enQxRUcwWGZyUQ?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Arageek"
+        },
+        {
+          "title": "\"There is now a clear path to #1\": Musk touts SpaceX's Grok 5",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc3o3OU1zS0NRbWVNMWJFUzNWNDB3dFVxZUJYeER5MjVyYW1ENG5LR0c5NzUteDlheFBBOFRhQTg2WVZXRzJiYUR5TlYtWDdTWW9TQW9kWDRYSEQxc1RhOENyam1adWpiSnUzdFdYX0ZNZDRUb1I1ZnY5T0R4UUxyZHM3anpKd2dGWGhCNk1vS0Nsbl9qTU93RldrQVNiVWRY?oc=5",
+          "source": "Google News: artificial intelligence",
+          "publisher": "Inven Global"
+        }
+      ],
+      "section": "main"
+    },
+    {
+      "id": "c10",
+      "label": "OpenAI admits Codex and ChatGPT Desktop sent local code to servers with analytics off",
+      "importance": 7,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Techmeme plus 10+ outlets; OpenAI confirms bug, sent code since June, and disabled the feature.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers Codex or ChatGPT Desktop sending local code to servers."
+      },
+      "n_items": 11,
+      "n_publishers": 11,
+      "items": [
+        {
+          "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+          "url": "https://x.com/thsottiaux",
+          "source": "Techmeme",
+          "publisher": "x.com"
+        },
+        {
+          "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "source": "Techmeme",
+          "publisher": "mooth.ai"
+        },
+        {
+          "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUotUlBod3FWSFhteF9uZjFsVXZlN3d4LWdfUWNCU0V2Wl9ucndDcUNWYjg2NnlTM3lXd0dfUG05c3VHMVdheHNfTEhibExHM2t2QThCSUltTXJQVWtWVjV1MDI4ZkhsMWhreFoxYk5DRFFlbDItSlRCVHptdFM3b3NmZE50WWxFdHJXc3lONUNxZk9w?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "SiliconANGLE"
+        },
+        {
+          "title": "OpenAI Disables Codex Analytics Feature After Git Diff Uploads",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDg4WUFMcTNhVndIaWpSWkRaMEhHNm1RVFNDSlpXSUM0LXhoa1FGZGRiVW03SktaVzNBWExnUmhnTHNUR0pJYVhkRG5acXZ3d0p5czNsSXNoWi1QSE1pM1YwVnAzM0FQWm1ZdVFob2IzZ3lpTm5seWxGNjdfMWJUNThGX3FhZVdZSE4xRA?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Unite.AI"
+        },
+        {
+          "title": "OpenAI Acknowledges Codex Uploaded Local Code Despite Analytics Being Disabled",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRzBsZ3oxZGxDVGx5STI1eHVyLUdEczBWQ2hHbERhVEF1MVgxb01JbS1WM08yNFY0Z3hoOHREWkQzY1FIdGdlejQtVE9kR0szRC1lSUVDNVFsZzdVRnN1VjBmSEZWQU5kRmJhX2E5VkhKSGZGN05zbF9PTTBvUFdIS1hJdTNmV3VmN3p1M3UydDh5bVp4a1dLc3dZbUlDQ2t1ZXAxN3lRLVNrV3lLcElneXQxRkpkak9obVA1UW01LUZjYU9yZW03c0N6YjFabUR6THRVM1A1bUc?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "TradingView"
+        },
+        {
+          "title": "OpenAI admits its AI coding app sent users’ code changes to its servers with analytics off after June bug",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUhnV1pLSVhsVDl4cDNyV3pKQmdEcmxKcVFPaDhWRmFER3o1OW1sRHh4RVN3dDhjMDh3a0V6OFRNbHdkN3N2NmlpQXBac0pfQnZqUmtPMzQzaThsRTFZWGloNFFKcDBieGhJR19xUTlocktLdjA3Q3pXZFFURXExUXRraVBzQXk0RXlEMnFkdnh0M1B1TmZadk93?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "CASRAI"
+        },
+        {
+          "title": "OpenAI’s Codex sent private code changes to its servers despite users disabling analytics",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYlJpS3d5cHJ0OHNUdUdGTmlIenR0ek9lSGVEYjJKWjloMlBheGw3Rm5QY2hQdlM3Rm5UbW5vUHBuOWlIV3ZsMnIwNVhHaU5qTDhfQURVQUNoVmU0a1E1Z3FiWlhFTUlYc2VFblBET2lwLUpkdVVEQjZ5amRhLVM5RmdvbV9yalNtWjJsTS1JQjh1R1hIdXNQN0lJSWwxTTcwMVlzY2tXaGJwRU1IejFCOHhlMA?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "CryptoSlate"
+        },
+        {
+          "title": "OpenAI Confirms Codex Sent Code With Analytics Off",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TaXE5aENNbHVxM0otSzB2NVJVcUdKQ3A2QWpfWkNwNGdBWGV0ZnVSb01SUnJIMms0eU1jVDRZYW5GLUpRZ0dyak5GWFp6eV9uaE9QX0ZIOUVhcmdJV0dVVGFudm9id3Jnb2c?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Gridinsoft"
+        },
+        {
+          "title": "OpenAI says Codex bug sent user code to its servers since June",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoZU9ZZi02UFNqSDRQaDhnZkhhbnI2bkdHNzlES2REYzRpNWYteEdrNXhoZnVuSHhqQVhIVVdiQ2NweGJpcEJ5cFZQc0J4VlV2MllQckF2VFAwMXg2WXpYZVlvbjYyWEdMMXpNMnB2anV6ZDM5MGc?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Crypto Briefing"
+        },
+        {
+          "title": "OpenAI disables Codex feature after app sent local code changes despite analytics opt-out",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDJma2lLM3ZhTTREMkhGZThOZ2FiTzNWZ0FWcHZ2a0tlVmJDcFlhUTBmNDF1S1BkWXRJSkphME8yYnNlaGpmdXBFekhzRHJNTnNWNms0cGc1MGRIQW5zTE5vcDc5c21TdnJkMjNQdjRPZ1MyekFFN21VMElmckZ1THZzSlNMTVZxcGh1Y0tuVWpMeVlwVEQ4ZzFfRlV2eGROXy1CalZBTl9nRlo2cjBvTGpNSFdMTzA?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Arageek"
+        },
+        {
+          "title": "ChatGPT Desktop sent local code diffs to OpenAI despite privacy opt-outs, Mooth says",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjYkR4ZHRFT0R1Y1piZ3ZRSW1OVGhTa053SUdHUF92M2NuZ3lPbllXemhqczRKaVhfVzJhamZ2UXpHOFhwdVdKUkVrN0tBNWZLUXBON1RqaS1zbXNmMW1fSlpSRFhzaDNwQjNkSjFidTFzVEpxdDE4?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Crypto Briefing"
+        }
+      ],
+      "section": "main"
+    },
+    {
+      "id": "c03",
+      "label": "Hackers target Google Gemini code and attempt Anthropic breaches; Amodei pledges security focus",
+      "importance": 6,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Many outlets repeat previously covered breach stories; only restatements of Amodei's security pledge added.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 15,
+      "n_publishers": 16,
+      "items": [
+        {
+          "title": "Hackers targeted Anthropic in Christmas AI breach that exposed Google code",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HU1dkb0FtSUdOZ2c0WEZpQWxOT21lSmJrR1llUzhROTVRdGllVWVQbExkMjAzZW9MTE1rNF9tYVVHeUcwUGx4Z29aQU8xQmEwMWo0Qmt4bFRpZG9QTWpVRkJ4alhUazQwXzZuWHZUcXhDcUo5MXR2RHpQM0o?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Mashable"
+        },
+        {
+          "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKMDhIZ3g5SW9RdmFCSHBWTFFPZ1k5dTlSUHBGVFR2VWc4bXhHRUpISUg3TDZjc2VWeWllNVlPeVA5b3RaaDRKOWRIV29pdXlyVlJRcWNzaVNmQXhYckhEVWFVY0h5YlNKYkJrVDZzNFpRVTBxUGdXRXBFRQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "The Hacker News"
+        },
+        {
+          "title": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRW9DZ0ZfRVFwa0lKaUw3RXc4cGZ2SHR0WTVCQnJTRGRSSHFhNnhmNVdCNTg0bEk5UFdpQkREZ1BILXo2OFlkRmowdjRVSkIxM0VoY3VIck9PVk85Z3RDckVJNWZDYTJpVmQyS0tNajdQVmQ0OVFXRGdoa3dINWVQYl93dVZqbm5DVUU2eFB3bEw3MGh4VmF3QmFHU0ZvMDN1bUpyNkZYMms3WkphcVYtc3pXeXV5WS1lZ2hfMml0Q1Y?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "SiliconANGLE"
+        },
+        {
+          "title": "Anthropic Blocks Breaches Resembling Hack at Google",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-blocks-breaches-resembling-hack-at-google/",
+          "source": "PYMNTS",
+          "publisher": "PYMNTS"
+        },
+        {
+          "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXFQQU1VZk9faDF4TDU5eUdEdXlHbmw1R1pVQkZKM19CSUhrNDBNTE91SWo5cEFCNkpaNzRDQkJhSlAyVS1iYXgzcklNUF9lMEpjbjNnenhPa1A4WnNiY3BuMHg1UFRVbi1JMFJFNWo4OWdHVzI5eVg3cnVTaVk2d21oNFptemJGOUVTUlRuSlFDaWotc3dlWVpMQXNScWpaVEsxSUx4ZVQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Euronews.com"
+        },
+        {
+          "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjRsY2NGRW1zaTN2MHhsd1A3bnYta2VzMk9oMzFzYzRzbWc4SmowYV9OVDYzcU9tVnB1dHFPZmwyQzB4NUJkVW43b294R1dTV0ZNZUNYa1RqeWJOaXV3TW52V1pzR29SaXFzck1NdDNUSkpCX3owbkdvaWVYUVk0OHl1ajNNaXJ4QVZ3NURzSXZKNy13cHlTcDNYVUtReWpoNHJGRVB6enlGajFM?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "BleepingComputer"
+        },
+        {
+          "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelEyTGhRZVRjbTlncllSQzFiWHc1TTducUxtdkM0MzUzUTI2aW1LMUI3ZXNwOERUcU1MbnJrS2RDdkRsYWxmTmFkWjNFMHAyQ2w1STZpaTAwTlFyT0l5X1Fnb3BIam5TMDdfSDVTOEtBRnBRNVEyT1I0X1drYTN2UUU5bURpVnhVQUJQZ19CQ090R1NoUGNsendDZlpVMWx5ckRIYjcyU0ozOVdLSjJrMGJJaDFJNUlk0gG-AUFVX3lxTE43bGRWcU9xX2ktM2RXTUVCemZiandoYVVFaWNyNzRmcVpaMGtqWU8xU1kxNjhqT2Z5a0lwSjdZOVk4ZmNrb0R0UzRyTkdwYVlYRW04bXdUYkg4ZFY0d25IaERubmt4Ui1XTnYwS1l0SmpESFJRMTFCUEZOWEJ2NjVZYmNnRjVoOThicVlORHJMNUp3aUJlRThsVHVTVmpRSkZnV3g2OWtERDlLdkg0VW9TWDc2bHFOcTdadUZFcGc?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Security Affairs"
+        },
+        {
+          "title": "ANT Stock Alert: What to Know as Dario Amodei Says Anthropic Just Defeated Hacking Attempts",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV2w2NVBtd0JlQ1BLMGl6czZhLTBsZW5CR2xxeExjNWMwcmMzbFZ2VFRFZkh2ZHlWanlYTlZ0RUZydUxZajF6c0pqQkdiM0NORWh3cExjNjFwM1NmcW55a1dBbGFVQVdWcHZTU3hCZ0RYeGQ4YjZGcC0xRm1vcXRRUnBCSFJDd2RqR0pVZU1zTHVRYXhM?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yenNzMnprcFFXbXBGWHBFRjF5Y0RVLXM3WDlaYUNrN0ZxR1hHVXltTWdyMW9xbEpXbE4ySHZHeDB2UDRZd2pDaHpRd2RZWlFmbThPQzRjZWZtR2hMaHBQdW95ZXk3MXdJYXd5a1FuRW82NU0?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "CBC"
+        },
+        {
+          "title": "Anthropic Says It Avoided Christmas-Eve AI Intrusion Attempts",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sRHVXWmVCVjc5NkduY081dDFndWlhazBHNENxTzBnNHNPb1FfWU9qYzhOWURiWWlmaW04RXRrZzV6OGxrSXk5ZUYyZ3ZKc1pEZ2lvOERJUnhBTEJqdzZ3eTJ5aFJOQTNZRG5QMA?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "WeRSM"
+        },
+        {
+          "title": "AI Security — Anthropic and Google Target of Cyberattacks",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rNGpDaHBFS0NfZDU2eVo1WEFoQnJ5dVF0V0VxaVFYQVFlTmFRa0toOUZDMkhPR3NyaGotcGxpbE8wMU84Y1BhcEthSHQ2Uy1yd09HeVpZN1RHMEdMZXQwcHYyZXczR09uUnhwSnlyZ0MtbHFCY0JR?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "The Korea Daily"
+        },
+        {
+          "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5T0VIT3VKODEtcDNuajRKZmZubDFHZ19ERVJBQVVUdFBSSnFmMGVrcmp1V2RUTVpITGVqNUgyR09QM0MzTVB2QjZPSk94YlRtaUlZWGYtakVBeUtfTllWRzA1cFAxVzBH0gFuQVVfeXFMUFFmMkRIWlJLYUpyUEUydU8wSUo5SmhJV2w1VlVuWXdmOGFfNG1EaU1mMDNRb2ZpMER4eXRsTkJSRWx6QllVekp0SnB0ZENWeGpRSXR4QjNJQTR1Z2UycHQzQ01QQXpta1R5OGs1RlE?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "CyberSecurityNews"
+        },
+        {
+          "title": "Dario Amodei: Anthropic prevented an attack on its models",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWlZVdzI1LWdjUHBQc1lDZFBqdXc5YmtObXNNUDNCVjQ2S2Zob21BVGhIbFYwQjcwTkVyVTNjNHpHX2dxbjB2SHd4ZEFUdTVXakh0TGY3VlFiZFkyWHBKem4yaUVkUXowMEpKdDR1Nm93MkJ0NFJyd2o5b3ZXbEMwNmln?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "SecNews.gr"
+        },
+        {
+          "title": "Anthropic thwarts hacking attempts as CEO warns AI industry over cybersecurity risks",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOamNJUUFCQVRoOXdVcXVLUzVCY1Z0aXZSeFl1ZER4NElEeTlHVHlwaWlSUDc1bjFBcEZpemh0RlRqU3BZdElfYmlXeXplWDZ4dkY4clZnYTlaSHZQYkh2ajZCbnBVMV8wQ0pNVVNkQ0xhYXYzaUd3c05BcGRJUW1KbWJXdVIxMlN3Z1RBSlNJTmtzb2dxLXhPRnVyWjdtS0c3bjUyQnpFc0NQQWV3SlNUbXBrZ1ZvVnc5UnhB?oc=5",
+          "source": "Google News: Mistral AI",
+          "publisher": "News Mobile"
+        },
+        {
+          "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c04",
+      "label": "Anthropic cuts off SpaceX access after Claude used to train Grok",
+      "importance": 6,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Cutoff is a new concrete action on the covered Grok training story; carried by several outlets.",
+      "covered_before": true,
+      "new_development": true,
+      "novelty": null,
+      "n_items": 3,
+      "n_publishers": 4,
+      "items": [
+        {
+          "title": "Anthropic Cuts Off SpaceX After Engineers Caught Using Its AI to Train Grok",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaG9qSldnVTZhejFFcmh3V3B0dGpZbzRLdWdjOWRkM2NzbWdjUzVCTXY0THdjNl9GRlZlNkFlZi13eV9BRGdmWS1kYkRVblVnVVRvby05RzNpeEFYME0xaTdEd1pKYzYySWxPYm1aNjBodThIZlNydFhWdUVSdElqaUJsTDJ1a3NZYUFsVHFad1RVd0RDbDA5bmxKZ3MwaDRCOWNWbVltMXU?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "SFist"
+        },
+        {
+          "title": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkg1ZVJMSVV4LWxYZDN2dUVWRXhCQnRlODducXl3cTNib0hBSmdfYk9teHZxc2dQTzl5VzZDM2pkdFE3ZzlNSzNEUDFBRTdSSVNJNFlyU1Z5Qkx1Z2tkOFpnS1VYY1NlUk9sV0VwMXhrZE1EdHhMOGZ2THotTGRTc1RMWG1CeTBZM3BsMmxKWllwVlMwamZrTXloSHpDYkk?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Anthropic clashes with Musk’s companies SpaceX and Tesla over alleged use of Claude to train Grok",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kSDdkWkl6dEhOZmtDQkxJS1ZwYzVnckxVNEFpVVI4Q0lIY2RuQVVwX3huQjJqUlhiWnE5RFNuQmR3cndnZVZDcXJvLWFzcDcwOU9EZ0Joc0VKeHlTN2JtMFN6WmpsN2RLNnl6Nw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Ynetnews"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c06",
+      "label": "xAI co-founder's River AI open-sources 2.66T-parameter River-1-Base model",
+      "importance": 6,
+      "category": "models",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Techmeme and HN 711 points; only two outlets, so capped by company-claim rule.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers River AI's River-1-Base release."
+      },
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+          "url": "https://river.ai/river-1-base",
+          "source": "Techmeme",
+          "publisher": "river.ai"
+        },
+        {
+          "title": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+          "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+          "source": "SiliconANGLE AI",
+          "publisher": "SiliconANGLE AI"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c07",
+      "label": "Meta AI chief Alexandr Wang apologizes for leaked 'stupid humans' remarks",
+      "importance": 6,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "30+ outlets but a personal controversy; Khanna's removal demand is commentary on the covered apology.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 32,
+      "n_publishers": 31,
+      "items": [
+        {
+          "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "Meta AI chief calls humans ‘stupid,’ predicts AI will replace jobs. Then apologizes",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVFNWHpJVXpJelJVQzM2T0UxMjNVNVc3VzhkcGJmSUR2WEt0WktNQURaYmFyUUZFSUlpRFJWNHJRR0hrT0MwbFZtRnYtbjdJN0VKWDM5WHBUcjlka256MlNUQktIb2IzVWtJTFYxYWlMcE9tYjZ5aGxqdWZVVS1hMmdkeGtPX3d2enF0THdaX2lodkFxWU9Wd3h6Nzd5STJtcWtXeDNIdXJmTzdxOEhmUkJyTnpCekpqd28tNEFockzSAdQBQVVfeXFMT1QxckMxbnRkWEEzMV8wT2tnUXJTVnR5Y2d6M3YtdkdjeXl0NUlRYW5WRzNfSU1oUjJHSmR3TFp2WDdyQXpDWGR6VDd3ckFkRUNPNTRzMlk1bnpNcjQ3SE9mTVNuLW5jcDVmeUxyb1VFNnV0b0FMQWxvT3dJbEhsV3dfNkJRSWdsX1U2ejdPeVhfdnQydklCYk5ZUk9mR1FzQ1NwZzh0NUgzazdrOVY1YWpUcy00OEM4S2licmRCbmgwdEhlb2lyUkxIZ0lzOF9LcGxDaGs?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Cleveland.com"
+        },
+        {
+          "title": "Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmlJazJJYnUzUjJtSXF6b01TZFN5ZGIweDM3NzdmTDNRRUNVdkQ5MW54bUFjRk00ZUNTUDZRZ09QeFl5UGRTNFFtTmVvZnFQVlVmYkR5RXNXU0RIVmNxOUMwZ3hxX1dtNFdIZWc2cEM4eDNTWElUdlVpd0VUZkZFWUhaT0JMMkpvV0RIUGFTMXd3WUlMQzRDZ1liVTU3bnZTR0E?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "The Information"
+        },
+        {
+          "title": "Ro Khanna demands Zuckerberg fire Meta AI Chief over controversial slur in leaked recording",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUZoSFVQVHpiMm5oNE5QTVBBdmhlY1JsbE4yRkxqcm8wcVpMUjdTN1ZmTlR0cmNQVm12ZEw1TGNlVjhCV0xoOVpCYW12Z3pBVDdSVWxwcEJLeXQ0eDlSY0ZIdFJ4bVNwaTNIYjdxRGZrSXlOc1dxSjI3SHVLZWtGSGZGekJqS2c3dUhoQnBwT3BhZ1UyYmNic01TNF9JSzZaTUlaVUM4MVU?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "The American Bazaar"
+        },
+        {
+          "title": "Meta’s A.I. Chief Apologizes for Controversial Comments About Human Workers",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2tLc3pMaHpCOHhlR1VHNnBGVnI1T2dIYTBZbHVoX2d0VUhZMkc5aU1hR3ZOMmtHZXE5bHk2U3FtTGdZWG8xeU5LanNMWURXQlNzQUIwZnRmMEZUTFR3R0NpUmdZZnpCSktLNXRPM2dMdmVQMDktRkprcU12eG9IQ1UyeXpkdmxsQXZLTEV4MFhrNWVKOXY4M2lYNHJPY2s?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "cheddar.com"
+        },
+        {
+          "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQdWtwR1NQX1ZYTzRpeDBRYVJ4VnBwTW9aRnNhSENQS3BBOGpVaHNsaV9ucm5DY1dHR0UzcTdfQW1aRDkyYW5FMmNOeEdJMVhGcjEyWHQ2XzBFTXQtWGlNODd1SGI5a1oyWl9CdEl3TF9scEF6cFZFTmdUTTFFYmRvUW9jUjlLX3NsX0UyRl93emlOUjI4ZzNIc1E4eGhnVEVzcVAzY2xmMmJJVFU3SFdYR2FCSHdYeC1HZGh3aTg5MEhyLVdfYnVzdFhTZEdKR0NWRzZxYm1lNlB1YUJkSFpackVxX21JU3hPUjllemZWX0dTc0UySXdkRHNTeC1CUWFmcWZxQ1l2OV9tQnRFVHhjbUJyMmJ2bl9FNlJ5TkRGNHdmcm82T2kxTFhQbw?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Tom's Hardware"
+        },
+        {
+          "title": "Meta AI chief Alexandr Wang's leaked audio and apology explained",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbC1ydFV1TnIzUzRzbnFGb3Q1N2VLbTE2TE50d0V2NkRQWlc2WUZObFlUNXY2dmZIaGYtaWtCU1ZzRi1ScDBheVMyVjhQMlJid3NIaVd2S29RWEZJbFRvYVNYUnZ1YklvNkFrRnptT09yaE5rT2d3cmVhQnB2WmJvU0pJMUdKelFzaWc5SWZBMk81bDBMeUh1dXpWemhtM0R2OTdsd0ZOMlY3Ukx2VzZvVG5TTHZsZlhEb25nVXQ5M3hDaVJ2ZllWRWhBdzNsMnExZFdjWkltUnp3Nzd5a083UjV3Y2RqUmU2VmJvbm52M0ZLaEhkZDFLSTFCR0htSnpxZEE?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "The Mary Sue"
+        },
+        {
+          "title": "Meta AI Chief Alexander Wang Apologizes to Employees for Leaked Remarks",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObUZHU3A2SXFpWVBrSzJCeG42dVE4Y0NSWEpEMlVNelRETFpGNEc2WVVaaS1QcWtKYTA0TlNJTHV2WmhmakQ4aVR3c2NqMHZiT21WVFFqODNWc3UzdkE5aGR0MEhteXFkLU91eTRiMXVCdDNLanBqQ0VyaGIyYm14YjhKa0tCOVVoSjkza0M0dDRLTnA2M3NWTlZUMUVrNXZ2YmhZQ2RIZVI2NHI3Z3QzQ2xpcjJRMzM2RE1FOHd0d29vMVJDTkVwRUNIamFDcnc?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "TradingView"
+        },
+        {
+          "title": "Meta AI chief apologizes after calling humans 'stupid' in leaked audio",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnlscFRUN3JjUHZ6VHZlVkx2VkVxdTVFMkNhUjNkaDBJY0pGM2JsUk5fSHM0YzZya1dKVmRuMk1lZkh6cGZHZEtqLVIzeXFqOGI5T0x2YllZN1BwVnJmaW1sMDc0V3JPY2duV0t4UmFXNF92cHVGeTVGbXlXeTlic3d6Mk5QQ1V2Y2Y2NThNdVVzUEg4VHZwSFNodUozWktnWHQ2cA?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Dealroom"
+        },
+        {
+          "title": "META: Meta AI Chief Apologizes Over Remarks on Humans",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV1BHTmVqYXd0UjhXVFhHUXhJZ2NmM2xoSUREel9DTmRQc19nQUM5ZXY5MHl2TnFxMHl2czAyYVRwdThtckp5clFDcHhCVjJxZGZGZ21TV0F3Z2ctQnpyQTAtN0RkVGgtTzlMMDR1ZF84S21MNm5KNVNBVDljUkpNMTBnYnlGNW9vSkZSRUxEaUFvZExoaUE?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "GuruFocus"
+        },
+        {
+          "title": "Meta’s A.I. chief apologizes after alarming remarks",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDB5SC1QMWJSamtoT2pGcEF0N1hlYVZBR2ItdDYxU1JpWHN6bTNmU3ZURnZLc0Fibl9qOEJUUE1mM0hBTENPRjdQc2dnaDBJMy1welBoTklTX0wyVUlJWWxQQzdjRzdBbG5zbGE4d1dZRThfOFY1VENycmxhcjRTVXJnZWdQS3Y2NVJPdHgyZFRNTDA0MmdZbkJsTzBtYnF4eGFIUEIzZWFrdw?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "NBC News"
+        },
+        {
+          "title": "Meta AI Chief Alexandr Wang's Leaked Retreat Comments",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXVZZjZFNEhWN0lsS3QyaUxUTmNjWXFDS0d5ekp3WXZnWURrckVFU3lpd1Y5M3JuV0N5aGYtOWdFWGxfbGw0d2p2WnBkNDBINzFEQV9NX1lBaWh5WERyanhwRXJrR09JSW84b0lsTVNqdDlGUHV6Q2pOQ0NIVW92WDZQYU00a1pqUjFjSzhfYzNxRkdvOXkxUllPc29xWExjLVdRTg?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Hoodline"
+        },
+        {
+          "title": "META: Meta AI Chief Apologizes for Remarks on Human Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTTVtNndmMnJET2dyRnR0ZmFMY1ZwUnZLVFM2SXZYX3VQZ1VwamRPY0FCR3dkTHIzU3p2ck5kenBFZmxRU1NLUUFWdzZoZFdFWURicHNLN19vcHoySXV6dzY0VHVFXzRLMXMxTm1RVjYwd1U2MjBZTXVGV01VYmJoQVJadm5ZRjF1TXpEamdwWXQ0bGh0NTlxQkV3VVllZkNBeUVPTA?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "GuruFocus"
+        },
+        {
+          "title": "Meta AI Chief Alexandr Wang Apologises After Saying 'Humans Are So Stupid' During Private AI Discussion",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb0RpcnNjTWMxREJId2xEdGF4QjZXT2I0TnFLOVJpSlJzMG5KVUUtdWlFWXV5b1ZJaFpHamJFME5lX1luRnFKb3kwQUZqTDZ3NG9QNXVMY09BSUNqUVdlWFJhRm00STFOeEVvdmdkaVhUNU9FQWdja3FaLUF6bUt5Y1lydw?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "International Business Times UK"
+        },
+        {
+          "title": "Meta AI Chief's \"Illegal Recording\" Claim Sparks Backlash",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa01VYVNPNHQta3VTN0ZndlRJNWZIY0hnNkZ5VDNjbGRoa0lVSXlnRmcxRFBITFRWMGx0NXBOR3VyQ0JSZFlfOXdvUHZ4N182RVRaRm4taUJuUUw5LWJ1Rm9oRkFzV0hfaTBqZ0Q5RlZnZ293N1VTUUIyUi16N1RpU2E4cE55dWY2dlBrVVEybjBycXczZnc3OElB?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Seoul Economic Daily"
+        },
+        {
+          "title": "Meta AI Chief’s Private Remarks Clash With Public Jobs Message",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOeV95di14cUpBcTRPUnhpTHRRaTlMSnd0WktPb0cwUnZJTWZKeFpxUTl1NVF3SjlacFJ5bVQ1NnpIMzZibG5aNE1Rd0lkNXR5bTR5Tk5udmpsS3k3TjZGVUp0dEl5dUJLZjBoQzNTaHR1QQ?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "WeRSM"
+        },
+        {
+          "title": "Meta AI Chief Alexandr Wang Apologizes for Slur in Audio",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNHVJOWprU0V2MVJQMDlVZHM0QkdPZmU0TTZKVGVFNndjd3pub3ZMbUNZYm5QWl9OU2NhVEhpMWxkXzQ4Y0p4Wkx5a3FJQjB6WUtKbHR1NlJ1Rm1RdVpORXN0Mkl3cFRXWEFyZEpySzFnZEVlRFhaZm1BV19HdmNNYWtZZw?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "St. Louis Riverfront Times"
+        },
+        {
+          "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNGdIX3M0ajh0OFctVkh5RDlnTGdMSGxYRWw2Xy04cERuLS1rVE9MMmpDY0p2SzdpNUxTVmJlMzFQTnhTMmdQMlBnWFppaXI5dVpaeWVsMWo4RjZyTjRpaVRJT29xR0FKV05ONFB4N2t3clYxSUVaeF9XR1hWTUI3UzNHeDA3NV93eFotZ3JkUUprRkxUakU4cU9DMFNtR0pH?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "CNN"
+        },
+        {
+          "title": "Meta AI chief apologises after calling humans ‘stupid’ and predicting AI dominance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZTdkd0otRVREYUJPWWhQVmNfYmpWZ2JhZGVJY3JpOTFLX1psSm9MSm9KMERuZHJUQ0w0WjJyVUtlT2NQWXBGckpkVHpMOVBVb1pCWHhRM3FMbm83dlAtT0JHbldOX2ZMZDVaQ0ZmMlpnQk16MGV6T2dyY0txOXVaVWxrLW1ZcWFmMVBRcDEyanl0dlowXy1obnVmRDIxTVRmOEY0?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "EUalive"
+        },
+        {
+          "title": "Meta AI chief apologizes for using a slur at a private event",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOFdkUVJDX2t3LWRsTVBjbno3SWlSaGtoY1lZNWQzQm5HNGVJX1ZITnRyVjN6RGlOQi0wQ1JYWGVFZEU3NXpaU0ItUXotOTlPVThoc0t5MF9LaGNldXkteGdpZUdmLXppR1E2UzF5TlJfQkVzaG5JZDY1cVNkNlFSVTRiaGd2V21aWE5HTU0wLTJhVHZkU05WaEtSeXBpRlZseTNFTGNURFdwZ3pBa2VwUFR4V1RnNld4ZXVscWlkZGx3cDYtTEFjSzJqTEl1OXAyZTRnVkRKSDZVNFhqZkE?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "The Globe and Mail"
+        },
+        {
+          "title": "Why did Meta's AI chief Alexandr Wang apologize?",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQnBOcjhrUWhHaGhuU3BpdmotTll2eVFYUXBZVU9FN19kVGhmRWoyeG9GZ0RWeGFFdnBPU2dJZ25UTFFKR3FLeEJzNl9lNFhlUUI3WDJyQ0d3eklheFZrQ3BLczJVcmc1UFA4ek52RjFsVl9BRTFHcl90SnBLbGMweEZFN3dZTWpGMEtmWHAtX2xTN2tmOW9UWFY3Mk4yejNJbVlZaWJKRDNfbUcwM0p6OXVSNDR4SjhGdXpuUkhyTXE1YWxwZUkxbWx1cXM4ZWZYYlA5RzNQWlJqakpVcGp0dXBfSW5IVnBkWkJiN09JbWlNT2x4cWMzZ25pcEJ2MXc4RlBv?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Attack of the Fanboy"
+        },
+        {
+          "title": "Ro Khanna Calls for Ban on Frontier AI Development, Seeks Removal of Meta’s AI Chief",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3hnbUZIYkRaMjY1ZTVtM2RMaEhjQ0t5cVpKZ0dydW5Cc1BvVEVWOEhUbzhfQ3NxYll6UHlDWWpxSHRwMnUwazFua1VXcE1lMmJySGZtd3VHaHhaZVZ1QkM1MG4zV2pGRlFXYlRFQkZNSm9zd3pvUkF3emtzbElGSVFleDJHMVYzY1RJWmhZdlNwdURBSTFYSmxKYjhEc3F5WEFzTjRnVzZFR3A1RGVtaA?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "INDIA New England News"
+        },
+        {
+          "title": "Ro Khanna calls for Meta AI chief's removal after leaked ‘humans are so stupid’ remark",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeG05cDhGYklwblRnNkVCQmFqLW5yOGlFMnRVZWp2bjJkTHlVaTQtRERRdDFxaTNKU252S0d4WXphcDcybzVQQ2t3ZnhVelYtaUdYWkIzeGhBME5wbmExVTVpd0xyR1V1RjZvcnVNSUZtZkVhcDFSSG1YeC1DbElfUzdPTkIycHVGNkMxV09SQmVsRnM1YVFaM2Ezc2lDbXo2eFllRklBS1B0NVpQNDNPR3gyOTluQ2oyN2M2dWF3d2hVYTlrMU1ZQno0cFRFUnluSFFJVDFhNU5UWjJ4cVFobk5CZWhURGJia1HSAe8BQVVfeXFMTkVYejc0QkFYR0t1Zmkta203bjZrVFZMSVBVMHdjeWdYVER2dUY4U2RqUEtYR3VNd196bEpybUlfal95OTl2MUNhQzNRbnZpRkJnN1F5WXNfYTROZUJpVVNIbDNXcUxvcFYzTmR0bDJpU3c4OXZkWkN1aWt0VUprT0FUYWZrWFlOYmstMkc5ZTlCM0tCUy05Um5qS3ZOMUw5RExBV3M2QmtVblo0YVlpX0Z3MGZXSzhQQ2dDN1VtTDlESl80d1JnZ2tKbl9pYUx4RExMQ2VHVWUzR1FOZE5IRUxuVEVNNUpFM2czMmZ0Y2s?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "The Times of India"
+        },
+        {
+          "title": "Ro Khanna calls for Alexandr Wang's removal from Meta AI role over controversial remarks, says 'Zuckerberg must apologise' | Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTEdxM2VYZF9WcFFpTkRzTGxaTFFuWjlpd2JmVlpKa01Na1B2d3p1T0hVN2hubEVYdzlmWEpSTlhCRF9ZNjJzUk12Rk53UGtRS1Qxa01GSlZTcE5qNDN0d3IxNXpaSDhXOGx1azRRYkE0d3Z4WExoVkFCZ0xWU2E3TkhHMmxXdVozaUNOd05ZUmtXTVBQUkpRRHFyMUV3OFRxQmFaMmFVMkpYY0x6WEVVTDdiUjh5cERqSzVLRDl3XzRqTW96UDRaQW9pRFlmV2VJd2FGcmtMbVp1MVZSeWdtcVpSelZQZTJST0ZJeTN3OGdVVGNka2ZHaERMQmNuRTZkNFhZY3cxS1pvbTJDQk1R0gGUAkFVX3lxTE9nbHN0NU95Q2FfeFNFalN3WTg2YkJjczA2Q0w1RVYySUNNSjRNc3JySVZubzY5YTJRUGdBWnJsc1pxWllSaldmZVhNNUhEMWliRmJkdUgxbjI2U1hLTXUyUGhFZS1ORHg0YUVhbGszSjR5QXhPUWRNbHVpUUFJX1Q3RDBhWnEtX1R5V0VPeGFObUdKVEdjRFBYekF6a1VpV3VweUVkbmx3U2Y0V3hIVUNmdVZyMXlBM0E3dVdyVU12UlRrXzNoTVF6UGkwT1JrNE15empIT1Z1S2xwMjZDLWl5LWRQdWNyVzJDbTJ2eW90a2JuVHQ1QmFOZkRBYUZUc0kxRl9UWXdvYjlSMkJSZE5odXRrVA?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Hindustan Times"
+        },
+        {
+          "title": "Meta's AI Chief's Leaked Comments Clash with Company Pitch on Muse",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdnNVbElkZV8yU1N6aFFldXVJRzlfcGZRTjZjMFA0anJQb3lrUmYzeEJCcjV6UDItYnBFV21iX3FCbFlNdkROd2s2T2xEZ1JtcXpJQ1VmXzFnTnJmUFltLXc0OW5VRG9IWGdNNTBsNDJLM1dOU0x0THFQZ3dzZU5mZ2ZIQmNhVnZTdnYwcml6SnZldw?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Briefs Finance"
+        },
+        {
+          "title": "Meta’s AI chief apologises for vile slur about ‘stupid’ humans | The Independent - newspaper",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdnliOW1iU0Zrckd2NnZhT1ZpMnJMVWpicUgwWTJQTG9feUpWekk4QzBzS05fYnJ2M1RBc1lwdXhKWnBFX1lDZGdxblU4T2NnYjVvU1M4TjhEVWloaFY5bkQ4TjRBNkFFZEh5d3lmSjRzTTc3dFpEc2tsQ3ljYWVtb0RuVTdwZGVlWmtpTUtNYzlnU2tuY3BlOWx6VXJRclh0SXZGTG5JNTZRWF9NYUhBeFhPTnJRRlRs?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Magzter"
+        },
+        {
+          "title": "Remarks By Meta’s AI Chief Spark Criticism | The Wall Street Journal - newspaper",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGhNVm50RFd4NDVPSEg2N2ZjNFBqRGp3RkZlb0hqY1NIUU83QXVGN0JteTJ5WnotNXZwbG1fb3VQRFNiMkpTRWFKZXdEZmZzeVRBN1lDNXFoMjRkcFNQZkFoYk1KMlVjUzB3Smttd1RzMzJfc2JPYnhhc1ZySHBoZmlNWkEzN08tYmhFNUROX2h3cEUzM0dQR2tNcWRVSHRfUERZMzNNYTZMU2c?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Magzter"
+        },
+        {
+          "title": "Meta AI chief apologises over ‘stupid humans’ remark",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWWtoYm05NnNkbGhua1pYSl9PMUtJZm1GS1d4Wm5fVk8yTkVpdUZvdUNnUUlzMU1tMlJBUl9mSlJKLU1oQ2VUX2tNLWNPRzlldll5b1NsWVBjMGRfM0dMQmNQaUVtbE1DOWYtWTFxWDZGdGJqbWpYZW1lbWF4emtFWGN2bGtYVlRUbDlmQlNtVVM4MldrQTNoNXNOeTRxTHhHd1hhWjdYSlN1dw?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "GhanaWeb"
+        },
+        {
+          "title": "'Humans Are So Stupid': Meta AI Chief's Private Remarks About AI Replacement Come Back to Haunt Him",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQW91MlRlOWdPeVRwdzhkbEFwVzViSVJ2aXl1UkhRc3pYemtZOWhtVlNUclpsRVV4ZG9KaE5aTkx6ZTJuOHFyRnVzMFg4QVF4eXNyTm5Cd2pDRmVSWEthdEJLcHIxS3lXdnVlTzVkd21KWjFDQjd1ZHJoR3hnY0Y5RHRqNE53bU5Oak11UkxpNTY?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "www.techtimes.co.uk"
+        },
+        {
+          "title": "‘They Are Out Of Control’ — Congressman Ro Khanna Calls For Removal Of Meta AI Chief Alexandr Wang After AI Remarks",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYXJHSXdZM0ZIR185NGVBb1ZUclpraG16QUxyUjhCU2VJQ1dnS3NTcm1hZmZQLVp3Q3lRa2EzVUlIZUJaZFBCUV9tQ0psaE1mYjF4Um1MNnhmbFE0SE15VGw4eGhMd05qQnhEOV9SNFdmaDUtZ2RfT1M5QUs2ZHcyeksxY0plN2RZanFCUVhZUzlHZjk3dXhxSk9TUVpFSG5mc285RERGWlFwczlKQkFpNkVHYi1rTEw2NjlKREwzbWFRQjhpM1Awel9aVFpyZmxhXy00M2dGUzM0ellTeGtDUHMweU03eEEzVGhhS0s3c2RhemdJdFhWX3ZrN1pQb01P?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "TradingView"
+        },
+        {
+          "title": "California Lawmaker Demands Zuckerberg Fire Meta AI Chief Over Leaked Remarks",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43LWdSLU5ONEJQLUhfdWhRdUpNbHdxYlBJZVFhMjNZZVd6MUdnVFBYYUFQZ3RCNnZfNGpNY19BX0trTmFkcmJRSUpXVUMwZmpyTjFRamwyUlVTbXdEamxtWXNoZk1uWWdmLXdidmkwZDdRODNMV2c?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "BigGo Finance"
+        },
+        {
+          "title": "Meta AI Chief Alexandr Wang Apologizes for Leaked 'Humans Are So Stupid' Audio From Private Summer Retreat",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWDBFY2g3Q3pEa3VRaUk4cGRBN3ZuaTNZQ0NhcVY0X3BvcmFlbkU3Y0NyUUlwbGNhX0JaUmtxdmtWdGxHRk1zUjJmRGh6N3lkT3pkaWhNeTc5SElLbmhzOXRRZUZXQ2tZbmFtS0h3TWxMN25wVGwtZVI5cktFbUNvY1RUenRBdXh2SUpjQUZZNW1NYldEUnp3SE1rUnFxWXhaQjdTLUFR?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "AI Weekly"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c09",
+      "label": "Broadcom reportedly finances Oracle's $15.7-16B purchase of OpenAI chips",
+      "importance": 6,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Many outlets on a large financing deal, but reports repeat the covered Oracle borrowing story.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 10,
+      "n_publishers": 8,
+      "items": [
+        {
+          "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNakEtV0RwbTRzZG9wMGFpNmRTNWRERklmUl9UdkxSaEhmTFY2OTlvRnljcE42bXJoM2pOQTZ2bGpTWkJEbGVhYV9QNkFGTzZTNkZlelRRUDBNN1pKMURGMzl4TVdUbnc3QmtCajNUWWdIMGIwTDhkdkFHakczUExxYktocmhHTXNjSlYwTDAzOG4tQzZFZ2xVVEdiaC1fZVBacFkyRA?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Oracle Reportedly to Borrow $16B From Broadcom for OpenAI Chips",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4czZPc0JxR2J5YzM4QS1ZVWd4Z1JWa1ZYZ3dFWUh1c0hnQV9uMzkxWEpSVmNWa0tPakRmY3Zob21SOENBSzhKYlgyLUpwY3VWNnZZ?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Wowtale"
+        },
+        {
+          "title": "OpenAI’s Jalapeño Chip Is Getting Real",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3IwelE4R3lJamVZRkxCcWp1UkNJZHB0YzgwWG5OZXpCSTlNcm9CZnp0dGhjUWVlazlpS0hYZDRlYzQ2RmNBQjJwTnZBRktUMHJwTE5qV08yLU9ta01DUEZFVE16TUFEeWxqTXptdjQwU2Q5b21NSlZVS0xBRDlMUmlNWXpmLWtRdFRNYkVXTDE3aU16?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "The Information"
+        },
+        {
+          "title": "OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNUhXRE5qY2xOWkFUOEhoS21aWjB5YmFnR3BtSVNnSGllU25Cd2xzUVphNVpnVi1ENDVPbWk4VFBGUXdmRmtMVkMtMzU5cmlKb1U4V1VMNUpkM0piN1lNcVg5alJCeEdMa3NIcjFzNmFVblhGdkhyb0k4dVd2MUJOMlV6RFNEd05PTnhpeWEzS0lVaEFnckVLSExwWEN0YWZOQWJDQkh1Z2tjQkhFXzRSZzNWUG9fX3k1OGxzXzA4TQ?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "TIKR.com"
+        },
+        {
+          "title": "Broadcom backs Oracle's purchase of OpenAI's Jalapeño chips with up to $16 billion",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMm5ENHVaV2RfRVNSY0N5UTBic1BLQzFTMXVKN3JUbmxjQjNNd3VJT1EzdjlEOVNMVXoyRUJqbFQ0UEx2bXlKMTc3VWszYVpKelNSMGJ0REREdlcwOUNvWEdwYnAtRDgzX1NFZ0FpbHU1UVZMbnVQeF85RzJKczZ0ZkJBUm1VVF91SkNwSTBRcHpKSkpkVWFiNWxyaWJCcE1FLWdRY0FiWGVZZTlhLTQydmhaTDgtUQ?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Dealroom"
+        },
+        {
+          "title": "Oracle to Borrow approximately $15.7 Billion from Broadcom to Buy OpenAI's Custom Chips",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZemxtYVNzRWg1Z1ZqS2I4ZGQtbGJMOUNZU2NBVHJ0a1cwZXRQWUs2c0NKc2UzejZPMGgzdld6T01hOUM5MUFicDlXbnh6NlZVSmZHeWRsbFZwaEVpLUVzVDlhVjhCQUNPeFJXWm9qYzI3ZWJXcUE?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "BigGo Finance"
+        },
+        {
+          "title": "Broadcom Stock Near $390: The $15.7 Billion Loan Reportedly Tied to OpenAI Chips",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVcxNm1QS3JNa2JETzlVNmNBelc3UEp4RE5tMm1EancxQktQekJPdWFUTExZTkFZX09CTzdZTUJEZlFrZG5XVjJvaWtsY0E2NDA1Q1IzeDB2OE5IM0xFdjFuNm1WdHF6X0FEUDV3VUZiblRtM041dkxGS09PdVNoVERsSURycUY5T1Y4Ukw0ZlJzQmpRckstUVlia3NmTGs1R2xJWm93?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "FinanceFeeds"
+        },
+        {
+          "title": "Intel courts a CPU start-up as Broadcom finances Oracle's OpenAI chip purchases",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdTRwc1dVUVRwb1h5a0lOSVpaT1lxVThvTm5vRVpXSFlRRlhJbG1FYS1XbTEtNGJtTEo0aEpweTBoYVRXRnhaMkJ4MUF3c183cjdOYXZSNXNaYnF4N0VBdU0zWW1TRlVxajh0LW12WHptTWJ5VUtNUWtkamdIWGkzUGdGZXo3d1pDRXdWTHRxQS1SaG5DTk1yYjBMdTFTeGR5ZmE2ZTdoWkhFalgyVGRZa2Vfdw?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Dealroom"
+        },
+        {
+          "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Jalapeño Chips. Cerebras Is the Real Loser",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVG9mTDdvdzJRRlVJWnlXYUN5cnRNWnpPMlJTeFpHN0hkRGY0ZThJaTA3YXpVV0EtZ24xd3ktVnZscE42UDV4YkZ1U1dUa1lhVXhmYUx5NXdWLXZvNGFhUHNPTk5kTnhOel9OVzRHT1BzMTZ2MnRwQ042dGJYLU9telN3MjZqWUlrUlRlQ2NXLTNHWVFlSEM0Ulc2Q0xQRnFCVTVobDBwdzFMR2w4LWYwVHZwZ19mVVVNZnBJYzZEcnpKQnJKNEVyQkt1ZTF1bTN4dDQyQ0lQdTF2S1I2ZUhCLWxucGdCcnBO?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "TIKR.com"
+        },
+        {
+          "title": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFJjSjlvendIMzhhR0JXQV9mdTF5ZU9LQnh6a0pZUWt1UUJRQ2N4NkpXVmdoWURUUEt3VVhRLVZwbjNEcHJHbS1OZk83dUkwUWh3dXpJZk9fUlRNbHZPeVcxMFpfWkhrUkQwb3JTMkxZQmxEUkpQRkp0bHRORG84Tzh5STBWNUgtMFhuazdRcXhQTnpTSDNlTXo3NGhHMXFBakExTzA5YjBmdlRkYVJNVFNsenhkak0wZlRoMENOdDdDazJlbVdlNA?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "24/7 Wall St."
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c16",
+      "label": "FCC approves Nvidia-backed Starcloud for up to 88,000 orbital data-center satellites",
+      "importance": 6,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Techmeme-picked Bloomberg story plus four outlets; concrete regulatory approval.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers FCC approval of Starcloud orbital data centers."
+      },
+      "n_items": 5,
+      "n_publishers": 5,
+      "items": [
+        {
+          "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+          "source": "Techmeme",
+          "publisher": "bloomberg.com"
+        },
+        {
+          "title": "FCC grants second approval for an orbital AI data center",
+          "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+          "source": "Engadget",
+          "publisher": "Engadget"
+        },
+        {
+          "title": "Data Center Space Race: Nvidia-Backed Starcloud Challenges Musk’s SpaceX",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDhfMS1TcV9kSWlJUlhqX1hOZHNpRnM0VGZHcHl2dm9wam5tYWdkWS05anlxaG1fNzR5Y2Y1b2ZCRUxHZUswbGxvQU1Dd1l3REcxTUFCYmlHRTJoMDlCdUhPVTFVaWdjSXVPTXpCa3F2aWlERW9rOGZ6cnprQVFaU1BqRVJKbDIxd2w3bU9OcThOMEVCQ1IteXZiQktFaFJrT0VZUUJ3?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "Newsweek"
+        },
+        {
+          "title": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers (NVDA)",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUhybWRFaUlEMlhBcWg3ZDNiVV9fclFjSzB3WHQxa3RqRmtBd2RsNVVpWThXV0pncmNTTGM5X1dNRWRVVlY4UzdFcGhFVGw2UDhTei1VLW1Ec1gyVzA1NXRFNlhJeFRZYWpCX1ZmcG8zeFQ0ZDQ3QVJFU3J4UUFMSHZHTmk0U2w5TEdiR3Vza3hsdjFEVmpZSTlub1NtMnpaT3BuVVVwWjVVVW8?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "Seeking Alpha"
+        },
+        {
+          "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "Bloomberg.com"
+        }
+      ],
+      "section": "main"
+    },
+    {
+      "id": "c17",
+      "label": "US government gets warrant for up to 10% of Air Space Intelligence",
+      "importance": 6,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "WSJ curator pickup plus Reuters, CNBC and SiliconANGLE; concrete government equity deal.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers a US warrant for Air Space Intelligence stake."
+      },
+      "n_items": 3,
+      "n_publishers": 6,
+      "items": [
+        {
+          "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+          "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share",
+          "source": "Techmeme",
+          "publisher": "wsj.com"
+        },
+        {
+          "title": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+          "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+          "source": "SiliconANGLE AI",
+          "publisher": "SiliconANGLE AI"
+        },
+        {
+          "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+          "source": "Google News: artificial intelligence",
+          "publisher": "Reuters"
+        }
+      ],
+      "section": "main"
+    },
+    {
+      "id": "c20",
+      "label": "AI labs hire independent auditors under White House safety accord",
+      "importance": 6,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Techmeme-picked Semafor story plus four outlets; official accord compliance with named companies.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers AI labs hiring auditors under the White House accord."
+      },
+      "n_items": 5,
+      "n_publishers": 5,
+      "items": [
+        {
+          "title": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+          "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+          "source": "Techmeme",
+          "publisher": "semafor.com"
+        },
+        {
+          "title": "White House Says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft Met Dec 31 AI-Safety Auditor Deadline",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVyM3EycFZvaGlfakVYa3hmczMzdlJ2ZU5BRjc3M1FjQkZwcnRmdVlkZkFCTnAwanYzNFJROWdKWkppSWh0aDRKRnFrVnZ2ekpHbWNORkk2ZEZRRWIwYmxWQmZKZnZHbUx4elJsZnJIZjU4Tl92SFZnRTBEdWxMajBweGNFNGF6UWMxYjg4bXpIMlRoWkVJNzBNcjgtUQ?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "AI Weekly"
+        },
+        {
+          "title": "OpenAI, Anthropic, and Meta Call on External Auditors",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT0QybnRubi1IZ0pnZWEzc1d3cktUdVY2VjNtd0kweXBlZmgwd3UxblJvNVBMOURNaVlUcnlYSDdNUjBMSEljbGI2bDd3NHNfXzYwZEVZVXFKNFJVRS1kR09OaHM2eDNEdmNyNTR0ZG5ZN3JZdkR5aDFBblpTcW9QYTJYa0pMVGZxSTJhQllBSzB4OXVKS1hoNlV3?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Brief IA"
+        },
+        {
+          "title": "AI Labs Enlist Outside Auditors Under White House Pact",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSEVWbmp0Wm5HWUZ4cHNLLVBJYWNrWDhieGstQ2ZXN3JZTEZOMUk5M0lZOE1FenQtdGs0U1RjZ0llSFo3cjRqTlpUM3NmaUxzQ0VIckNYVXdQRFVCbFVpc0JsY0ZvendGWVBHM25CUEs3YmFfUllTcmd4cFh0LW9ZdGJFOU93Vm1JdUZCLTFlWUc3QQ?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "The Defiant"
+        },
+        {
+          "title": "AI labs hire outside safety auditors under White House accord",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnVpT3M0WlE0NjJKNU9Sd3VuUWVEcjFWOE9aa1p3S2FGb0pkQ2pSWDdKdW5FdlJfbUpEU2NCbngwZWl1WUpfOFA0bFVYbmNqYzZVNnU2WmF6dEF4M3dINmdsbVVOQ09zaGNXS1MwR3VlQlBYSEFnbWhIdFFrenZzSjluWkwzUlBMMWRDVG0tQjJVOTBR?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "news.lavx.hu"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c11",
+      "label": "OpenAI targets 2027 IPO amid record Anthropic and SpaceX listings",
+      "importance": 5,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Several outlets on IPO plans already covered; no new figures or filings.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 3,
+      "n_publishers": 3,
+      "items": [
+        {
+          "title": "OpenAI targets 2027 IPO as SpaceX, Anthropic set record listings",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05cTR1ZWRWN3ZfMHBhQnlzVm9SSUVfdWh3M1FSazZnTTV5MlJVcnI4ZjlpSlUtemMya1I4X0VsUldTSlpWc0taWXctX2RDU2xOanh1cXRvcEhpQ00?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Fox Business"
+        },
+        {
+          "title": "Anthropic’s $2 Trillion Listing Pushes OpenAI Toward an Early IPO, as AI Safety Claims Face a Trust Test",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NRDgwbW1XYTJ1UFZ3NVZtMHRNVkxjdHpfeUJZdTJVNThPMFlfRjN3TlU0VmpLVm1wM1JFRzQxRExhb096X1ZZR25TRXBxX1VtNjR2RlhjMDRUMGs?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "BigGo Finance"
+        },
+        {
+          "title": "OpenAI’s expected IPO could bring California tax windfall: report",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON0t3TW54R3hxTXpmSjlYQjFqYWpnRy1HOU80bzBXTnJfbWRIbEd6QWdZbUNlekdOY0t1V3V3dnViUjVBRDFuX1RSc1pnSXRYYkY2anRaZmpyTF9hMEdzRHFKV05aSXUyZ1RNQVdtcHQxUFc4RS1kSms1YWlBS1dSX254SHFkWTMwNWFFQlludU9iLUhkLWc?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Crypto Briefing"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c13",
+      "label": "OpenAI publishes 55 AI-written math papers, including Navier-Stokes claim",
+      "importance": 5,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Self-published lab claims amplified by several secondary outlets; significance disputed.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers OpenAI's 55 AI-written math papers."
+      },
+      "n_items": 6,
+      "n_publishers": 5,
+      "items": [
+        {
+          "title": "OpenAI takes on cosmic censorship and Navier-Stokes in sweeping 55-paper release",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMW5UUHlMZFpMaFBCbU9rUTVieFBCa0xEOFFKMUVYOEJTZEVtcmlBUmVrdFJoUFhHRGZaT1FtQno3Nmd1U0pCMXd1V19uNEpiZXVaWEV3U0RrNERVcEk4M2tCVS1ZbTBPRkRfLWJRWTVKN09wU24tbjFxZk9IbzVOZjNZbEh4R1VPLVlJM2hiMXgwaU5oU2s5UmhuOVdXWTRhcGVQQ2s3MjRYYW8?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Interesting Engineering"
+        },
+        {
+          "title": "OpenAI adds 55 AI-written math papers to GitHub, including updated Navier-Stokes proof",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnU2VWTXF1ZVFHR1ZoQ0htSFhUeVI5WmZYUkNYOUxTYlpLTFhFMEZQTXpiWUo2SDNmekZXWWZnNHdnSTdTdU85MWN0VTFzcmxoODlYVThlZHlIaHZ1RHlHZHFRVk42bkljNG9fR0dZMzJXaE84?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Crypto Briefing"
+        },
+        {
+          "title": "OpenAI Cosmic Censorship Claim: What Is Verified (Dec 31)",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalN6V09aM040WS1xSkZ0NjdvNjZmSFNXbU9tTzlzMWl1WU0zbDd2azJMNENGd1U0eFFOUmJzYzk3Tm85WDhYZXVhTExaYkhrbzllempELTRfaXBZdlFFbmlRVHRKaTVKejNTUGVaNUFGaDZHU1AtTy1oSFBiUGRtcXEzUzJ2WFlaWTdEX1JvdVI0NkRyTFVFTm1IUFhBTkhGbTdCSWNpVnVMZDV3Rk5OaXBmQ3Etb3ZoWlBj?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "explainx.ai"
+        },
+        {
+          "title": "OpenAI’s AI agents reportedly develop novel math techniques, including ‘tensor geometry’",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55T2FSM3BHUXllRmJEaXhlcUpQX016bTVGRnFudlRYZUxjNnlkT1lraHVndVRWMkxINEM2WWZkR09ETlB0aEVBSWtyTXRNakhxNmo4dTBkWkY0Wm1pSEF3X3pDN0k5NDhfT3M5bEtYS1RyalE?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Crypto Briefing"
+        },
+        {
+          "title": "OpenAI posts claimed proofs of Grand Riemann Hypothesis, plane's 7 colors",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVU0wa092Z202QmhZWHZUOTVxeUFMZVpuVElQRVZpWW5WQ1NUMnZOUTlNQjc3dWRKQUI3NGNDSFgxNFhxREoydktkUUs0QkZnbVV0X0ZwRXd0a2R2bmJEMXpmWXdBTUlDUlRXdEpvdHJhWjVMRXYzeE55NFZHdjUtWDBNaHJRblcwR1VBZjc0QVJYYkNIcVFN?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "MLQ.ai"
+        },
+        {
+          "title": "OpenAI Says Einstein’s Math Can’t Always Predict the Future",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfQS1MeG1ucnF0OUowUjFCLXFwVGNWYUJuZ2U3YTdnZEIwcjJKWkNoMWZLX1BmN0RnMmpHbDFQd3lWbkN0RVhETGZxRUNaX3NmejUydjdfTjEweW9sZWZBN05mSkw4NXBNOHI5b3ZtaUlBejFKbUlBbWVVcmg?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "FourWeekMBA"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c14",
+      "label": "Anthropic prices record $83-per-share IPO and debuts on Nasdaq",
+      "importance": 5,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Concrete IPO pricing with figures carried by three outlets; below the 8-outlet threshold.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers Anthropic's IPO pricing or Nasdaq debut."
+      },
+      "n_items": 3,
+      "n_publishers": 3,
+      "items": [
+        {
+          "title": "Anthropic stock is off to the best start of any giant US IPO since 1999",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUJsWmNTbENnUDQ0cjFIamxlM0ZydG1BbXNkR1pIRk5ObDBXNFY4Z3FXZG8zMDFJeXpUU0hQSmFIcHlXVUwzc2QtZndxVU1RV3NSR29DcVNuYzNjcklVaG9Gc1hxSGsxd0N5N3lXa3R4SkVyb3JFQzRQWERPWlN5d3lIaVZNUzNMSU1hUUQwWTZRQ1N5N0hVazNOaGVLdk1yYzIwaVpOV3BUZkdmWWdCNmR2SE9qcTV4SHA0TXFyMjB6YlV1eEFB?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Yahoo Finance"
+        },
+        {
+          "title": "Anthropic announces price of $83 per share for IPO",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXpUTnpPQ1dVaE1FdFZ5NU5wbjBrS2tkUUpCSUxRQy16XzNBY0ZjMk1fNVpnMldrZjIzQk9YMW5nYTRJZ0NERFhoa25FUkhXQ0NqVjYzOFpBeWI4TUhoYVNlNmx2ejVMYk12ZEZfaFg1emRuNjU5YmVOMVBxRG9IMjhYSC1IR055ak1YbDJCSFVRdUswYjNoREpiZzVEeGJPZWo2TV9xR3Z1UFB5UVAwZWREejd6VEJN?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "The Motley Fool"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c15",
+      "label": "SEC pressed Anthropic on computing deals ahead of IPO; $278.5bn commitments",
+      "importance": 5,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Regulator letters and commitment figures from two outlets; concrete but limited pickup.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Anthropic’s computing deals commit it to $278.5bn, used or not",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jUDJzT0xvVHVUSVNMQnRNb21nNmdrWGJ1dmhiUE5LaDRyNlNvV1VfWkY0eFVXUGFUZ1M3LVp1ZHV6dXE4eGRrVWVtV0FmOTlianFpVlR1SWJYTjJ6dFJPWVZfQUlHVVNoX0xDMkFxdk15amVoaktReUdOOVRSdw?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "The Next Web"
+        },
+        {
+          "title": "The SEC kept asking Anthropic about its AI computing deals before the IPO",
+          "url": "https://thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo",
+          "source": "The Next Web",
+          "publisher": "The Next Web"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c18",
+      "label": "US agencies list encryption algorithms to replace first amid AI cracking risk",
+      "importance": 5,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Follow-up to covered NSA warning with specific algorithm list; several outlets repeat it.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 5,
+      "n_publishers": 5,
+      "items": [
+        {
+          "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+          "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        },
+        {
+          "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+          "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+          "source": "Engadget",
+          "publisher": "Engadget"
+        },
+        {
+          "title": "NSA issues rare public warning on AI's threat to digital security",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "PBS"
+        },
+        {
+          "title": "NSA Encryption Alert on Banking, Messaging Fuels AI Debate",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qZ05MNXh2Tk5YMGxyYXZrOEkya2MwM2RsSGVBWUtIbk5BX0xRRG5JVEJPVHpnQUxIWTN6dlVmSVgwTUtBQW1CQUhZZ2dBQk1VbWZUOGs3VlR6enRfVFI4M3hseUxycWcwenAwUjhnRVFpVjBXVVE?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "Newsmax"
+        },
+        {
+          "title": "NSA Warns AI Threatens Global Encryption: Why Fintechs Must Accelerate Post-Quantum Migration",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByX1R1WHoyMkNfMFVJNlJTZGlWSVM1NHRHdldfeHpfOTloa2ZDSFZZTTlwUzMxWDI0andJTkZzVUZrbGs3R3JTaVVfbzl4N184SFhrNlBmTTg0YTZJX3M0WkxIZDBnRTNXeHRBN3dxdDB1eU0yamJqNl9jYw?oc=5",
+          "source": "Google News: AI consulting",
+          "publisher": "FF News"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c19",
+      "label": "Five Democratic governors publish blueprint for state AI safety regulation",
+      "importance": 5,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Op-ed-based policy push carried by four outlets; proposals not yet law.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers Democratic governors' AI safety blueprint."
+      },
+      "n_items": 4,
+      "n_publishers": 5,
+      "items": [
+        {
+          "title": "Shapiro joins four other Democratic governors calling for states to enact AI regulations",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1Z0U2hkN1NOelR0b2VESmlGdzV0clNna2tnMVhFckZUeDR2VURIV2RaUGZFTks2OG0xc05rS1VPa0psWVRkVEhSNE1BeURySGFVUjd3aE9MN190WG54QnBIaE5tZFFkRWlBZndwR2dJZEdxMEI3NUp6bWo1SXgzSHA3bVo4ZkR4LVFhaHBxSk5oNG00V3ZNRlRmTnEzS2xP?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "The Business Journals"
+        },
+        {
+          "title": "Five Dem governors call for AI regulation",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMnl2Zmd3OUVsUV93bWxLai1oUi0zdWRkeHdBeXBOQnhtR3BBSlUzZHZ2VDNuXzJqYUNUb0lSdkxhWnRxU0JId2JCbUVhTXhkeDJtVERIVFdlMmc?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Fox Business"
+        },
+        {
+          "title": "‘You Just Want to Centralize Power’: Critics Blast Pennsylvania Governor Josh Shapiro for Joining Four Democrats in Push for AI Regulation",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbmttbVBXSFJqaFNmZ0NJNWVQYnRITnlrdkRXdjM5RllZSTFxVlY1bXZIcXQwWEFKbE16U0VUenRDX1NheVkwYWlSU3JSdkU2eEQtcDRKakFUano5Y28yWFlvbTFlUEJBNDRWX0tWWmJBQmRsbElhSzBpeU9EVW1HN0dieUxleWtpNnJFSy1Obmp2bE41Nk5tdDAyaWtyMDl5T195bFFaMEV1M0xpN0FMSld1SXJvRHlJWWZ4TXpvX0JBbHVKTUsyd3pySFQyQzFZMm92dXFsa2pfX2NEUkJHdkxiUURrZzRpeGlUOFJSRXNMSkNoNC1kcGpkYTR5bm5HUU92OVVvbWR3TjRi?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Five Governors Outline Policy Blueprint for AI Safety",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/",
+          "source": "PYMNTS",
+          "publisher": "PYMNTS"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c22",
+      "label": "Virginia declares cyber emergency, fifth US state this month over AI-powered attacks",
+      "importance": 5,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Three outlets report state emergency powers invoked over AI-supercharged hacking.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 3,
+      "n_publishers": 3,
+      "items": [
+        {
+          "title": "Virginia is the 5th state this month to declare a cyber emergency",
+          "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+          "source": "Axios",
+          "publisher": "Axios"
+        },
+        {
+          "title": "Virginia becomes 5th state to declare cyber emergency as AI-powered attacks spread",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTZkdHVYUnl6dHZOVWJ4UHU5MnFuTkNZdV9hcTVzdlFKSG5Zanlhb2JsNkZaT1BLcUQyS2lNc21nSTBYYXBqLTMtU1NQV3RYZDl1TUtwbnk0SlpIaFlfWmNIbHM2UlNnckJINVVEQ3o3WWFWSVFqc1VMY3RNVUh5eEs5cENDWFczUUhBVFZEV2hvU00wRjNzT0U3NUR6dnc2eC1Hbk9JVzBqM19yZ1dCdWtGblNIY203U3J3MFItcw?oc=5",
+          "source": "Google News: artificial intelligence",
+          "publisher": "KEYE"
+        },
+        {
+          "title": "Virginia joins four other US states in intensified cyberattack fight",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcXE1R1JjYW9MT09XbXZydUNNZ2k4UUNyd3hRQWZsUFJ0cDZBbWlFWHFBRjJiSU5FMFdBN055LVBjOVEtNU90Y3UxR0x6T1RtODh5ZjdaV01YMl9ZTEt4SE1WR19ULUpNWnU2WmtHdWxYZzkyZU5wWVVTVFNoYXh2RVV0aUxub3FZMDJfclZCc1RPaGpGM0ptUm5BS3pTQWJVZkhId0hqX3Z3ZEFSUVdBU2xuMzJ1ZEE1ajhIbXYxWGZFeXJMeGdF?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Free Malaysia Today"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c26",
+      "label": "Trump announces 'Super Intelligence Force' AI task force",
+      "importance": 5,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Government initiative covered by two outlets; details not yet specified.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "President Donald Trump announces creation of 'Super Intelligence Force' AI task force",
+          "url": "https://news.google.com/rss/articles/CBMilwdBVV95cUxPc0NlTDZrb3pfdGU0SVhSOEZmWmZUTnktS2dPUXhvMER6R1FPcEJBdFN6LWxzZk1xam5Od3JtTmtZVTNWc0pSTjJKZFhnOUtyN3lhNDRJaGp5MWZ0cGhwc2VQbGNaa3I1Sks4cHN2MXlMV1VHTERIRFd6RVJQek56bXc3dmhpZloxWnQzMG5RN2JXOUlzM1VncUJuT3VGZ1gtWS1MemU0QkxrOVNkNDBjY2pscW83NHZHeVNwUi1DRVN2Q2ROZ0FLVm9RRUpYQ1Q0ZHh1cUJzb3h0UXZQYkZjRzY0bEFLTHhiX0YxRkdobDFsOHRjRlZHSTZfRFg1YzVYYldBQ1FZYXFlaWZMdWFKNlAwMnI3bzhiaF9iLTdkNHlkc2hqb1docmhva3A5Yk13X1VRM29Ja244WTQ4eFlHU19SS2QxQWxMVWxvT0VMTzlXdmNSQ3ZyekNhUlJxYnBNaUFrZ09SUndqOU1sMzlWVkpfV0xTRXNsdndQak95RFZrTm9Ka2dMX2Z4Y2JhYkp1aEY5NDdza0swV1ZnVVNhNGZtOWJlRVExN2p2RjFNU0tkUDg4ai1tODVVT2paNmRMNnB4c1l4NVRTR0lTdk1LRExsVUtxdkxLdHFULXRmRm9rbFAzbS1mNGJhNTBfWUI5S3FKRU5ka1I3MlY2cFphX1dSTnlSTVN3OVAxVHJkU3lBUUpkMG5kZGFvSEs3TkJtLVQwX19ITlRLRG9oMWVfZ2tvOG9zZ3dFbEF3X1hzTkpFdnFXX1Y2U1F2czNiWnFzZ2ZoQVRKTkJkaVJGckRveldvZldEZWE1Tm53QmdvUzhRSWI1UzRaQTVEUk01NFQ4UGU1cmpobzhkckl2NTJsMy05b0NEVEtDSHpCT0JmMVhPR3pRVVlkeVNJQXFsa2JmTC1ua2h5TDlQYWl2SkM1YU94OVZVa28zOS1iQXNFRXp4ZGtlTWgwRzVQVE1GY1NVQmNpd1JBSi1SRTU0c0QyXzlyVUNsbXZkNXhIZ2JhYkIwWUw4aElSZHVMMDV6WjZfRjhGZ0FJTzVRRGRmQ1JNeTFUOEpOVkFXVE9nNUFiblFOWC1vdE9tbF9hVElXUk13RzFsQzFWbmstZUlFSldHeGZZRlJyYnpVdDVtUWpTTFZkYno3Z1BvYW02MFpValhBRUFqNGhTUUFwMy1LcFNQN0JHR3I2Z1VjTWQzS2tyZnFkN0dsLU9B?oc=5",
+          "source": "Google News: artificial intelligence",
+          "publisher": "ABC13 Houston"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c27",
+      "label": "RBI orders banks to simulate cyberattacks and issues rules on AI threats",
+      "importance": 5,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": true,
+      "reason": "Concrete regulator action on banks across several Indian outlets; regional impact.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "development",
+        "matches": "RBI flags accountability and cyber risks as AI agents spread in banking",
+        "reason": "Previous reported RBI warnings; issued simulation directive and rules are new actions."
+      },
+      "n_items": 5,
+      "n_publishers": 5,
+      "items": [
+        {
+          "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI-led threats: Report",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQcGlJWVBXWXNkTUcxcW1fM184ajJNbmtJS3JNWDB5ZndZZEFpVTZJWTRKeVNjVWdfbnNwMnBubU4xWk1GLVhUSFU2SDlqRDN5QkJQbHJrWnNYdlZLeGxGcW10d0h3R1FzMk1GQnlWVTlrSlpiRnRxSlZyWUtyb1dFaDl0VHA4Qkw0ZzF0WHBZSWdXWF9zSkZoeDJwbUF2Tm5iUngzOV9CZURBNmxTX1dnTEU1cVRZMXljWUJEckE0M0dGaVRKZUxTd0N0T3JWaXZmbjBHejRWUVQ5YjFyR0xyVlhnYlpocU9BTVpFQW1KYl9ESjd0VjJKOERsblkwbUYtdTY2VGZwU1NuNVBE0gGSAkFVX3lxTE9QZFhzTUhyMlVFYlhNQjl0eUdMZ2dRczhaNmp3RDRRWFRZS2FKdk00MlhkeTdVcGdsX2JSS1FKWDg4dlJCVktJbnlrYUcwQnZ3aHBpcWdNUTNmMlBoSmttSmlwMDEzVVFGQWRTNkN3djh1ME9fdFFOOU9lM2hCa2FZVnpFVERMa01BOVFVNEVWZHZsYzhCbld2OEg4b2Fvci1MM0FzTm03MzB2dGNsWXVvMWQ5NmQzSjBwM1Vidkd0OWZEek5oczlMMjZ0LVo0cG5jWWVZSlp0MzRNalg0ZG5ZR2xQVlZhNnFlaTZHUTNkNXA2UE8wOGhSTHMyYVBHNmJuR21lMDBLcWlDLThqc3E1SlE?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "cfo.economictimes.indiatimes.com"
+        },
+        {
+          "title": "RBI Financial Stability Report flags cyber and AI risks",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY2Z1dFV5OW5SOHppTHZkRHBGTjJtUmxPMjlMNkRqYVNxUEFWSGxxeHR6UWFmSk9pcFc4dFZBSU5TaER1UFEyMEQ3dWh0ZEVfQV9wc0w1d2lyMklndkJ1NklsTHItTVBHbXh4TlpqR2VTOTRuR2FWT184SnNpTFB5eF9FLUFYbndRVElv?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "https://www.newsage.in/"
+        },
+        {
+          "title": "As RBI issues 'urgent call' to banks after Bank of India, Axis Bank, Bandhan Bank, Saraswat Bank, Bank of",
+          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPUFZvVkdOTEN1NFJldnIzc1lPbE1xOFlJYUZKOTBxcldOWEVybmF1bndqNjhpaWNKckluOXY4WW10SExaOTlEN1M2UlF4Qi1UcjBjblpqUW1zSGljdFNZZHYzWGZMR29NaGplSzU0UFhxaGd1WDl2aTNvdTBWeUdKOHhqT2tqSlN1SmZ6YVZ3VURacThhMVliMVE0TXcxd2VJRklvRVJHZWdVbjVaRWoxdkFST1dQaXFLbUhiNms1THgtdkpBYTU0Y3FpRFBIdE1tRGlwMmJmdHVRaWRuaHA0VlRpMUc3blRVVGwyTy1UNGpxVWFmSGY4VTdvc0tWY2s3MXM0d0x5Yy1scko1TEduLVZrZGdqazk5M19JcFVvVVlIYjF4Q0s1WEFJVXZrakFKRjRGZDdjRTEzOUZkOF9kdlNxcjJlT2QwQTRBalBQeDZpSnlLTkRrMGJzRnlmRGRfMHpyeEdLV0ZvUk9qMTlERGJwQ1FGb213UUVad21zb1RmTEJZakx5WGJEX3JMbDl5a2hmU2xkLWJqOTlMRTVMZ01QbnZwNk5XN3c4Mmswb2k3WG_SAbgDQVVfeXFMTVBld21mUUhaMVdOZTJ4YncwT1lEc0xGUEFRME1NTG9fSldvdjRxazlsamFQaDYxOG5DUGZUNnFqWXhNcWN6elZpdHA4SktYcW1wbmlYS1lKMlI5cTl6LXFjaWVMRDVacENIOFdQMjctNUNyRUE0bThaQWxuZ2R1MFQ0Z083Ry1rWVNZUnJ5MUJZY3ZOZGphb0EtckxBczdMYjNrTVV1a0lxc1kxVVFYMDdwajF0QUtGUDJXbC1JVmNJV1Z4M1RmVmZTeTQ4MHAzaUg5QTd0eTBkSlJFNnhTWXNmZGNOMGs5UW9fOWZ6MXNvV0I5Qm1WWE5NNmV4Sy1uUVMyVGpNM3JBVGhDSWNZek45ZlZ1ekpjUm83Y3dKNjlxYTFLb0dGMDN0bV9OTGFUWHJqa3h0MUFueU9scWFVbTY3cWlxcXhuQkVGb1cxazBaTWJUbll3cEc1N3Z4ZVJOWVBSRHF0d09CM1ZRc0NVQWJhWDFteUo0dmlZMmsxeFc1cVFvOHRMYzBueWhIbTVWOXBaOGZvMTRVdTZwTFZ2VEZfVUJhaG5hZldlTzNuZTlWd183LWpmX2Y?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "The Times of India"
+        },
+        {
+          "title": "RBI issues new cybersecurity and digital banking rules to curb AI threats",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVXBqWHhyVlc4NWRoSVp4QnNkd0F2eTd2VEVmQ1B5SF9FZ2xHVWRzNndqaEI1MTdCVWxVMk9lNUZLMGlMSG9ibWdsVzBtOEllUERxeTlycjVHc3d3am96dm00ejI5N3plS1JoaHEwd0Q0N1pjMkJZVEtFc0ZETzZISi1LNVRoZU5BQXZiNW9xNm5XNzdUTnlJdFVOd0ZjSjkyTmViQzR2NmthQ3pBdFliZmExVXNBVHlWUmdEVEdsa1Nva1NJ0gHKAUFVX3lxTFBiMVQ1MkM5ZF9fZm1HdUxkSVN0NkhKSnJEWDdmS180SHRoRlgxX3lnaHJqVGFGNjQzSF9CVWlvTkdXMjM1VkNSS1hBLW81XzVCRXRxZTdkRVJmRWtXZXRtcXlkdExqTWxWcmhPN0VMc2F5ZENKSUUxeER2RVZtTUFwU19Pc2wwczZwMEJjbndhYnBmQ1hiSVh3Rkx3SXBkVmtPTEZST2RCN2tzNkFTQk5LVk15TVpscWJsX3FSbWxGWmx2MFdaNlMzR0E?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "TechGig"
+        },
+        {
+          "title": "AI-Driven Cyber Fraud Risks to Shape Banking Investments in India",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ01pcF9aVVllNjZVMDVJMzFrYXFhT3lOMmE5a1pJNmJZU3Z4ZENHbFBnSktkVEljMmdDbEt5NXU3Yzgzb1JYUng2dXVWRHNVYWtrUFFOLVFaUXk3SFlGdTlPSWFBR2JUc3FMNWw4LWNPMWI4bUtCRkc0SFUxel8yaE9EUFdCWmpDZXd3ZVlSSnhnd3F2ZEFjVGhCMHfSAZwBQVVfeXFMT0NNaXBfWlVZZTY2VTA1STMxa2FxYU95TjJhOWtaSTZiWVN2eGRDR2xQZ0pLZFRJYzJnQ2xLeTV1N2M4M29SWFJ4NnV1VkRzVWFra1BRTi1RWlF5N0hZRnU5T0lhQUdiVHNxTDVsOC1jTzFiOG1LQkZHNEhVMXpfMmhPRFBXQlpqQ2V3d2VZUkp4Z3dxdmRBY1RoQjB3?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "SMEStreet"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c30",
+      "label": "Whistleblower alleges Nvidia inspector took bribes in AI chip smuggling to China",
+      "importance": 5,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Allegations extend the covered smuggling lawsuit; Supermicro CEO claim is unproven and few outlets.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 3,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Smugglers Allegedly Set Data Center on Fire to Hide Nvidia AI Chip Sales to China",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMXpyUlBUOXRDSzY4SmExRWRZTHZVN0pEWmx0UTQwOGF1UjB6YVV0akxORV9XTXlhNU15Nkd0aEtxc05SeGt2WjRWVFR3RkpLQVVVTks2R0VteDgxLXJvcTFueDFpLXBYeFJWaThmVGo1cUVweVpQRkpXcVA3UWtzRWd6ZHBndTVkT0c3Q1VRdEFRQmM?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Whistleblower claims Supermicro CEO knew about bribe in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the other way as illicit sales continued ‘for years’",
+          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxObGNVY2Jic3NuMHFtbmVFQTRRTkl2ZTRMZF9sRl9tS1JCb3BPdHpxNkNRLWVhMWluZUE4ZnlNVExlVUFTSURlOVdOa3B3aEVoLXFqVFJIc3lHSEMxVEljWlN1RUNhbjdHX3o5enVRRTVob3dET05HZVJtNHNPZjVGMWRsOVI1VThhYUdfa01iWEhUVDJHLWNWdEtreUt0czduQVpDQ0M2VFdhNTc5Y1dOZEF2NWFkWDFBNW1JNkIyZGdkdHRoU3FGNEg0dzdZdHA4cFVFcnhUOG5LNGZxSXFXTWZpUGszQko0NzFSUEdsNGxyTHVHSDJ5Tk53cG9KekxqbHpmbDJZeUtTMHptbzVrdFRBdGRKcDU0YU1XODlvcld4UUlsd2JoTGFkR1ExSGcwUkJqVlIxeVNud1pnb1EwTmFrYkFpUHN0MFdfVzhJVTdLLVNUcTVnanQyWVhxQzZ2TFpDeEZpenhSQjdNMDJxWnQ1aVM2aHhKODZmRDB0SEJNNFNJZGRfM2JRd2JyQQ?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "Tom's Hardware"
+        },
+        {
+          "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPTTdhb2FacEYxV0h5RkdLWEhMQ1JtZWJ3My12bGFYUDB2OGtZeVN1ZGZJLWhhRHRwQkxiWXpBcmRGaC1NbTV1QVdqZkN5dU5TQ1R5dTJGcnFqQnloMHdldlVfR2pJWDZtOGN3R2NpYmo1OWc2T1EzZ25BM19La2x6b0phTXFyN180bi1XaFY3UHBLU1BNUjNidHdIdTR4ZkE2V1RBQ0JlS3lwcVlBQVozQ3d2cVBzblJGUjRXNndaN0JCVk41ZzNDNENPelV1OHRESzJjakNQQmFhQXI2RWZKZnpBeTBRWEpsNDVTUnlmNDhkaVB4eDNrVWZJRkxUa2pZMTE1OTROcEZKeHhlRmppVEVSMmNfc1otUmFJcWJLUThaMTFYR2FGendtckEyU0hBQWxpV2s5d0ZNR2x1N1lVUg?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "Tom's Hardware"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c33",
+      "label": "Tesla shows Optimus Gen 3 robots playing soccer, sorting groceries autonomously",
+      "importance": 5,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Techmeme-picked Forbes story; company demos without independent verification.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
+          "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+          "source": "Techmeme",
+          "publisher": "forbes.com"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c08",
+      "label": "Judge declines to reinstate 25 Meta AI layoff workers",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Court ruling carried by two outlets; niche employment case.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "No injunction over Meta AI layoffs",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhY01ydlM4bjlNdXVEQmh3N2h4VkhpRE82cHdHMm9xWmFBRVNDQXhjX2NpcWE1dTNjRXQ4RU8yTkFzLTVqdDU5S1M0Q1pOOFg0cWlkOXZOSEFGeXVGNk1rcnlvZzVjSk5qa3NCaElSMUQ4aDg?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "Courthouse News"
+        },
+        {
+          "title": "Meta AI Layoff Lawsuit: Judge Won’t Reinstate 25 Workers in Dec 30 Ruling",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObHBaZ3Q0WUNhZ1NwQ2FpM0habV9QQ3RlWS1EbkpDSEpwaW05ZXFlZEpzZExBYlJycnpTQUwtaFFKcmNtcjVMbVYzTkFReDV2UHdKM2EwQnk5YTRuQnUzd2VHdk9GMmR2Qk5TRmV2Z2syWlRWSmhFenVYUDNEeFU2NXdBNzhHNnl1bXhkVDlDS1piMnFzNHdzY1BkdWtCQQ?oc=5",
+          "source": "Google News: Meta AI",
+          "publisher": "www.mcgoo.com.au"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c21",
+      "label": "Altman, Musk, Zuckerberg and others to testify to House panel Feb. 9",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Hearing already covered; single outlet repeats the schedule.",
+      "covered_before": true,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDdFYkhZNWtMQ1FaeXlHRk1mQkh5OW1fNUVwSE5vckFQV2x5WEN5YkZaVEVCai1DOWN3bHVreWdJSHZaeFdKSURIOUl5WWpQTHNIT1NIZWNSQUlfMjRIbE93ZldkQlhUTjQ4ckxnSERyWkN6OS1OcXJ5R1V5bjNwWWhWU0hTZnVINjBzTEtCOEN0dw?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Mashable"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c23",
+      "label": "New York RAISE Act AI safety law takes effect with $3M repeat-violator fines",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single outlet (ZDNet) on effective state law; not curator-picked.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+          "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+          "source": "ZDNet AI",
+          "publisher": "ZDNet AI"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c24",
+      "label": "Colorado rewritten AI law and chatbot rules take effect January 1",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Two niche outlets on a state effective date; routine regulatory milestone.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Colorado AI Act Effective Date: January 1, 2027 (SB26-189)",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2ZmTlQ4TFNKSlMzRUF2cUlXXzNlT1Qzd2NRb1hGNlQ1NXhLSlZsalZPSFhCTVR3M25UdDhSdDM1UC13SGt3QjJaY1FuRng2M1NINGllM3poTE1ZczY5Y1FfSzR0VmVmWWFyd3RObzJ2b1JqT3c0YUZ2ODVnS3RDYWlLaG1lMnB1elN1blZVQ1plQkhJWnA3MXUxLTVXNERvVmRiamlDTzdpZw?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "explainx.ai"
+        },
+        {
+          "title": "Colorado's rewritten AI law and chatbot rules take effect Jan. 1",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQjNpV0hET3BGUEVqS29hcnVqUXJPd2M0cXBBcEs0eFhmYjM4dzBXMnE3RkpYd01mdVdlRHpTeV9QMXczR2FxUjVnWklVRzdnM2hzbGdJdFNPeDJRNnpGWkNocFB5aGV4SjZZUDREN2pBM2YyLTRqdzREdWpLb3M2czFkcUhvM2dyVFJJ?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "MLQ.ai"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c25",
+      "label": "EU bans AI 'nudifier' apps with fines up to 7% of turnover",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": true,
+      "finance_consulting": false,
+      "reason": "EU regulatory step, but reported by one aggregator source only.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "new",
+        "matches": "",
+        "reason": "No previous story covers the EU ban on nudifier apps."
+      },
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "EU bans AI 'nudifier' apps, with fines up to 7% of turnover",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXFoN0xqUW8xa25EemlzUHgwZU9TbXZQM1dNRFVmM0h5ano1VTFWUUJkelppMEpoWmlpajJHSFZrNG11VkszRndtbDRmN3Fkdjk0ZTJraXZqUGN2dlFBeWo2Y2N6cUJ4eC1GU2ZJY2txZWJwdFc2S3JQd1pBZVJoWndPZklZQ2tpRy1zc1BLNjk5MEE?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Dealroom"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c28",
+      "label": "China's regulators warn AI tools threaten bank-enterprise payment links",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": true,
+      "reason": "Regulator alert reported by SCMP and one aggregator; limited independent pickup.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": {
+        "verdict": "repeat",
+        "matches": "AI-assisted hackers hit more than 50 Chinese payment firms",
+        "reason": "Regulator warning about the same AI attacks on payment firms; no new facts."
+      },
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Beijing sounds second alarm over AI cyberattacks targeting corporate bank links",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdmx6UUdSRUwtaERTRXRRdUg4MzJpSGRfd1VpREI5dWFxbGdacTdUcTJvcGQ1b3FhQ19iNmU2cklkaEVaQ3JncWIxaWNTY1FFbS16OENUN1kzSE9mdGdnRFdOV1UxUERxTGVFQmpoYjVwQThZYzk4TWYxRzQ4UWRmekZ6cmktaDZ5bUpJY2I0cFVNaFZtczU5WERtaFIyU3ItV21ZV3pjeVFrTWpQdWROX0pzd1lZbHl0bzFJYXFNOWZCSTNoUjUxMnZCRnd2Nzl3UWJRcWxBZ3XSAdgBQVVfeXFMT1NpeExKTXNvSk50YUFmOUtMQ3ZEejJ4b2tUMUxfblhJVFJnMU1EZWZuRExsSUJzTm9PZjdEMkQ1aGF2NWRXT05UWG9tbFdyRnpZRkktWU5XUzJnc2EyV2pjNWh5b1NsUXNRMFJVU1FSTjJZekdLbzNEVnBHbjZaU3ZkYWZXMVZyOGtCZk00OEN0OVl0aUxRbk1uSzMyX2F4NzdHYkxCbUZINVBkb2hyLTc0SjZIV2VmSllzVWdDRU0tUEVYZUl2ZXJRcTZsUnpWMV9LUnBrUmJj?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "South China Morning Post"
+        },
+        {
+          "title": "China's MIIT Issues High-Risk Alert: AI Tools Used to Attack Bank-Enterprise Direct Link Systems, Corporate Account Funds at Risk of Theft",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sS0dydWdTMjhMOVVlMkxjRUMyQ21KXzlfUnpwc2xxS1pfS0c3RDNyZk1IT3FCVnFycVVIZFZaanZuLVZRVGhuN1FtbElCUnlTSHBXZGxINXEtd29UR21FbDJWWnUtclViMWxsYlpUc2Fhell3Nmc?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "BigGo Finance"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c31",
+      "label": "Nvidia commits $6.1-6.8B to Samsung AI chip substrate expansion",
+      "importance": 4,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Concrete investment figure but only two outlets report it.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Nvidia to invest $6.8 billion in Samsung Electro-Mechanics’ AI chip substrate expansion",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4UUxyMl8zZGF5bU0xRGVnWFVYaDE5aW90eVdidV90Qmo3cGJ2RWpOQWdySXlPZGpvY3NqZjM4UlJXeW9Ia1YzLWlLU2JhcUdVRjI5TXBHLS01NVhPanZjeGMtSEZibzdJaHRIOXp0czBQSEVTQkJlQm9LMA?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "KED Global"
+        },
+        {
+          "title": "NVIDIA Taps Jensen Huang’s Supply-Chain Playbook Again By Throwing $6.1 Billion At Samsung For Dedicated AI Chip FC-BGA Lines, Leaving AMD & Broadcom Searching For Scraps",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOR2dUQUw3dU1USE1LUzBHU2d3NUJEX2xKMVBILWVtWk92bXY2enprXzFraDZEMU1rRWQxcFVfNEIwaVlHQjYzbHAwbUttOFg5MkF6cUx3dXhrVXNfbU9DbE16cGhlS3FEbkw1RUE0SXl3SkNBS3pkOFd3akFGZGxOcnZKYlJudWxoRnBrVmJUdHR2VE5iRXZydmxKbFlBV2RoR0tBZFczdFJpTUFSZzAyckhiNzVHczUtSmZVNk1GdlBnYkE5eW13R29NX0p1d0hrcHpSajZRQmlMVUtTSHJLcTNwMW02TGhkdy0yRnVlV19rejZHMUpLSFJqbEh4Tk1ORHZ1T19LMmt6amdzeF9DVmtIVXRGUdIBmwJBVV95cUxNbDlsZWRwaTFBZk5JWW03UzhybnE5R1h3VnJsOHVWTFBJdGZoU2RvNHFsVzBScWo1eVdXVi1UZTQ5OXBCbmQ1aFZnVW5pejhiNkZCbURoMGUtd2dnSUhoU1p6YUxYY2xsN0o3UGVoazhqUFpsajkyMkwtY09pczNOV3N6U2NGU29jeXJBU0FoWDFtTWoxMFFnX2llYmdNSm11TVdQSFRHM3lYaWdYYWpPM0RZRkZBWjlURUpON0RNVThFN3BJRFhJR3lnaFpXcFp0cGw2cmFpeXJhdHZxTmtsYi1MYVp5UjJUQTNmQWNGdTBNekdPWkZuZHRPcS04N21malRBTmJCOW9lcC13R3BQbXR4RXVBdmxMcDdz?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "Wccftech"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c32",
+      "label": "Chinese AI models trained on Huawei chips instead of Nvidia GPUs",
+      "importance": 4,
+      "category": "models",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Two outlets report a China Telecom and DeepSeek training claim; company-sourced.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "China Telecom claims to have trained a competitive 285B AI model on 8,192 Huawei chips instead of NVIDIA GPUs",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdGQyZ2w2Wm9XSzdWM2ZKSnNSNVZmTVlQRjlIQ0N0ZTRnS1FqYndxd3AyT1NnLTBVNmEzT3FqMXRxbnRxeUNWNkxSLUtoS0ZldzlRN1NHNHh0bi1uSFRWbzRrNGF5Y1hUTXlaSlJYN1lMajU0d3AzdG01NWdfcVNtT21XclJhOW9RVnl6VklsZUFWbGVUN3dOYjA0c3JmdnJCOHEtc0RCQl9HUEZBa2NmbEgwODBiSzhSbUc3aUJ1SUliOGE3czh2bWpNenJyRnhFSW5LdVV5bkFZNXRFN1RRbEhab1l6dWRPSzB0eWh3?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "TweakTown"
+        },
+        {
+          "title": "DeepSeek trains AI model using Huawei, Nvidia chips",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaG9iU2g1UmlzSkRXeDVPdU1qakxXRGdXSGpIdEZZWkhad0xKUlQwak92c05CUkRiaGVBY2kwRE85c2pFYlh5UnpXMnYtem11LThwYTlOSlg2R3hUYzZBVXk5MGtFUnFtR1p2bFFTU2g1NWVVRmI4T1dKcWFiRk9weDBaVm1VRGZUVzBnV01mS183VndWZFJFMS0tTQ?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "New Age BD"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c34",
+      "label": "How Google Labs uses small teams and quick pivots to find AI products",
+      "importance": 4,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Techmeme-picked Bloomberg feature on internal process; no new product facts.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0",
+          "source": "Techmeme",
+          "publisher": "bloomberg.com"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c36",
+      "label": "OpenAI and Apple line up AI gadgets for 2027 launches",
+      "importance": 4,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Device launch plans from FT-sourced and rumor-based reports; unconfirmed specifications.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 4,
+      "n_publishers": 3,
+      "items": [
+        {
+          "title": "OpenAI's Jony Ive Donut, Apple Smart Glasses Target 2027",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSTVxYXBpa0NnbXlBSnhfNjFyVk5mSWFKSndwaHdrOUdFUmRnMExjNzAwR2ZQc0lubkhuQ21LZFNUc0RXTi04SkpiRnFUWk45TUJ6bGhOWUtfNzFuOFZ6cEhpdlNoamhCRmVudlU5Q3NJektVWF9pZ0ZYaTFOYV9Rdm9zc2JwZlJy?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "AI Weekly"
+        },
+        {
+          "title": "Apple and OpenAI line up AI gadgets for 2027, from smart glasses to a screenless speaker",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFpXZkVtYkpYUEU4cWFWUGxhYXVzSnBMRlpZSWU4bVplNEJ3anJKQnVuRmpabUhtdi1EUFRhMUdzNUJ2LVF2bWpWUVhNS3dUQW04RnNRSTdsV20zSzIzSHMxQ1lLVUswRXZseldEOHZjZlRQREpmVUVXeU1OcThJenNQb0ttOF92aV9TWHlkamY4eU40NnpyR3BBOVltU3d5MW1jd2RvLXJCa3VEdXk0TGdmNUw?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Arageek"
+        },
+        {
+          "title": "FT: OpenAI, Apple and Rivals Line Up 2027 AI Device Launches as CES 2027 Preview Heats Up",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGMyWWVRaTlJemVUWnJhSG9QWFZSdU1NTTFjbmpGNFdwaWV3dU5FdFBTYzlRbEUyRWc0OWNuTzNBLWk0RjdORWMwVElCaXd5WXdrX2piRXMyVGgzMWFZb3VmRXU0M09mUzVPSVdOaTZVeEltVWZmeDJDRHB1NmpleGpfUDdtT3dqSXdxbVl2YXFkbmltTjgxWGt6NXBfeUVxTm1CU1RESHg?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "AI Weekly"
+        },
+        {
+          "title": "OpenAI’s AI Gadget Slips to 2027, 0 Specs Confirmed",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLU9TOVE0T1o5TlJWbVdqRjM3NlFrY2l6Z3pxTkRRQUJSSnpMRms5eFJ0b1ZabE5yZzJpT2FGOGJ3b21kM2tEN3JvWUVsV3ByYjUxUW1xcGlhYWZmV3FvWnl3Qkc2U0dBOG5rUnJDOTZDZnF6LUdPZXdPWlc1ZVlZLXlaR3lSUnhvSXpsNDdyS3lpMklkMFR6OTJLWQ?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "shattered.io"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c37",
+      "label": "Nvidia's open-weight Nemotron model aims to challenge OpenAI and Anthropic",
+      "importance": 4,
+      "category": "models",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Three outlets on a model strategy; Congress rules cited but no launch details.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 3,
+      "n_publishers": 3,
+      "items": [
+        {
+          "title": "Nvidia (NVDA) Bets on Open AI Models to Rival OpenAI, Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS0JXVjhqd01fUVJVM1p3WXpQZUp0QjRCTDZUaFpmNk9xbXBSWnRSeVZfUkdtWjZyWWx0WDFEcjFZVUE4NU03OFppYU0yd3pHSUpKTzRNdU9SekMwWnRnLThpNWx0WTN0XzRMamRuNWR5bUxCRnVvdU0zLVhvSmZ6Mjd0eHdJSE5uU1lNak5jeG5GS3U0T0J5TVFKVWJIZGFV?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "GuruFocus"
+        },
+        {
+          "title": "Nvidia in 2027 Won't Just Sell Chips: Open-Weight Model Nemotron Seen as Direct Challenger to OpenAI, Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BY3VOVXZIRVFlSGxQNlc5LXFvdm1DbUdlUWpVMVhhRHBoSWRIYlVDZVpFMVBzVVRVbDdIclE4eHo2WWdvRXRtZkU3dDd4enFCYWdoY01PeG95UTl1b0ZFRFNObk1VS2IzME5DYlJpem5UUUNONnc?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "BigGo Finance"
+        },
+        {
+          "title": "Nvidia's Open-Weight AI Model Could Upend the Industry—If Congress Lets It",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWtMelRVTTVGZmVSeXdLMFNEckxLV3JmcVh5TzV6NVM3aVRvWHd3UmVSV0NuMUhUY2MtWTlkdkd4S2xaZldFTWp2a1lqS3Rld1dwSG8zWXNkN2VJNE5iTlk2SU9idFkwdEQyci1sbWFPelgwNmRlZEt3VnViMUxaeWE1MjVqQ3M0VnBOaTZEZGI1UkRJUmdpMk5jNGpvV3Bzc3dMVXVaZw?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "Reason Magazine"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c39",
+      "label": "OpenAI's $20B raise: $11B received, $9B due by year-end",
+      "importance": 4,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Funding figures from a single outlet; no independent confirmation.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "OpenAI’s $20B Raise: $11B In, $9B Due by Year-End",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1BDN0U2eXA4X0RFaFVfNnA5dDZKYVVVTW8yRDh5MloyZEhvX2xjR1FGeGMxRjZ3VDlZMVJ3cEdBOUh1MU5hdG5mT1FsOGkyRW1kekwydEFIX24xY0JqU1p5bHFzSENWWEViTlJQNEh2YnQ1ZG1yWGh0YUwxRzhEVlZzZGpkdk1IN2t4bmtQRTFvdVlrNHNYd1MyT2lNSi1BOWdvbS1R?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "shattered.io"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c41",
+      "label": "Google expects to roughly match Nvidia's AI-chip production in 2027",
+      "importance": 4,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Reuters-sourced forecast carried by one aggregator; projection only.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Google expects to roughly match Nvidia's AI-chip production in 2027, Reuters reports",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHl5SUZoMFZNWFhtQVZ5T2FVbkRUTnV3SFNvRXQ1UzVhZkN4dUFkTWdxamtvTXpkSUtRbEFsU2tibi04WlVtV256dGw2cU1VaEZTOWJjRmhiSDI4QktBUGExYVZiYTJNYXVvc19JVkJtb2h5U2t4WkRrU3AxeUdpUnd2Q1JybkdJYUR2SGIzU0FYQmtfRjcyS2h2TXRVYWtoSTV4aWtvY3pINnNvYnVyb1NuNEJ4MVBi?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "Superpower Daily"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c42",
+      "label": "Korea approves frontier AI plan with 2,000 Nvidia GPUs toward 10,000-chip goal",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "National compute plan from one outlet; concrete but regional.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Korea Approves Frontier AI Plan: Winner Will Borrow 2,000 Nvidia GPUs Toward 10,000-Chip Goal",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ1BIRGdBWW5KUW5IRko0eWl1cTkxdi01OUZoclVYaUdobGNqUl93aHJxVDd2dHViQVdQNTFRQVZOQjdqY1R5eW11bjVYVWdKS08wVUxnenZoQ2hray02RXBaeENudkd0bG11endGbGlIUC1Cb0cyd0Q0WHF4cmwxaUpJWnoyT1ZydGZxbk5sMXZSc09iUXJVOTlUNWpOZEdMMkNyaHp2VmtXRm96SUZWUzI0aFEyLW1uSUtXblR1NjhocmwycFcwTmxpV2RFMmVfaXNvdmdGR0owZUMxcnc?oc=5",
+          "source": "Google News: Nvidia AI",
+          "publisher": "Tech Times"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c43",
+      "label": "Senator Curtis introduces Doctors Not AI Act limiting AI in medicine",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Bill introduction reported by a single outlet; not yet advanced.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Senator John R. Curtis introduces S. 6062: Doctors Not AI Act",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnZ1Tm1TdWtudjBwNDVqaUNwVDNkck1ZbE1qMUlFZUJDS0RySVh6VFNsZHBERl9qSEZGZTNfTHNKZlpkZmh2eU9FUnZmcFJHWHQ3aGVweVBjbVJ5SlBYMGhoaDQzY0hvYmg3aU5qWktvZ3A2cXBSOUh0aURUS09FVURVNmM5SjBiQUtJUjV6eVV2b0Rxdkc0WEZPNGs?oc=5",
+          "source": "Google News: AI regulation",
+          "publisher": "Quiver Quantitative"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c44",
+      "label": "AI agents find 26-year-old Linux glibc flaw giving any user root access",
+      "importance": 4,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Security disclosure by Wakefield with fix available; single outlet, concrete impact.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "AI agents find a 26-year-old Linux flaw that gives any user full control",
+          "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield",
+          "source": "The Next Web",
+          "publisher": "The Next Web"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c45",
+      "label": "Meta's Louisiana AI data center expected to triple local power use",
+      "importance": 4,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Infrastructure story from a single outlet; useful energy context.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "2026’s biggest power play",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "source": "The Verge AI",
+          "publisher": "The Verge AI"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c51",
+      "label": "AI audits of scientific papers raise questions about honest errors or fraud",
+      "importance": 4,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Science.org feature picked up by HN with 161 points; research-integrity concern.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "source": "Hacker News",
+          "publisher": "science.org"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c54",
+      "label": "Report finds new House Democrats have campaign money from Anthropic staff",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HN 314 points on campaign-finance data; single primary source.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+          "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+          "source": "Hacker News",
+          "publisher": "github.com"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c58",
+      "label": "Sri Lankan academy trains operators to produce AI-generated hate content aimed at Britain",
+      "importance": 4,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Investigation picked up by HN with 505 points; single outlet, not yet confirmed independently.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+          "source": "Hacker News",
+          "publisher": "tamilguardian.com"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c59",
+      "label": "California law outlaws free AI tools that will not tag pictures",
+      "importance": 4,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HN 190 points on state law; single advocacy outlet describes it.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "California outlaws free AI tools that won't tag your pictures",
+          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+          "source": "Hacker News",
+          "publisher": "reclaimthenet.org"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c12",
+      "label": "OpenAI coding lead parodies Anthropic apology to promote ChatGPT and Codex",
+      "importance": 3,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Marketing jab between rivals; three outlets, no substantive impact.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 3,
+      "n_publishers": 3,
+      "items": [
+        {
+          "title": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEFGMW1Ec3NVTzAyU3p0SGZGcW9mT0k5bERabS0tU1ZUaEd6c1VyWmNXSkxBdUFRbFA0R1hMY2N0a2pieEN3WkFxTEF2cF9QSmI2U1BDNlVCZ3RnSHpOTkZ1NUpsNml4TmNmSEtYR0VHRzFNaEozUzJpMVBsME93SWdHdkRRV0o2aV9rdjh3ZDM2WU5wVzdfNA?oc=5",
+          "source": "Google News: Anthropic",
+          "publisher": "Business Insider"
+        },
+        {
+          "title": "OpenAI Mocks Anthropic to Promote ChatGPT and Codex",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0ZPUEZyeS1YWUd2WlQzZXVubkN6b2J6YmxOTl93RWJzRkxqZEdwdWNTTFR0TWQxb1lBLXFwN05rMkE4Qi1yWXl0MEJMdm5NT09oNGRHZDUyRTlzaVVSSHBtTTRoWXo3NVVmTDNLTEF3cDhCNUN2cXVzS3FoMWZxQjVVaUo0NHZzTUdabEt3?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Brief IA"
+        },
+        {
+          "title": "OpenAI coding lead parodies Anthropic apology to spotlight ChatGPT and Codex",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZG85cVBTTVRIaVBmV2loYmlwaVhKb3dLbGVfUWRwMWxQaHp5S05NYktURHg2NWNwQTgxSE9nRlZ0cnRFeXVHVWx4S0VrS1piN01xMWg2b3JSYnN6RFN6RXdWN3BFdi1ISXhnaDF3dnJTN21tSDE2QkwyTEROOXhVTHg0OTZZekxvZkM3R2JwcnktRW5sNmFqZ3dNS2tsdEpxcGRQaDl3?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "FlipItMoney"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c29",
+      "label": "Regulators warn customers against giving AI agents access to bank accounts",
+      "importance": 3,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": true,
+      "reason": "Consumer warnings from two outlets; advisory rather than enforcement.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Don’t let AI agents access your bank accounts, Bank Negara warns Malaysians",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaXlkNHh6RlBZVV9FZmhrc2NjR3VJbFVrYlNWRl80RXBQSFpTTGl0djROdU5CR3IzRVZBcnJYbTlRMFJiOWd2dVlkQzZZNndCajdRczhHRG9NVmdPaXFUTlZ4c2JYeFpCUHU0QWM1YWJtbjNGYVBmcVlhYWU0TUJnMXdBSTM4UllId3VHYXA5M1RBSGhGQ1NpSTd3S3ZTMy1xNkYyYTVzQUxVbjZaS1psTUZBUWhHSXJScHRqVmJzakREUEpjUlRkaVVna9IB0AFBVV95cUxNT1VOaDZJZ0F4YVp2QUlVRjVHUHVyQzlQc2QyS0JlVVUwNzNBVlZFZTE3S0xWX1MtaWNpMC1XT181LW9teGNhRHpUTGNHTnkxS1Vwb2w4MDBVZWgwZDhDWlZxbFJNMXlmX0IyemxtT3pZYzl3eHlWX0RUYkZaVllpR0EtQ19TM19PMmYtaHlrQVh5OTI5akdYZ0dfdjFQNG5odDNvRzFzQ2dQNHpvbEJuUUU2QnBoWXdEeUdud3M1VDVTS2ZueHY5bXh3b3RGSVc0?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "Malay Mail"
+        },
+        {
+          "title": "Experts warn against giving AI access to bank accounts",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ2FKTkNTb01RaHJERUg1Z3pLLXpBQXlQRlBUTzB5ZnZJMzhsQnR2SDlUZXRxM2JHNnNOal9YVVhLc0dQX3RfbW9uWFlEMndoM0FxZVJNRWdtVWIxejVsVHBSb013aWVfSTJvX0FFbWlsckVsRXoxdjN0bUVvUjQ1M0hsQ21iVTRVQ1JKa2xza2xYUjcxY0ZlQThQTExhbFBTMVBtTFZDTDRxT2JrSkVV?oc=5",
+          "source": "Google News: AI bank",
+          "publisher": "IOL"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c35",
+      "label": "Anthropic's lead over OpenAI in AI token share narrows, Ramp data shows",
+      "importance": 3,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Market-share data in two outlets; niche competitive signal.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 2,
+      "n_publishers": 2,
+      "items": [
+        {
+          "title": "Anthropic’s AI Token Lead Over OpenAI Narrows in Ramp Data",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeW5tUF90UzNjYl81cmZocnJ2bG5rOU5kMWx5R1JhWUJJSElrZ3RLSWRzY25sVUNWcEV0ZFVSa1RBZ0lPWm95MjBPZXpYNThjYkVUZV9hVkowU0lNUEkweG9LVTZKRldzZy1TWEpCSk1mX05wNC1TV3RoQ3hqcUNxX2UzNllNcWZrWTBobHRaQ3pKUVBBVHNF?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "The Defiant"
+        },
+        {
+          "title": "Anthropic's Lead Over OpenAI in AI-Related Token Market Share Narrows",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORzhTSDh5VnhONUZKTXFIaWNmOWxySGd0cjFDcFUyc3g2TmMxaU00VTBaamhmQ0NHdTFsRDJXb2hya1lFa3FVMnpyMHFhN192dE0tcHJObHV0aXh6bDg0cHhoNTZ0NFJZNTkzcXdtdEJ0a1U0MllqVHZuMVY2MGJRakZSSXFVdXpTWF9vS1plWDdielV2NGcwd21HdGR4eFZHWHctQ09MUDBfN1VOQmdOZnh3eFZiOWlWeE5TTWw1Z0ZTaFhIVER0WWlRYnM?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "TradingView"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c38",
+      "label": "Anthropic reportedly earns $7B more than OpenAI in Q3 via enterprise deals",
+      "importance": 3,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single outlet report on unverified revenue comparison.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Anthropic reportedly earns $7B more than OpenAI in Q3 through enterprise deals",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONW83Zkp1ZF9PdXBKczBPNWVmSHY3WFh1Y2w5dXJkTjdNY21PM2JoUkF5TjFRRWlzNFRhQUxvUjhOMnExZWZIVEcwRkxQakZfVmtadEl4dFNqaXJlaHY4LVRsYS04Z2RuLXNZNDY4VmdXN2hxdDA4MnlrMXlRQ2pJamtrYklUaVZnZmptUHpEWWo2SGlsMkZvbEtnR3IxZ1hDUzJIUG5oRGU?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Crypto Briefing"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c40",
+      "label": "OpenAI's $7B staff share sale tops 2026 secondaries",
+      "importance": 3,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Secondary-sale figure reported by one outlet.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "OpenAI's $7B staff sale tops 2026 secondaries as IPOs stay scarce",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR1lwSEZmcTJtM196Z2RjWFhpLS12RHM5dUNRZURRV2ZsTF92ZGpLRzg5c0xTRnhEMlJjcUM3OGlpeG1KS3NJTDZKbmFET1FJcVBfOGRkdkp5TDlMRldMVU1ycWRYdW8xTEZkR3BQWlZEY3ZSRTNkSm1IY0VCT1VDNHpRdEdQUi00c0dmUEtVcWluVVZXYVVJLVNwV21DdTg?oc=5",
+          "source": "Google News: OpenAI",
+          "publisher": "Dealroom"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c46",
+      "label": "AI whistleblowers seek legal protections as Congress weighs regulation",
+      "importance": 3,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single specialist outlet on proposals; no bill text cited.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "AI whistleblowers seek protections as US Congress looks to regulate sector",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSjNuU0lSOV9KZHBwUWx5bV9sdF91SEtYTHI4djVNSGZFbWsxRndxRkRLQnp2SmpNZ0dnTTVpRHhRa1lRMUtsZC0xT1htNTdGZnVVTkdIaEt3MXF1aXlFT1B6MUJZN0xENThDMThoaHJNYnozTXNWcE1vdnRMVjFueHdRQ3RWSGx0WGU5b2tULWFmelBaUFd3QTRMN2kxaEpkVDY4QXM3Yk5zQjNvckhDdVFhdm8zY3MyN2JXY0VzclFsdmxBaDc3S3hVQnNuVVBSbld5dWNFeFrSAVpBVV95cUxOZGpNMnBubHNHcXFNd3kwbjlvRlBaWWlfQVVJRTQ4ek40dEVHR09ZclpqVVl5YkFkMV9uMzF6RF9vU2tpaGhleWx6MUpMVXJZLUV0SEl1aHRvWUE?oc=5",
+          "source": "Google News: artificial intelligence",
+          "publisher": "MLex"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c47",
+      "label": "AI produces mathematics experts find strange",
+      "importance": 3,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Feature on AI-generated math from one outlet; no new result.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "AI is coming up with math that even experts find strange",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "source": "TechCrunch AI",
+          "publisher": "TechCrunch AI"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c48",
+      "label": "Anthropic mathematician claims Claude proof of Riemann hypothesis",
+      "importance": 3,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Claim from one outlet's commentary; unverified and not peer reviewed.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+          "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c49",
+      "label": "Critics say Claude made biology problem needlessly complicated",
+      "importance": 3,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Expert criticism of a funded AI hypothesis from one outlet.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+          "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c50",
+      "label": "Pangram AI detector flips verdict after one word changed",
+      "importance": 3,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Single-outlet test exposing detector unreliability; minor consumer relevance.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+          "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+          "source": "The Decoder",
+          "publisher": "The Decoder"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c52",
+      "label": "Essay argues AI CEOs, not AI, are out of control",
+      "importance": 3,
+      "category": "other",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Opinion piece with HN pickup; no news event.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "AI isn't out of control. Its CEOs are",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "source": "Hacker News",
+          "publisher": "broligarchy.substack.com"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c53",
+      "label": "Users report Opus 5.6 refuses jokes about Anthropic or its CEO",
+      "importance": 3,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HN 377 points on anecdotal user report from a social post.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+          "url": "https://twitter.com/thdxr/status/2138493207973376212",
+          "source": "Hacker News",
+          "publisher": "twitter.com"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c55",
+      "label": "OpenAI reportedly lost more in three months than Anthropic in its history",
+      "importance": 3,
+      "category": "business/funding",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HN-picked 247Wall St piece comparing losses; single outlet analysis.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+          "source": "Hacker News",
+          "publisher": "247wallst.com"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c56",
+      "label": "Audit site lists unrequested safety changes made by Claude",
+      "importance": 3,
+      "category": "products",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "Community audit with HN 122 points; unverified user-side evidence.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Unrequested \"safety\" changes by Claude",
+          "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+          "source": "Hacker News",
+          "publisher": "claude-safety-audit.hambonethewise.workers.dev"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c57",
+      "label": "GNU project warns against installing LLM-generated code into packages",
+      "importance": 3,
+      "category": "policy/regulation",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "GNU policy notice picked up by HN; affects open-source contributions.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+          "source": "Hacker News",
+          "publisher": "gnu.org"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c63",
+      "label": "LYNIC medical world model learns from hospital clinical trajectories",
+      "importance": 3,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HF paper with 67 upvotes; clinical relevance but early-stage.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Learning the dynamics of clinical trajectories during hospitalization",
+          "url": "https://huggingface.co/papers/2612.47620",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c68",
+      "label": "Study finds looping transformers do not shorten chain-of-thought by themselves",
+      "importance": 3,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HF paper with 21 upvotes; clarifies a research claim.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+          "url": "https://huggingface.co/papers/2612.45939",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c60",
+      "label": "WoRV-0 9B model learns robot control from simulated demonstrations",
+      "importance": 2,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HF paper with 108 upvotes; incremental robotics research.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+          "url": "https://huggingface.co/papers/2612.47164",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c61",
+      "label": "Omni Agents' Last Exam benchmarks audio-visual agent workflows",
+      "importance": 2,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HF benchmark paper; niche evaluation research.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Omni Agents' Last Exam",
+          "url": "https://huggingface.co/papers/2612.48994",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c62",
+      "label": "Reelvolve proposes self-evolving code-video agents",
+      "importance": 2,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HF paper with 79 upvotes; incremental agent research.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+          "url": "https://huggingface.co/papers/2612.45391",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c64",
+      "label": "SkyCUA proposes faster real-time computer-use agents",
+      "importance": 2,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HF paper with 51 upvotes; incremental research.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+          "url": "https://huggingface.co/papers/2612.48821",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c65",
+      "label": "Youtu-VL-GUI compact agent controls computers from screenshots alone",
+      "importance": 2,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HF paper with 43 upvotes; incremental research.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+          "url": "https://huggingface.co/papers/2612.48633",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c66",
+      "label": "VisualFD-27k builds audio-visual full-duplex dialogue dataset",
+      "importance": 2,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HF paper with 27 upvotes; dataset research.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+          "url": "https://huggingface.co/papers/2612.46430",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c67",
+      "label": "R-DiT adds recursion depth to diffusion transformers",
+      "importance": 2,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HF paper with 25 upvotes; architecture research.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "R-DiT: Recursive Diffusion Transformers",
+          "url": "https://huggingface.co/papers/2612.48479",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        }
+      ],
+      "section": null
+    },
+    {
+      "id": "c69",
+      "label": "Generative line-art inbetweening with motion correspondence",
+      "importance": 2,
+      "category": "research",
+      "european": false,
+      "finance_consulting": false,
+      "reason": "HF paper with 19 upvotes; niche animation research.",
+      "covered_before": false,
+      "new_development": false,
+      "novelty": null,
+      "n_items": 1,
+      "n_publishers": 1,
+      "items": [
+        {
+          "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+          "url": "https://huggingface.co/papers/2612.47616",
+          "source": "Hugging Face Daily Papers",
+          "publisher": "Hugging Face Papers"
+        }
+      ],
+      "section": null
+    }
+  ],
+  "models": {
+    "triage": "claude-haiku-5-5",
+    "write": "claude-sonnet-5-5"
+  },
+  "stats": {
+    "items_fetched": 3031,
+    "items_in_window": 559,
+    "items_already_covered": 8,
+    "items_triaged": 497,
+    "clusters": 69,
+    "per_source": {
+      "Techmeme": 15,
+      "Hacker News": 18,
+      "Hugging Face Daily Papers": 10,
+      "Google News: Anthropic": 83,
+      "Google News: Meta AI": 39,
+      "Google News: Mistral AI": 12,
+      "TechCrunch AI": 2,
+      "The Verge AI": 1,
+      "VentureBeat AI": 1,
+      "The Guardian AI": 11,
+      "CNBC Technology": 1,
+      "Axios": 2,
+      "The Register AI": 1,
+      "The Decoder": 5,
+      "SiliconANGLE AI": 6,
+      "Engadget": 2,
+      "ZDNet AI": 1,
+      "IEEE Spectrum AI": 1,
+      "The Next Web": 3,
+      "Wired AI": 2,
+      "Google News: artificial intelligence": 75,
+      "Google News: OpenAI": 76,
+      "Google News: Nvidia AI": 76,
+      "Google News: AI regulation": 23,
+      "Ny Teknik": 3,
+      "Computer Sweden": 1,
+      "Finextra AI": 1,
+      "PYMNTS": 4,
+      "The Fintech Times": 2,
+      "Insurance Journal": 2,
+      "Google News: AI bank": 27,
+      "Google News: AI consulting": 27,
+      "Google News: AI private equity": 8,
+      "Google News: AI hedge fund": 18
+    },
+    "failed_sources": {
+      "Politico Europe Tech": "HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/"
+    },
+    "llm_calls": [
+      {
+        "step": "triage",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 50442,
+        "output_tokens": 22525,
+        "cost_usd": 0.01631
+      },
+      {
+        "step": "novelty",
+        "model": "claude-haiku-5-5",
+        "input_tokens": 13888,
+        "output_tokens": 2376,
+        "cost_usd": 0.00258
+      },
+      {
+        "step": "write",
+        "model": "claude-sonnet-5-5",
+        "input_tokens": 15703,
+        "output_tokens": 1392,
+        "cost_usd": 0.04533
+      }
+    ],
+    "cost_usd": 0.0642,
+    "novelty_rejected": [
+      "c27",
+      "c28"
+    ]
+  }
+}
